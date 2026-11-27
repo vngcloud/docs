@@ -82,7 +82,8 @@ If you want to create the cluster from an existing backup instead of an empty da
 When a restore point is selected, the system automatically pre-fills the instance settings (instance type, storage size, etc.) from the backup — you do not need to enter these manually.
 
 {% hint style="warning" %}
-The **Storage Size** of the new cluster must be **greater than or equal to the Min.Restore Size (GB)** of the selected restore point. Otherwise, the system will return an error and prevent cluster creation.
+* The **Storage Size** of the new cluster must be **greater than or equal to the Min.Restore Size (GB)** of the selected restore point. Otherwise, the system will return an error and prevent cluster creation.
+* The **instance type** of the new cluster must have enough memory to hold the data of the selected restore point. The system compares it with the Redis memory in use (`used_memory`) recorded when the backup was created, not with the backup file size. If you change to an instance type smaller than this, the system will return an error and prevent cluster creation.
 {% endhint %}
 
 If no restore point is selected, the cluster will be created with an empty database.
