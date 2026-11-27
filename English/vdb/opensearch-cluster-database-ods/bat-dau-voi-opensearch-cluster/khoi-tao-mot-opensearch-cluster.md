@@ -12,7 +12,7 @@ To initialize an OpenSearch Cluster Database on the vDB system, you can follow t
   * **OpenSearch Cluster name:** a memorable name for the cluster. The cluster name must be between 5 and 50 characters long and can include characters a-z, A-Z, 0-9, '-'.
   * **Tag:** you can add tags to mark clusters according to your needs.
 * **Cluster specification**
-  * **OpenSearch Version:** select the OpenSearch Cluster version you want to use. Currently we are supporting 2 versions v2.15 and v2.17
+  * **OpenSearch Version:** select the OpenSearch Cluster version you want to use. Currently we are supporting 4 versions v2.8, v2.12, v2.15 and v2.17
   * **Instance**: select the CPU type and corresponding package you want to configure for all VMs (nodes) in each cluster.
   * **Number of nodes:** select the number of nodes (VMs) you want to use for the cluster. Currently we are providing options for 3, 5, 7, 9 nodes. If you want to create a cluster with more than 9 nodes, please contact GreenNode so we can assist you.
   * **Encryption volume:** select whether or not to use the encryption service for volumes used on the cluster. If you choose to use this option, you need to pay additional costs for encryption.
