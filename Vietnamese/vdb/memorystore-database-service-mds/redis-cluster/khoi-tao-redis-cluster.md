@@ -125,6 +125,6 @@ Sau khi tạo thành công, bạn sẽ được chuyển đến trang chi tiết
 
 ## Tiếp theo
 
-* [Xem Topology và thay đổi số Replica](https://loop.cloud.microsoft/p/quan-ly-redis-cluster.md)
-* [Tạo Manual Backup hoặc theo dõi lịch sử backup](https://loop.cloud.microsoft/p/quan-ly-redis-cluster.md)
-* [Xem các giới hạn và hạn chế khi dùng Redis Cluster](https://loop.cloud.microsoft/p/gioi-han-redis-cluster.md)
+* [Xem Topology và thay đổi số Replica](quan-ly-redis-cluster.md)
+* [Tạo Manual Backup hoặc theo dõi lịch sử backup](quan-ly-redis-cluster.md)
+* [Xem các giới hạn và hạn chế khi dùng Redis Cluster](gioi-han-va-han-che.md)

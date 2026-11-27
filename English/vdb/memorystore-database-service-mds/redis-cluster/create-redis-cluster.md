@@ -129,4 +129,4 @@ After successful creation, you will be redirected to the cluster detail page.
 
 * [View Topology and change the number of Replicas](manage-redis-cluster.md)
 * [Create a Manual Backup or view backup history](manage-redis-cluster.md)
-* [View limitations and constraints for Redis Cluster](https://github.com/vngcloud/docs/blob/main/English/vdb/memorystore-database-service-mds/redis-cluster/redis-cluster-limitations.md)
+* [View limitations and constraints for Redis Cluster](limitations.md)

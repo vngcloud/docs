@@ -274,5 +274,5 @@ Từ trang danh sách Database, chọn biểu tượng Action (⋮) bên cạnh 
 
 ## Tiếp theo
 
-* [Xem giới hạn và hạn chế khi dùng Redis Cluster](https://loop.cloud.microsoft/p/gioi-han-redis-cluster.md)
-* [Tìm hiểu kiến trúc và so sánh với Single-node](https://loop.cloud.microsoft/p/redis-cluster.md)
+* [Xem giới hạn và hạn chế khi dùng Redis Cluster](gioi-han-va-han-che.md)
+* [Tìm hiểu kiến trúc và so sánh với Single-node](README.md)
