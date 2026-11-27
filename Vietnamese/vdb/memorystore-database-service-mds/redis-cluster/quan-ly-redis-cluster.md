@@ -68,8 +68,6 @@ Bạn có thể scale up hoặc scale down số Replica của cluster sau khi t�
 
 Bạn có thể tăng hoặc giảm instance type (CPU/RAM) của cluster ngay trên portal mà không phải tạo cluster mới, không phải chuyển dữ liệu và không phải đổi endpoint trong ứng dụng.
 
-{% hint style="info" %} Resize Instance Type cho Redis Cluster hiện chỉ khả dụng tại region **HAN**. {% endhint %}
-
 * Resize áp cho **cả cluster**: mọi node cùng đổi sang một instance type, không resize riêng từng node.
 * Áp cho cả hai chiều: tăng lên package lớn hơn hoặc giảm xuống package nhỏ hơn.
 * Chỉ resize được khi cluster đang ở trạng thái **ACTIVE**.
@@ -265,9 +263,11 @@ Từ trang danh sách Database, chọn biểu tượng Action (⋮) bên cạnh 
 
 | Action                   | Mô tả                                                     |
 | ------------------------ | ----------------------------------------------------------- |
-| Resize Instance Type     | Tăng hoặc giảm instance type (CPU/RAM) của cluster. Hiện chỉ khả dụng tại region HAN. |
-| Edit configuration group | Chỉnh sửa Redis configuration parameters.                 |
-| Edit DB settings         | Chỉnh sửa tên, backup policy và các database settings. |
+| Resize Instance Type     | Tăng hoặc giảm instance type (CPU/RAM) của cluster.       |
+| Edit Configuration Group | Chỉnh sửa Redis configuration parameters.                 |
+| Edit DB Settings         | Chỉnh sửa tên, backup policy và các database settings. |
+| Edit Number of Nodes     | Thêm hoặc bớt một replica, trong khoảng 3 đến 10 nodes.   |
+| Backup Now               | Tạo backup thủ công cho cluster ngay tại thời điểm chọn.  |
 | Delete                   | Xóa cluster (có dialog xác nhận).                       |
 
 ---

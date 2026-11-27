@@ -70,10 +70,6 @@ Each edit allows only **±1 node** at a time, and the cluster must keep at least
 
 You can increase or decrease the instance type (CPU/RAM) of a cluster directly on the portal, without creating a new cluster, moving data, or changing the endpoint in your application.
 
-{% hint style="info" %}
-Resize Instance Type for Redis Cluster is currently available in the **HAN** region only.
-{% endhint %}
-
 * Resizing applies to the **whole cluster**: all nodes switch to the same instance type. You cannot resize individual nodes.
 * Works in both directions: up to a larger package or down to a smaller one.
 * A cluster can be resized only while it is in **ACTIVE** status.
@@ -273,9 +269,11 @@ From the Database list page, click the **Action (⋮)** icon next to a Redis Clu
 
 | Action                       | Description                                                  |
 | ---------------------------- | ------------------------------------------------------------ |
-| **Resize Instance Type**     | Increase or decrease the cluster's instance type (CPU/RAM). Currently available in the HAN region only. |
-| **Edit configuration group** | Edit Redis configuration parameters.                         |
-| **Edit DB settings**         | Edit the cluster name, backup policy, and database settings. |
+| **Resize Instance Type**     | Increase or decrease the cluster's instance type (CPU/RAM).  |
+| **Edit Configuration Group** | Edit Redis configuration parameters.                         |
+| **Edit DB Settings**         | Edit the cluster name, backup policy, and database settings. |
+| **Edit Number of Nodes**     | Add or remove one replica, within the range of 3 to 10 nodes. |
+| **Backup Now**               | Create a manual backup of the cluster immediately.           |
 | **Delete**                   | Delete the cluster (with confirmation dialog).               |
 
 ***
