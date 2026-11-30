@@ -20,7 +20,7 @@ Trang này áp dụng cho các request gọi model qua MaaS API, gồm cả endp
 | Cam kết | Ý nghĩa với bạn |
 |---|---|
 | Không lưu nội dung | Prompt, file/hình ảnh đính kèm và kết quả model trả về chỉ nằm trong bộ nhớ khi xử lý, xử lý xong là không còn. |
-| Không dùng để huấn luyện model | Dữ liệu của bạn không được GreenNode dùng để huấn luyện hay cải thiện model. Với model third-party, việc sử dụng dữ liệu phụ thuộc chính sách của provider. |
+| Không dùng để huấn luyện model | Dữ liệu của bạn không được GreenNode dùng để huấn luyện hay cải thiện model. Với model Third-party, việc sử dụng dữ liệu phụ thuộc chính sách của provider. |
 | Không chia sẻ với khách hàng khác | Mỗi request được xử lý độc lập; nội dung không được lưu nên không có bản sao nào để khách hàng khác truy cập. |
 | API key của bạn ở lại GreenNode | Key chỉ dùng để xác thực tại GreenNode, không được gửi tới provider third-party. |
 | Mã hoá trên toàn bộ đường truyền | Mọi chặng truyền dữ liệu đều dùng HTTPS (TLS). |
@@ -58,13 +58,13 @@ Dữ liệu trong MaaS đi theo ba luồng tách biệt: **Thiết lập**, **G�
 2. MaaS xác thực key và kiểm tra hạn mức. Bước này chỉ dùng key và tên model, không đọc nội dung request.
 3. Nếu bạn bật [Guardrail](../ai-platform/guardrail/README.md), nội dung được kiểm tra trong bộ nhớ rồi bỏ đi. Guardrail chỉ ghi lại kết quả kiểm tra (đạt / chặn), không ghi nội dung.
 4. MaaS chuyển request tới model bạn gọi:
-   * **Model GreenNode self-host** — model chạy trên hạ tầng của GreenNode tại Việt Nam, xử lý trong bộ nhớ và không ghi nội dung ra đĩa.
-   * **Model third-party** — request được chuyển tiếp qua HTTPS tới provider dưới tài khoản doanh nghiệp của GreenNode, theo hợp đồng chính thức.
+   * **Self-host** — model chạy trên hạ tầng của GreenNode tại Việt Nam, xử lý trong bộ nhớ và không ghi nội dung ra đĩa.
+   * **Third-party** — request được chuyển tiếp qua HTTPS tới provider dưới tài khoản doanh nghiệp của GreenNode, theo hợp đồng chính thức.
 5. Kết quả được trả về ứng dụng của bạn và không được lưu lại.
 6. MaaS ghi một bản ghi sử dụng (tài khoản, model, số token, thời gian). Nội dung request, kết quả và key được loại bỏ khỏi bản ghi trước khi ghi. Bản ghi này dùng để tính phí.
 
 {% hint style="info" %}
-Để biết một model là self-host hay third-party, xem cột **Loại Provider** trong [Các Model được cung cấp](cac-model-duoc-cung-cap.md).
+Để biết một model là **Self-host** hay **Third-party**, xem cột **Loại Provider** trong [Các Model được cung cấp](cac-model-duoc-cung-cap.md).
 {% endhint %}
 
 ### Tính phí
@@ -74,9 +74,9 @@ Dữ liệu trong MaaS đi theo ba luồng tách biệt: **Thiết lập**, **G�
 
 ***
 
-## So sánh model self-host và model third-party
+## So sánh model Self-host và model Third-party
 
-| Tiêu chí | Model GreenNode self-host | Model third-party |
+| Tiêu chí | Model Self-host | Model Third-party |
 |---|---|---|
 | Nơi model xử lý request | Hạ tầng GreenNode tại Việt Nam | Hạ tầng của provider, vị trí phụ thuộc chính sách của provider |
 | GreenNode lưu nội dung | Không | Không |
@@ -86,7 +86,7 @@ Dữ liệu trong MaaS đi theo ba luồng tách biệt: **Thiết lập**, **G�
 | Phù hợp khi | Dữ liệu nhạy cảm, cần dữ liệu được xử lý tại Việt Nam | Cần năng lực của các model thương mại hàng đầu |
 
 {% hint style="warning" %}
-Nếu dữ liệu của bạn có yêu cầu xử lý trong lãnh thổ Việt Nam, hoặc không được phép rời khỏi hạ tầng của GreenNode, hãy chọn model có **Loại Provider** là **GreenNode self-host**.
+Nếu dữ liệu của bạn có yêu cầu xử lý trong lãnh thổ Việt Nam, hoặc không được phép rời khỏi hạ tầng của GreenNode, hãy chọn model có **Loại Provider** là **Self-host**.
 {% endhint %}
 
 ***
@@ -95,8 +95,8 @@ Nếu dữ liệu của bạn có yêu cầu xử lý trong lãnh thổ Việt N
 
 | Dữ liệu | Có lưu không | Thời gian giữ |
 |---|---|---|
-| Nội dung request và kết quả — model self-host | Không | — |
-| Nội dung request và kết quả — model third-party | GreenNode không lưu. Việc lưu trữ tại provider phụ thuộc chính sách của provider | Theo chính sách của provider |
+| Nội dung request và kết quả — model Self-host | Không | — |
+| Nội dung request và kết quả — model Third-party | GreenNode không lưu. Việc lưu trữ tại provider phụ thuộc chính sách của provider | Theo chính sách của provider |
 | Thông tin sử dụng (tài khoản, model, số token, thời gian) | Có | Log: 30 ngày. Dữ liệu tính phí: 3 tháng |
 | API key, hạn mức | Có | Đến khi bạn xoá key |
 | Cấu hình Guardrail | Có | Đến khi bạn xoá cấu hình |
@@ -108,13 +108,13 @@ Nếu dữ liệu của bạn có yêu cầu xử lý trong lãnh thổ Việt N
 
 ### Mã hoá trên đường truyền
 
-Mọi chặng truyền dữ liệu đều được mã hoá bằng HTTPS (TLS): từ ứng dụng của bạn tới MaaS, từ MaaS tới model self-host, và từ MaaS tới provider third-party.
+Mọi chặng truyền dữ liệu đều được mã hoá bằng HTTPS (TLS): từ ứng dụng của bạn tới MaaS, từ MaaS tới model Self-host, và từ MaaS tới provider third-party.
 
 ### Xác thực và kiểm soát truy cập
 
 * Mỗi request phải mang API key (PAYG) hoặc subscription key (Token Plan) hợp lệ. Request không có key hợp lệ hoặc đã hết hạn mức bị từ chối trước khi tới model.
-* Kết nối từ MaaS tới hạ tầng model self-host được xác thực và giới hạn, chỉ MaaS mới gọi được model.
-* Với model third-party, GreenNode gọi provider bằng tài khoản doanh nghiệp của GreenNode. Key của bạn không rời khỏi GreenNode.
+* Kết nối từ MaaS tới hạ tầng model Self-host được xác thực và giới hạn, chỉ MaaS mới gọi được model.
+* Với model Third-party, GreenNode gọi provider bằng tài khoản doanh nghiệp của GreenNode. Key của bạn không rời khỏi GreenNode.
 
 ### Log không chứa nội dung
 
@@ -122,11 +122,11 @@ Nội dung request, kết quả model và key được loại bỏ trước khi 
 
 ### Model không lưu trạng thái
 
-Model self-host không giữ lại lịch sử hội thoại giữa các request. Nếu cần ngữ cảnh hội thoại, ứng dụng của bạn gửi lại lịch sử trong mỗi request. Với các model hỗ trợ prompt caching (token cache trên hoá đơn), phần ngữ cảnh lặp lại chỉ được giữ tạm trong bộ nhớ để tăng tốc và giảm chi phí, không ghi ra đĩa.
+Model Self-host không giữ lại lịch sử hội thoại giữa các request. Nếu cần ngữ cảnh hội thoại, ứng dụng của bạn gửi lại lịch sử trong mỗi request. Với các model hỗ trợ prompt caching (token cache trên hoá đơn), phần ngữ cảnh lặp lại chỉ được giữ tạm trong bộ nhớ để tăng tốc và giảm chi phí, không ghi ra đĩa.
 
 ### Guardrail
 
-[Guardrail](../ai-platform/guardrail/README.md) giúp bạn chặn nội dung độc hại và che dữ liệu nhạy cảm (email, số điện thoại, số thẻ…) trước khi request tới model. Guardrail cũng tuân theo nguyên tắc không lưu nội dung: nội dung được kiểm tra trong bộ nhớ, chỉ kết quả kiểm tra được ghi lại. Bật **Sensitive information** là cách nên dùng nếu ứng dụng của bạn có thể gửi dữ liệu cá nhân tới model third-party.
+[Guardrail](../ai-platform/guardrail/README.md) giúp bạn chặn nội dung độc hại và che dữ liệu nhạy cảm (email, số điện thoại, số thẻ…) trước khi request tới model. Guardrail cũng tuân theo nguyên tắc không lưu nội dung: nội dung được kiểm tra trong bộ nhớ, chỉ kết quả kiểm tra được ghi lại. Bật **Sensitive information** là cách nên dùng nếu ứng dụng của bạn có thể gửi dữ liệu cá nhân tới model Third-party.
 
 ***
 
@@ -134,7 +134,7 @@ Model self-host không giữ lại lịch sử hội thoại giữa các request
 
 ### GreenNode có dùng prompt của tôi để huấn luyện model không?
 
-Không. GreenNode không dùng nội dung bạn gửi để huấn luyện hay cải thiện model. Với model third-party, việc sử dụng dữ liệu phụ thuộc chính sách của provider; nếu cần cam kết này cho mọi request, hãy chọn model self-host.
+Không. GreenNode không dùng nội dung bạn gửi để huấn luyện hay cải thiện model. Với model Third-party, việc sử dụng dữ liệu phụ thuộc chính sách của provider; nếu cần cam kết này cho mọi request, hãy chọn model Self-host.
 
 ### Nhân viên GreenNode có xem được prompt của tôi không?
 
@@ -146,7 +146,7 @@ Nội dung request và kết quả không được lưu nên không cần xoá. 
 
 ### Dữ liệu của tôi có rời khỏi Việt Nam không?
 
-Với model self-host: không, request được xử lý trên hạ tầng GreenNode tại Việt Nam. Với model third-party: phụ thuộc vị trí hạ tầng và chính sách của provider.
+Với model Self-host: không, request được xử lý trên hạ tầng GreenNode tại Việt Nam. Với model Third-party: phụ thuộc vị trí hạ tầng và chính sách của provider.
 
 ### Khi gặp lỗi, GreenNode có cần nội dung request để điều tra không?
 
@@ -164,7 +164,7 @@ GreenNode không có nội dung request của bạn. Khi cần hỗ trợ, hãy 
 
 | Tôi muốn... | Đi đến |
 |---|---|
-| Biết model nào là self-host, model nào là third-party | [Các Model được cung cấp](cac-model-duoc-cung-cap.md) |
+| Biết model nào là Self-host, model nào là Third-party | [Các Model được cung cấp](cac-model-duoc-cung-cap.md) |
 | Che dữ liệu nhạy cảm trước khi gửi tới model | [Guardrail](../ai-platform/guardrail/README.md) |
 | Bắt đầu gọi model qua API | [MaaS API](maas-api.md) |
 | Hiểu cách tính phí theo token | [Cách tính phí](cach-tinh-phi.md) |
