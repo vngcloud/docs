@@ -6,7 +6,7 @@
 
 ## Prerequisites
 
-* A PostgreSQL Cluster on vDB (**version 16 or 17**).
+* A PostgreSQL Cluster on vDB (**version 16, 17, or 18**).
 * The user creating the Publication must be the owner of the tables, or contact GreenNode Support to create a `FOR ALL TABLES` Publication.
 
 ***
