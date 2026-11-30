@@ -70,10 +70,6 @@ Each edit allows only **±1 node** at a time, and the cluster must keep at least
 
 You can increase or decrease the instance type (CPU/RAM) of a cluster directly on the portal, without creating a new cluster, moving data, or changing the endpoint in your application.
 
-{% hint style="info" %}
-Resize Instance Type for Redis Cluster is currently available in the **HAN** region only.
-{% endhint %}
-
 * Resizing applies to the **whole cluster**: all nodes switch to the same instance type. You cannot resize individual nodes.
 * Works in both directions: up to a larger package or down to a smaller one.
 * A cluster can be resized only while it is in **ACTIVE** status.
@@ -119,13 +115,13 @@ If the resize fails, the system automatically reverts the cluster to the previou
 
 ***
 
-## Manual Backup (Back up now)
+## Manual Backup (Backup Now)
 
-The **Back up now** button is located directly in the cluster detail page header, allowing you to create a Full Snapshot immediately without navigating into submenus.
+The **Backup Now** button is located directly in the cluster detail page header, allowing you to create a Full Snapshot immediately without navigating into submenus.
 
 **To create a Manual Backup:**
 
-1. On the cluster detail page header, click **Back up now**.
+1. On the cluster detail page header, click **Backup Now**.
 2. Confirm in the dialog: _"This will create a full snapshot of \[cluster name]"_.
 3. Click **Back up now**.
 
@@ -134,7 +130,7 @@ The system will show a _"Manual backup is being created"_ notification and the n
 ![](<../../../.gitbook/assets/redis-backup-now (1).png>)
 
 {% hint style="warning" %}
-* The **Back up now** button is disabled when a backup job is already running (Auto or Manual). A tooltip will display: _"A backup job is currently in progress"_.
+* The **Backup Now** button is disabled when a backup job is already running (Auto or Manual). A tooltip will display: _"A backup job is currently in progress"_.
 * When the account quota is exceeded, the system returns a `QuotaExceeded` error and does not auto-retry.
 * Only **Full Snapshot** is supported — Incremental manual backup is not available.
 {% endhint %}
@@ -253,13 +249,14 @@ Deleting a cluster **cannot be undone**. All data will be permanently deleted.
 
 **To delete a cluster:**
 
-1. On the cluster detail page, click the **More Actions (⋮)** icon.
-2. Select **Delete**.
-3. In the confirmation dialog:
+1. Open the delete confirmation dialog in one of two ways:
+   * On the cluster detail page, click the **Delete** (trash) icon on the right side of the header.
+   * On the Database list page, click the **Action (⋮)** icon of the cluster, then select **Delete**.
+2. In the confirmation dialog:
    * **(Optional)** Check **Create final backup?** to take a final snapshot before deletion (only available if the cluster still has a Backup Database in vBackup).
    * Check **I acknowledge...** to confirm you understand backup access will be lost.
    * Type **delete** in the confirmation input field.
-4. Click the red **Delete** button to complete.
+3. Click the red **Delete** button to complete.
 
 {% hint style="info" %}
 If the cluster's Backup Database has already been removed from vBackup, the **Create final backup?** checkbox will be disabled and the system will display: _"No backup database found. Final backup is unavailable."_
@@ -273,14 +270,16 @@ From the Database list page, click the **Action (⋮)** icon next to a Redis Clu
 
 | Action                       | Description                                                  |
 | ---------------------------- | ------------------------------------------------------------ |
-| **Resize Instance Type**     | Increase or decrease the cluster's instance type (CPU/RAM). Currently available in the HAN region only. |
-| **Edit configuration group** | Edit Redis configuration parameters.                         |
-| **Edit DB settings**         | Edit the cluster name, backup policy, and database settings. |
+| **Resize Instance Type**     | Increase or decrease the cluster's instance type (CPU/RAM).  |
+| **Edit Configuration Group** | Edit Redis configuration parameters.                         |
+| **Edit DB Settings**         | Edit the cluster name, backup policy, and database settings. |
+| **Edit Number of Nodes**     | Add or remove one replica, within the range of 3 to 10 nodes. |
+| **Backup Now**               | Create a manual backup of the cluster immediately.           |
 | **Delete**                   | Delete the cluster (with confirmation dialog).               |
 
 ***
 
 ## Next Steps
 
-* [View limitations and constraints for Redis Cluster](https://github.com/vngcloud/docs/blob/main/English/vdb/memorystore-database-service-mds/redis-cluster/redis-cluster-limitations.md)
-* [Understand the architecture and compare with Single-node](./)
+* [View limitations and constraints for Redis Cluster](limitations.md)
+* [Understand the architecture and compare with Single-node](README.md)

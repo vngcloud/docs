@@ -79,7 +79,10 @@ Nếu bạn muốn tạo cluster từ một backup có sẵn thay vì database t
 
 Khi chọn restore point, hệ thống tự động điền các cài đặt instance (instance type, storage size...) từ thông tin backup — bạn không cần nhập lại.
 
-{% hint style="warning" %} Storage Size của cluster mới phải lớn hơn hoặc bằng Min.Restore Size (GB) của restore point đã chọn. Nếu không, hệ thống sẽ báo lỗi và không cho phép tạo cluster. {% endhint %}
+{% hint style="warning" %}
+* Storage Size của cluster mới phải lớn hơn hoặc bằng Min.Restore Size (GB) của restore point đã chọn. Nếu không, hệ thống sẽ báo lỗi và không cho phép tạo cluster.
+* Instance type của cluster mới phải có đủ bộ nhớ để chứa dữ liệu của restore point đã chọn. Hệ thống so với dung lượng bộ nhớ Redis đang dùng (`used_memory`) tại thời điểm tạo backup, không so với kích thước file backup. Nếu bạn đổi sang instance type nhỏ hơn mức này, hệ thống sẽ báo lỗi và không cho phép tạo cluster.
+{% endhint %}
 
 Nếu không chọn restore point nào, cluster sẽ được tạo mới với database trống.
 
@@ -122,6 +125,6 @@ Sau khi tạo thành công, bạn sẽ được chuyển đến trang chi tiết
 
 ## Tiếp theo
 
-* [Xem Topology và thay đổi số Replica](https://loop.cloud.microsoft/p/quan-ly-redis-cluster.md)
-* [Tạo Manual Backup hoặc theo dõi lịch sử backup](https://loop.cloud.microsoft/p/quan-ly-redis-cluster.md)
-* [Xem các giới hạn và hạn chế khi dùng Redis Cluster](https://loop.cloud.microsoft/p/gioi-han-redis-cluster.md)
+* [Xem Topology và thay đổi số Replica](quan-ly-redis-cluster.md)
+* [Tạo Manual Backup hoặc theo dõi lịch sử backup](quan-ly-redis-cluster.md)
+* [Xem các giới hạn và hạn chế khi dùng Redis Cluster](gioi-han-va-han-che.md)

@@ -6,12 +6,12 @@
 
 ## Prerequisites
 
-* At least one of the two clusters (Publisher or Subscriber) must be a PostgreSQL Cluster on GreenNode vDB (**version 16 or 17**).
+* At least one of the two clusters (Publisher or Subscriber) must be a PostgreSQL Cluster on GreenNode vDB (**version 16, 17, or 18**).
 * Both clusters must run the **same major version** of PostgreSQL.
 * The user running SQL commands must be the **owner** of the tables to replicate (to create a Publication).
 
 {% hint style="info" %}
-GreenNode vDB supports Logical Replication for **PostgreSQL 16 and 17** only.
+GreenNode vDB supports Logical Replication for **PostgreSQL 16, 17, and 18** only.
 {% endhint %}
 
 ***

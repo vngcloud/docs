@@ -5,7 +5,9 @@ In **GreenNode's** **vDB OpenSearch**, we support configuring your DB operating 
 ## **Default Configuration Group**
 
 * When you create an **OpenSearch Cluster**, the system will automatically assign a **Default Configuration Group** based on the OpenSearch version you select.
-* Currently, we provide **2 Default Configuration Groups** corresponding to:
+* Currently, we provide **4 Default Configuration Groups** corresponding to:
+  * **OpenSearch v2.8**
+  * **OpenSearch v2.12**
   * **OpenSearch v2.15**
   * **OpenSearch v2.17**
 * You **cannot edit or delete** these Default **Configuration Groups**.

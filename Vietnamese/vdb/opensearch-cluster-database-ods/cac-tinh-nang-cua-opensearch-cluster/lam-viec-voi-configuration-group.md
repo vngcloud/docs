@@ -5,7 +5,9 @@ Trong **vDB OpenSearch** của **GreenNode**, chúng tôi hỗ trợ cấu hình
 ## **Configuration Group Mặc Định**
 
 * Khi bạn tạo một **OpenSearch Cluster**, hệ thống sẽ tự động gán **Configuration Group mặc định** theo phiên bản OpenSearch mà bạn chọn.
-* Hiện tại, chúng tôi cung cấp **2 Configuration Group mặc định** tương ứng với:
+* Hiện tại, chúng tôi cung cấp **4 Configuration Group mặc định** tương ứng với:
+  * **OpenSearch v2.8**
+  * **OpenSearch v2.12**
   * **OpenSearch v2.15**
   * **OpenSearch v2.17**
 * Bạn **không thể chỉnh sửa hoặc xóa** các **Configuration Group** mặc định này.
