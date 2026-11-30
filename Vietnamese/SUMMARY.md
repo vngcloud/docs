@@ -1039,6 +1039,7 @@
       * [Quản lý truy cập tới OpenSearch Cluster](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/quan-ly-truy-cap-toi-opensearch-cluster.md)
       * [Làm việc với Configuration Group](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/lam-viec-voi-configuration-group.md)
       * [Làm việc với Plugin](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/lam-viec-voi-plugin.md)
+      * [Giám sát OpenSearch Cluster](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/giam-sat-opensearch-cluster.md)
       * [Xóa OpenSearch Cluster](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/xoa-opensearch-cluster.md)
     * [Quản lý truy cập](vdb/opensearch-cluster-database-ods/quan-ly-truy-cap/README.md)
       * [Tính năng, tài nguyên OpenSearch Cluster và quyền truy cập](vdb/opensearch-cluster-database-ods/quan-ly-truy-cap/tinh-nang-tai-nguyen-opensearch-cluster-va-quyen-truy-cap.md)
