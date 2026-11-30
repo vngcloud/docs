@@ -8,10 +8,10 @@ Summary of updates and new features across all engines in the vDB service.
 
 GreenNode adds **PostgreSQL 18** to PostgreSQL Cluster (RDS), sends cluster metrics to vMonitor Platform, and makes the **Multi-AZ** mode available in the HAN region.
 
-* **PostgreSQL 18:** create clusters with version 18. Cluster parameters, Logical Replication, and CDC with Debezium also apply to version 18.
+* **PostgreSQL 18:** create clusters with version 18. Cluster parameters also apply to version 18.
 * **Monitoring:** cluster metrics are shown in the **Monitor** tab of the detail page, with a default dashboard on vMonitor Platform.
 * **Multi-AZ in HAN:** the Multi-AZ mode is available in the HAN region with two availability zones, HAN01-1A and HAN01-1B.
-* Learn more at [Create and Manage PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-and-manage-postgresql-cluster.md), [Configure Logical Replication](../relational-database-service-rds/postgresql/configure-logical-replication.md), and [Create a Multi-AZ PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-multi-az-postgresql-cluster.md).
+* Learn more at [Create and Manage PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-and-manage-postgresql-cluster.md), [Parameters for PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/postgresql-cluster-parameters.md), and [Create a Multi-AZ PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-multi-az-postgresql-cluster.md).
 
 ---
 

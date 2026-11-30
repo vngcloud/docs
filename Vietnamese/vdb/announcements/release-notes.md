@@ -8,10 +8,10 @@ Tổng hợp các bản cập nhật và tính năng mới của tất cả các
 
 GreenNode hỗ trợ thêm **PostgreSQL 18** cho PostgreSQL Cluster (RDS), đưa metric của cluster lên vMonitor Platform và mở chế độ **Multi-AZ** tại region HAN.
 
-* **PostgreSQL 18:** tạo cluster với version 18. Bộ tham số cluster, Logical Replication và CDC với Debezium áp dụng cho cả version 18.
+* **PostgreSQL 18:** tạo cluster với version 18. Bộ tham số cluster áp dụng cho cả version 18.
 * **Monitoring:** metric của cluster hiển thị ở tab **Monitor** trong trang chi tiết, kèm dashboard mặc định trên vMonitor Platform.
 * **Multi-AZ tại HAN:** chế độ Multi-AZ khả dụng tại region HAN với hai availability zone HAN01-1A và HAN01-1B.
-* Tìm hiểu thêm tại [Khởi tạo và Quản lý PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-va-quan-ly-postgresql-cluster.md), [Cấu hình Logical Replication](../relational-database-service-rds/postgresql/cau-hinh-logical-replication.md) và [Khởi tạo PostgreSQL Cluster Multi-AZ](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-postgresql-cluster-multi-az.md).
+* Tìm hiểu thêm tại [Khởi tạo và Quản lý PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-va-quan-ly-postgresql-cluster.md), [Cấu hình tham số cho PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/cau-hinh-tham-so-cho-cluster.md) và [Khởi tạo PostgreSQL Cluster Multi-AZ](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-postgresql-cluster-multi-az.md).
 
 ---
 
