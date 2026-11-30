@@ -219,10 +219,6 @@ Bạn có thể tăng hoặc giảm instance type (CPU/RAM) của cluster ngay t
 
 Khi tăng instance type, hệ thống kiểm tra quota cho phần CPU/RAM tăng thêm nhân với số node. Nếu không đủ quota, yêu cầu bị từ chối kèm thông báo và cluster giữ nguyên cấu hình cũ. Khi giảm instance type, hệ thống không kiểm tra quota.
 
-{% hint style="warning" %}
-Khi giảm instance type, hệ thống không kiểm tra cấu hình database của bạn. Nếu bạn đã tự đặt `shared_buffers` hoặc `max_connections` ở mức cao, hãy chắc chắn RAM của package mới đủ đáp ứng trước khi giảm. Nếu không, PostgreSQL có thể không khởi động được trên node mới hoặc hết RAM khi tải cao.
-{% endhint %}
-
 **Trong và sau khi resize:**
 
 * Cluster chuyển sang trạng thái **BUILDING**. Trong thời gian này, mọi action ở menu Action (kể cả Resize Instance Type và Delete) đều bị làm mờ và không thao tác được.

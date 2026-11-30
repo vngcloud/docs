@@ -219,10 +219,6 @@ You can increase or decrease the instance type (CPU/RAM) of a cluster directly o
 
 When increasing the instance type, the system checks your quota for the additional CPU/RAM multiplied by the number of nodes. If the quota is insufficient, the request is rejected with a message and the cluster keeps its current configuration. When decreasing the instance type, quota is not checked.
 
-{% hint style="warning" %}
-When decreasing the instance type, the system does not check your database configuration. If you have set `shared_buffers` or `max_connections` to high values, make sure the RAM of the new package can support them before scaling down. Otherwise, PostgreSQL may fail to start on the new nodes or run out of memory under heavy load.
-{% endhint %}
-
 **During and after resizing:**
 
 * The cluster switches to **BUILDING** status. During this time, all actions in the Action menu (including Resize Instance Type and Delete) are greyed out and unavailable.
