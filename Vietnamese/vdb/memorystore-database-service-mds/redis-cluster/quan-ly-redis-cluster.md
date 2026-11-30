@@ -113,13 +113,13 @@ Nếu resize gặp lỗi, hệ thống tự đưa cluster về instance type cũ
 
 ---
 
-## Backup thủ công (Back up now)
+## Backup thủ công (Backup Now)
 
-Nút Back up now nằm trực tiếp trên header trang chi tiết cluster, cho phép tạo Full Snapshot ngay lập tức mà không cần vào submenu.
+Nút Backup Now nằm trực tiếp trên header trang chi tiết cluster, cho phép tạo Full Snapshot ngay lập tức mà không cần vào submenu.
 
 Để tạo Manual Backup:
 
-1. Tại header trang chi tiết cluster, chọn Back up now.
+1. Tại header trang chi tiết cluster, chọn Backup Now.
 2. Xác nhận trong dialog
 3. Chọn Back up now.
 
@@ -129,7 +129,7 @@ Hệ thống sẽ hiển thị thông báo và backup mới xuất hiện trong 
 
 {% hint style="warning" %}
 
-* Nút Back up now bị vô hiệu hóa khi đang có backup job đang chạy (Auto hoặc Manual). Tooltip sẽ hiển thị: "A backup job is currently in progress".
+* Nút Backup Now bị vô hiệu hóa khi đang có backup job đang chạy (Auto hoặc Manual). Tooltip sẽ hiển thị: "A backup job is currently in progress".
 * Khi tài khoản hết quota, hệ thống trả lỗi `<span attribution="{"id":"huyenttn3@vng.com.vn","name":"Huyền. Trần Thị Ngọc (3)","timestamp":1778229000000,"email":"huyenttn3@vng.com.vn","oid":"15e1faed-f48a-4412-b344-1ef30f492985","dataSource":0}">QuotaExceeded</span>` và không tự động retry.
 * Chỉ hỗ trợ Full Snapshot — không hỗ trợ Incremental backup thủ công. {% endhint %}
 
@@ -245,13 +245,14 @@ Các biểu đồ chính có sẵn ở tab Monitor:
 
 Để xóa cluster:
 
-1. Tại trang chi tiết cluster, chọn biểu tượng More Actions (⋮).
-2. Chọn Delete.
-3. Trong dialog xác nhận:
+1. Mở dialog xác nhận xóa theo một trong hai cách:
+   * Tại trang chi tiết cluster, chọn biểu tượng xóa (thùng rác) ở góc phải header.
+   * Tại trang danh sách Database, chọn biểu tượng Action (⋮) của cluster, rồi chọn Delete.
+2. Trong dialog xác nhận:
    * (Tùy chọn) Chọn Create final backup? để tạo snapshot cuối trước khi xóa (chỉ khả dụng nếu cluster còn Backup Database trong vBackup).
    * Chọn I acknowledge... để xác nhận mất quyền truy cập vào các bản backup.
    * Nhập chữ delete vào ô xác nhận.
-4. Chọn Delete (màu đỏ) để hoàn tất.
+3. Chọn Delete (màu đỏ) để hoàn tất.
 
 {% hint style="info" %} Nếu Backup Database của cluster đã bị xóa khỏi vBackup, checkbox Create final backup? sẽ bị vô hiệu hóa và hệ thống hiển thị ghi chú: "No backup database found. Final backup is unavailable." {% endhint %}
 
