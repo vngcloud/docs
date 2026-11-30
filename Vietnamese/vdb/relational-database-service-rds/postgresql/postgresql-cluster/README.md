@@ -63,7 +63,7 @@ PostgreSQL Cluster có hai chế độ triển khai, chọn tại trường **Av
 * **Single-AZ**: toàn bộ Node nằm trong một Availability Zone. Phù hợp khi bạn cần High Availability ở mức Node và muốn cấu hình đơn giản nhất.
 * **Multi-AZ**: Node được trải trên từ hai Availability Zone trở lên. Cluster vẫn phục vụ được khi một Availability Zone gặp sự cố.
 
-Multi-AZ hiện chỉ khả dụng tại region HCM và yêu cầu VPC đã bật DNS. Hướng dẫn chi tiết tại [Khởi tạo PostgreSQL Cluster Multi-AZ](khoi-tao-postgresql-cluster-multi-az.md).
+Multi-AZ khả dụng tại region HCM và HAN, yêu cầu VPC đã bật DNS. Hướng dẫn chi tiết tại [Khởi tạo PostgreSQL Cluster Multi-AZ](khoi-tao-postgresql-cluster-multi-az.md).
 
 ***
 ## Tích hợp Backup Center
@@ -131,4 +131,4 @@ Database Proxy cung cấp connection pooling và load balancing cho cluster. Tí
 
 ### 5. Multi-AZ khác Single-AZ ở đâu?
 
-**Single-AZ** đặt toàn bộ Node trong một Availability Zone; **Multi-AZ** trải Node trên từ hai Availability Zone trở lên, nên cluster vẫn chạy khi một Availability Zone gặp sự cố. Multi-AZ hiện chỉ có ở region HCM, yêu cầu VPC đã bật DNS và tối thiểu 2 zone. Xem [Khởi tạo PostgreSQL Cluster Multi-AZ](khoi-tao-postgresql-cluster-multi-az.md).
+**Single-AZ** đặt toàn bộ Node trong một Availability Zone; **Multi-AZ** trải Node trên từ hai Availability Zone trở lên, nên cluster vẫn chạy khi một Availability Zone gặp sự cố. Multi-AZ có ở region HCM và HAN, yêu cầu VPC đã bật DNS và tối thiểu 2 zone. Xem [Khởi tạo PostgreSQL Cluster Multi-AZ](khoi-tao-postgresql-cluster-multi-az.md).

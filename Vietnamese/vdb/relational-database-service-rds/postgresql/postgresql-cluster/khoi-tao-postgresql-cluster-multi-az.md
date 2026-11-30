@@ -1,6 +1,6 @@
 # Khởi tạo PostgreSQL Cluster Multi-AZ
 
-Hướng dẫn này giúp bạn tạo một PostgreSQL Cluster có các Node trải trên nhiều Availability Zone tại region Hồ Chí Minh, để cluster vẫn phục vụ được khi một Availability Zone gặp sự cố.
+Hướng dẫn này giúp bạn tạo một PostgreSQL Cluster có các Node trải trên nhiều Availability Zone tại region HCM hoặc HAN, để cluster vẫn phục vụ được khi một Availability Zone gặp sự cố.
 
 ---
 
@@ -25,7 +25,7 @@ PostgreSQL Cluster trên vDB có hai chế độ triển khai, chọn tại trư
 | Chịu lỗi ở mức Availability Zone | Không | Có |
 | Nơi chọn zone | Bước **Basic configuration** | Bước **Network & Security**, cùng chỗ với Subnet |
 | Yêu cầu với VPC | Không | VPC phải bật **DNS** |
-| Region khả dụng | HCM, HAN | Chỉ HCM |
+| Region khả dụng | HCM, HAN | HCM, HAN |
 | Số Subnet cần chọn | 1 | Mỗi zone một Subnet — tối thiểu 2 zone, nên tối thiểu 2 Subnet |
 
 ---
@@ -33,8 +33,8 @@ PostgreSQL Cluster trên vDB có hai chế độ triển khai, chọn tại trư
 ## Điều kiện cần
 
 * Đã có tài khoản GreenNode và truy cập được dịch vụ vDB.
-* Làm việc ở region **HCM** — Multi-AZ hiện chỉ khả dụng tại Hồ Chí Minh.
-* Đã có một VPC tại HCM **đã bật DNS**.
+* Làm việc ở region **HCM** hoặc **HAN**.
+* Đã có một VPC **đã bật DNS** tại region bạn chọn.
 * VPC đó có Subnet ở **ít nhất hai Availability Zone** khác nhau.
 * Đã có **Backup Policy** và **Backup Location** ở trạng thái **Available** trên Backup Center — Backup Settings là bắt buộc khi tạo PostgreSQL Cluster.
 
@@ -49,7 +49,7 @@ Dropdown **VPC** ở bước **Network & Security** **chỉ liệt kê những V
 ### Bước 1: Chọn chế độ Multi-AZ
 
 1. Truy cập vDB Relational tại [https://vdb.console.greennode.ai/relational/database](https://vdb.console.greennode.ai/relational/database), hoặc từ trang chủ GreenNode chọn dịch vụ **vServer** rồi chọn **vDB Relational**.
-2. Chọn **Region** là **HCM** trên thanh điều hướng phía trên.
+2. Chọn **Region** là **HCM** hoặc **HAN** trên thanh điều hướng phía trên.
 3. Nhấn **Create Database**.
 4. Tại mục **Basic configuration**, chọn **ENGINE** là **PostgreSQL**.
 5. Chọn **Deployment type** là **PostgreSQL Cluster**.
@@ -87,7 +87,7 @@ Mỗi cluster luôn có đúng một Primary (Writer) xử lý mọi thao tác g
 
 1. Cuộn tới mục **Network & Security**.
 2. Chọn **VPC** cho cluster. Dropdown chỉ hiển thị những VPC đã bật DNS; nếu chưa có VPC phù hợp, nhấn link quản lý VPC ngay dưới trường này.
-3. Tại bảng **Subnets**, tick chọn các zone muốn triển khai. Mặc định hệ thống tick sẵn **hai zone đầu tiên** trong danh sách — tại region HCM là **HCM03-1A** và **HCM03-1B**.
+3. Tại bảng **Subnets**, tick chọn các zone muốn triển khai. Mặc định hệ thống tick sẵn **hai zone đầu tiên** trong danh sách — tại region HCM là **HCM03-1A** và **HCM03-1B**, tại region HAN là **HAN01-1A** và **HAN01-1B**.
 4. Với mỗi zone đã tick, chọn một **Subnet** ở cột bên phải.
 5. Bật **Public accessibility** nếu muốn truy cập cluster từ Internet.
 
@@ -160,7 +160,7 @@ Hướng dẫn cài client tool, chuỗi kết nối và tham số `sslmode=requ
 
 | Mục | Giới hạn |
 |---|---|
-| Region | Chỉ HCM. Region HAN có PostgreSQL Cluster nhưng chưa hỗ trợ Multi-AZ |
+| Region | HCM và HAN. Region HAN có 2 Availability Zone (HAN01-1A, HAN01-1B) nên cluster Multi-AZ tại HAN trải trên đúng 2 zone |
 | Số lượng Node | Tối thiểu 2, tối đa 10 |
 | Số Availability Zone | Tối thiểu 2 |
 | VPC | Phải bật DNS |

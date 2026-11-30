@@ -1,6 +1,6 @@
 # Create a Multi-AZ PostgreSQL Cluster
 
-This guide shows you how to create a PostgreSQL Cluster whose Nodes are spread across multiple Availability Zones in the Ho Chi Minh region, so the cluster keeps serving traffic when one Availability Zone fails.
+This guide shows you how to create a PostgreSQL Cluster whose Nodes are spread across multiple Availability Zones in the HCM or HAN region, so the cluster keeps serving traffic when one Availability Zone fails.
 
 ---
 
@@ -25,7 +25,7 @@ A PostgreSQL Cluster on vDB has two deployment modes, selected in the **Availabi
 | Availability Zone fault tolerance | No | Yes |
 | Where zones are selected | The **Basic configuration** step | The **Network & Security** step, together with the Subnet |
 | VPC requirement | None | The VPC must have **DNS** enabled |
-| Available regions | HCM, HAN | HCM only |
+| Available regions | HCM, HAN | HCM, HAN |
 | Subnets to select | 1 | One Subnet per zone — at least 2 zones, so at least 2 Subnets |
 
 ---
@@ -33,8 +33,8 @@ A PostgreSQL Cluster on vDB has two deployment modes, selected in the **Availabi
 ## Prerequisites
 
 * A GreenNode account with access to the vDB service.
-* You are working in the **HCM** region — Multi-AZ is currently available in Ho Chi Minh only.
-* A VPC in HCM that **has DNS enabled**.
+* You are working in the **HCM** or **HAN** region.
+* A VPC in that region that **has DNS enabled**.
 * That VPC has Subnets in **at least two different Availability Zones**.
 * A **Backup Policy** and a **Backup Location** in the **Available** status on Backup Center — Backup Settings are mandatory for every PostgreSQL Cluster.
 
@@ -49,7 +49,7 @@ The **VPC** dropdown in the **Network & Security** step **only lists VPCs that h
 ### Step 1: Select the Multi-AZ mode
 
 1. Go to vDB Relational at [https://vdb.console.greennode.ai/relational/database](https://vdb.console.greennode.ai/relational/database), or from the GreenNode homepage open the **vServer** service and select **vDB Relational**.
-2. Select **HCM** in the **Region** selector in the top navigation bar.
+2. Select **HCM** or **HAN** in the **Region** selector in the top navigation bar.
 3. Click **Create Database**.
 4. In **Basic configuration**, select **PostgreSQL** as the **ENGINE**.
 5. Select **PostgreSQL Cluster** as the **Deployment type**.
@@ -87,7 +87,7 @@ Every cluster has exactly one Primary (Writer) that handles all write operations
 
 1. Scroll to **Network & Security**.
 2. Select the **VPC** for this cluster. The dropdown only shows VPCs that have DNS enabled; if no suitable VPC exists, use the VPC management link below the field.
-3. In the **Subnets** table, tick the zones you want to deploy to. The **first two zones** in the list are ticked by default — in the HCM region these are **HCM03-1A** and **HCM03-1B**.
+3. In the **Subnets** table, tick the zones you want to deploy to. The **first two zones** in the list are ticked by default — in the HCM region these are **HCM03-1A** and **HCM03-1B**, in the HAN region **HAN01-1A** and **HAN01-1B**.
 4. For each ticked zone, select a **Subnet** in the right-hand column.
 5. Enable **Public accessibility** if you want to reach the cluster from the Internet.
 
@@ -160,7 +160,7 @@ For client tools, connection strings and the `sslmode=require` parameter, see [C
 
 | Item | Limitation |
 |---|---|
-| Region | HCM only. The HAN region offers PostgreSQL Cluster but does not support Multi-AZ yet |
+| Region | HCM and HAN. The HAN region has 2 Availability Zones (HAN01-1A, HAN01-1B), so a Multi-AZ cluster in HAN spans exactly 2 zones |
 | Number of Nodes | At least 2, at most 10 |
 | Availability Zones | At least 2 |
 | VPC | Must have DNS enabled |

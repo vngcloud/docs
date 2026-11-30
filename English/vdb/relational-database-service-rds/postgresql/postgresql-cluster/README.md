@@ -68,7 +68,7 @@ A PostgreSQL Cluster has two deployment modes, selected in the **Availability & 
 * **Single-AZ**: every Node sits in one Availability Zone. Suitable when you need High Availability at the Node level with the simplest configuration.
 * **Multi-AZ**: Nodes are spread across two or more Availability Zones. The cluster keeps serving traffic when one Availability Zone fails.
 
-Multi-AZ is currently available in the HCM region only and requires a VPC with DNS enabled. For the full guide, see [Create a Multi-AZ PostgreSQL Cluster](create-multi-az-postgresql-cluster.md).
+Multi-AZ is available in the HCM and HAN regions and requires a VPC with DNS enabled. For the full guide, see [Create a Multi-AZ PostgreSQL Cluster](create-multi-az-postgresql-cluster.md).
 
 ***
 ## Backup Center Integration
@@ -136,4 +136,4 @@ Database Proxy provides connection pooling and load balancing for the cluster. T
 
 ### 5. How does Multi-AZ differ from Single-AZ?
 
-**Single-AZ** places every Node in one Availability Zone; **Multi-AZ** spreads Nodes across two or more Availability Zones, so the cluster keeps running when one Availability Zone fails. Multi-AZ is currently available in the HCM region only, requires a VPC with DNS enabled, and needs at least 2 zones. See [Create a Multi-AZ PostgreSQL Cluster](create-multi-az-postgresql-cluster.md).
+**Single-AZ** places every Node in one Availability Zone; **Multi-AZ** spreads Nodes across two or more Availability Zones, so the cluster keeps running when one Availability Zone fails. Multi-AZ is available in the HCM and HAN regions, requires a VPC with DNS enabled, and needs at least 2 zones. See [Create a Multi-AZ PostgreSQL Cluster](create-multi-az-postgresql-cluster.md).
