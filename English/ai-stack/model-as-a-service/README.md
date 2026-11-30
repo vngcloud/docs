@@ -58,3 +58,4 @@ After testing in the Playground, you can access models via AI Platform MaaS:
 ### Data Security and Privacy
 
 * Data in transit is encrypted with **TLS 1.2 or later**.
+* Prompts and outputs are processed in memory only, and are not stored or used by GreenNode to train models. See [Data, Privacy, and Security](data-privacy-and-security.md) for details.

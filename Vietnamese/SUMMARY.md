@@ -866,6 +866,7 @@
     * [Cách tính phí](ai-stack/model-as-a-service/cach-tinh-phi.md)
     * [Bảng giá Model](ai-stack/model-as-a-service/bang-gia-model.md)
     * [Cam kết SLA](ai-stack/model-as-a-service/cam-ket-sla.md)
+    * [Dữ liệu, quyền riêng tư và bảo mật](ai-stack/model-as-a-service/du-lieu-quyen-rieng-tu-va-bao-mat.md)
     * [Bắt đầu](ai-stack/model-as-a-service/get-started/README.md)
       * [Bắt đầu nhanh](ai-stack/model-as-a-service/get-started/quickstart.md)
       * [FAQ](ai-stack/model-as-a-service/get-started/faq.md)

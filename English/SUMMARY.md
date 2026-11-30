@@ -778,6 +778,7 @@
     * [Pricing](ai-stack/model-as-a-service/pricing.md)
     * [Model Pricing List](ai-stack/model-as-a-service/model-pricing-list.md)
     * [SLA](ai-stack/model-as-a-service/sla.md)
+    * [Data, Privacy, and Security](ai-stack/model-as-a-service/data-privacy-and-security.md)
     * [Get started](ai-stack/model-as-a-service/get-started/README.md)
       * [Quickstart](ai-stack/model-as-a-service/get-started/quickstart.md)
       * [FAQ](ai-stack/model-as-a-service/get-started/faq.md)
