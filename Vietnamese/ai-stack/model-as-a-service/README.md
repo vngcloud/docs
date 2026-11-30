@@ -61,3 +61,4 @@ Sau khi thử nghiệm trong Playground, bạn có thể truy cập các mô hì
 ### Bảo mật và quyền riêng tư dữ liệu
 
 * Dữ liệu được mã hóa trên kênh truyền bằng **TLS 1.2 trở lên**.
+* Prompt và kết quả chỉ được xử lý trong bộ nhớ, không được GreenNode lưu lại hay dùng để huấn luyện model. Xem chi tiết tại [Dữ liệu, quyền riêng tư và bảo mật](du-lieu-quyen-rieng-tu-va-bao-mat.md).
