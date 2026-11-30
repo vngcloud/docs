@@ -14,8 +14,6 @@ Các dịch vụ đang được cung cấp trên GreenNode Cloud, bao gồm:
 
 \- "vCDN": là dịch vụ phân phối dịch vụ nội dung trên cơ sở mạng lưới gồm nhiều máy chủ lưu trữ đặt tại nhiều vị trí địa lý khác nhau trong và ngoài lãnh thổ Việt Nam, cùng làm việc chung để phân phối và truyền tải dữ liệu thông tin, hình ảnh, phim (movies, clips), truyền hình trực tiếp (real-time media streaming) và các nội dung khác một cách nhanh chóng và hiệu quả nhất đến người dùng cuối.
 
-\- Web Application Firewall (WAF) là một giải pháp bảo mật được thiết kế để bảo vệ ứng dụng web và API bằng cách giám sát, phân tích, lọc và chặn các lưu lượng HTTP/HTTPS độc hại trước khi chúng truy cập vào máy chủ ứng dụng (origin server).
-
 \- "vServer": là dịch vụ cung cấp hạ tầng máy chủ ảo theo yêu cầu và có thể mở rộng về khả năng xử lý với các cấu hình phần cứng ảo như CPU, RAM, Disk. Giúp linh hoạt trong việc lựa chọn các cấu hình máy chủ ảo khác nhau và đảm bảo sự an toàn trong quản lý dịch vụ bởi kiến trúc ảo hoá đám mây của GreenNode.
 
 \- "vStorage": là giải pháp lưu trữ linh hoạt, an toàn, truy cập nhanh trên điện toán đám mây.

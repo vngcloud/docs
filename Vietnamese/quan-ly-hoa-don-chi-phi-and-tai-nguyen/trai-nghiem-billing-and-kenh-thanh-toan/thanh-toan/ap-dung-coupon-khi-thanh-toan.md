@@ -2,7 +2,7 @@
 
 Coupon là mã giảm giá được GreenNode cung cấp.&#x20;
 
-Coupon chỉ có thể sử dụng cho sản phẩm **vServer, vStorage, vCDN, vDB, vMonitor, vWAF** khi thực hiện thanh toán dịch vụ từ các sản phẩm trên.
+Coupon chỉ có thể sử dụng cho sản phẩm **vServer, vStorage, vCDN, vDB, vMonitor** khi thực hiện thanh toán dịch vụ từ các sản phẩm trên.
 
 Để sử dụng coupon, bạn chỉ cần thực hiện theo các bước sau:
 
