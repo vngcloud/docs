@@ -8,7 +8,7 @@ GLM-5.3 is Z.ai's open-weight flagship model of the GLM-5 series, built for agen
 
 | Spec | Value |
 | --- | --- |
-| Context length | 300K tokens |
+| Context length | 1M tokens |
 | Max output | 128K tokens |
 | Input | text |
 | Output | text |
