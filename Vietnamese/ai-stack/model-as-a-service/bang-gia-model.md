@@ -19,6 +19,9 @@ Bảng giá hiện hành của các model trên GreenNode MaaS. Các lần thay 
 | DeepSeek V4.1 Flash      | Input  |     8.507 |
 | DeepSeek V4.1 Flash      | Output |    34.026 |
 | DeepSeek V4.1 Flash      | Cache  |       170 |
+| DeepSeek V4.1 Flash 1017 | Input  |     7.950 |
+| DeepSeek V4.1 Flash 1017 | Output |    31.800 |
+| DeepSeek V4.1 Flash 1017 | Cache  |       159 |
 | Qwen 3.8 27B             | Input  |    13.250 |
 | Qwen 3.8 27B             | Output |    79.500 |
 | Qwen 3.8 27B             | Cache  |     2.650 |
