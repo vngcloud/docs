@@ -1,5 +1,14 @@
 # Release notes
 
+## Nov 26, 2026
+
+VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
+
+**Nâng cấp mới:**
+
+* **Rút ngắn thời hạn tự động xóa cluster không có node active từ 30 ngày còn 7 ngày:** Hệ thống sẽ tự động quét và xóa các cluster không có node nào active trong vòng **7 ngày** (trước đây là 30 ngày). Trong thời hạn quét và trước khi xóa, email cảnh báo vẫn được gửi đến bạn để đảm bảo bạn có thể chủ động xử lý nếu cần giữ lại cluster.
+  * Nếu bạn đang có cluster không có node active và muốn giữ lại cluster, vui lòng thêm node active trở lại cluster trước khi hết thời hạn 7 ngày.
+
 ## Nov 19, 2026
 
 VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
@@ -201,6 +210,7 @@ VKS (GreenNode Kubernetes Service) vừa ra mắt bản cập nhật mới nhấ
 **Tính năng mới:**
 
 * **Tự động xóa cluster không có node active sau 30 ngày:** Hệ thống sẽ tự động quét và xóa các cluster không có node nào active trong vòng 30 ngày. Trong thời hạn quét và trước khi xóa, email cảnh báo sẽ được gửi đến bạn để đảm bảo bạn có thể chủ động xử lý nếu cần giữ lại cluster.
+  * _Cập nhật Nov 26, 2026: thời hạn này đã được rút ngắn từ 30 ngày còn 7 ngày — xem [bản cập nhật Nov 26, 2026](#nov-26-2026)._
 * **Hỗ trợ Placement Group cho từng Node Group:** cho phép bạn kiểm soát vị trí triển khai node một cách hiệu quả hơn nhằm tối ưu hiệu năng và đảm bảo độ sẵn sàng cao, đặc biệt hữu ích cho các workload yêu cầu phân tán vật lý hoặc đồng vị trí để giảm độ trễ.
 * **Phát hành thêm version Kubernetes v1.30.10:** Phiên bản mới v1.30.10 đã sẵn sàng trên cả hai region HCM, HAN với đầy đủ 2 loại Image (Ubuntu with containerd và Container-Optimized OS with containerd). Phiên bản này đang được phát hành trong **release channel: Rapid** – thích hợp cho môi trường thử nghiệm hoặc các dự án cần cập nhật sớm.
 
