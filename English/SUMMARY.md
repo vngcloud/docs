@@ -952,7 +952,6 @@
       * [Manage Access to OpenSearch Cluster](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/quan-ly-truy-cap-toi-opensearch-cluster.md)
       * [Working with Configuration Group](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/lam-viec-voi-configuration-group.md)
       * [Working with Plugins](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/lam-viec-voi-plugin.md)
-      * [Monitor OpenSearch Cluster](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/giam-sat-opensearch-cluster.md)
       * [Delete OpenSearch Cluster](vdb/opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/xoa-opensearch-cluster.md)
     * [Access Management](vdb/opensearch-cluster-database-ods/quan-ly-truy-cap/README.md)
       * [Features, Resources and Access Rights](vdb/opensearch-cluster-database-ods/quan-ly-truy-cap/tinh-nang-tai-nguyen-opensearch-cluster-va-quyen-truy-cap.md)

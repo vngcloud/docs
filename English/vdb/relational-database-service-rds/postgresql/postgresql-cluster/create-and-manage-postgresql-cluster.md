@@ -152,7 +152,7 @@ When clicking on a cluster in the list, the detail page shows the following info
 | **Connectivity & Security** | Connection endpoints and security settings                                                         |
 | **Backup**                  | Backup history, create manual backup, view backup information                                      |
 | **History**                 | Activity logs                                                                                      |
-| **Monitor**                 | Metrics and monitoring charts, see the **Monitor a PostgreSQL Cluster (Monitoring)** section below |
+| **Monitor**                 | Metrics and monitoring charts |
 
 ***
 
@@ -195,6 +195,40 @@ The system will automatically add or remove Reader nodes. The Writer node is not
 2. Enter the new storage capacity (only increasing is supported, decreasing is not).
 3. Confirm the change.
 
+### Resize Instance Type
+
+You can increase or decrease the instance type (CPU/RAM) of a cluster directly on the portal, without creating a new cluster, moving data, or changing the connection string in your application.
+
+* Resizing applies to the **whole cluster**: all nodes switch to the same instance type. You cannot resize individual nodes.
+* Both directions are supported: scale up to a larger package or scale down to a smaller one.
+* A cluster can be resized only while it is in **ACTIVE** status.
+
+**To change the Instance Type:**
+
+1. Open the **Resize instance type** dialog in one of two ways:
+   * On the Database list page, click the **Action (⋮)** icon of the cluster, then select **Resize Instance Type**.
+   * On the cluster detail page, click **Resize Instance Type** on the action bar.
+2. In the dialog, select the **Instance family** and **CPU Platform**, then select a new package in the table. The package in use is greyed out and cannot be selected.
+3. Review the cost:
+   * **CURRENT INSTANCE TYPE:** package and price of the instance type in use.
+   * **NEW INSTANCE TYPE:** package and price of the selected package.
+   * **Total:** the price of the new package plus the current storage fee of the cluster.
+
+   Prices shown are the monthly price of one node multiplied by the number of nodes in the cluster.
+4. Click **RESIZE** to apply, or **CANCEL** to close the dialog without changes.
+
+When increasing the instance type, the system checks your quota for the additional CPU/RAM multiplied by the number of nodes. If the quota is insufficient, the request is rejected with a message and the cluster keeps its current configuration. When decreasing the instance type, quota is not checked.
+
+**During and after resizing:**
+
+* The cluster switches to **BUILDING** status. During this time, all actions in the Action menu (including Resize Instance Type and Delete) are greyed out and unavailable.
+* The system switches the Writer to a new node exactly once, so write operations to the database may fail for a short moment. The connection string stays the same.
+* When the resize completes, the cluster returns to **ACTIVE** and the Instance type field shows the new package. All data, together with any `max_connections` and `shared_buffers` values you have set, is preserved.
+* The new package's price applies from the moment the resize succeeds. The Free Backup size also changes with the new package. Temporary nodes created during the resize are not charged and do not count toward your quota.
+* The **History** tab records the operation with Action **Resize** and Description "Change instance type from" followed by the old and new package names. The status changes from **IN PROGRESS** to **FINISHED**.
+
+If the resize fails, the system automatically reverts the cluster to the previous instance type and **ACTIVE** status; data is not affected and the price does not change. The Resize row in the History tab changes to **FAILED**, with the error shown in the **Message** column.
+
 ### Edit Configuration Group
 
 1. On the cluster detail page, click **More Actions (⋮)** > **Edit Configuration Group**.
@@ -205,32 +239,6 @@ The system will automatically add or remove Reader nodes. The Writer node is not
 
 1. On the cluster detail page, click **Reboot** on the action bar.
 2. Confirm the restart.
-
-### Monitor a PostgreSQL Cluster (Monitoring)
-
-When you create a PostgreSQL Cluster, the system automatically collects the cluster's metrics through vMonitor Platform and displays them in the **Monitor** tab of the cluster detail page. Some metrics are enabled by default, with no extra configuration needed.
-
-To view metrics:
-
-1. Go to the PostgreSQL Cluster detail page.
-2. Select the **Monitor** tab.
-3. Select **Cluster metric** to view metrics for the whole cluster, or **Node metric** to view metrics for each node.
-4. Select the time range in the top-right corner, from 15 minutes to 1 day.
-
-Main charts available in the Monitor tab:
-
-| View           | Group            | Charts                                                 |
-| -------------- | ---------------- | ------------------------------------------------------ |
-| Cluster metric | Connections      | Max Connections, Connection Usage Per Node             |
-| Cluster metric | Memory and cache | Shared Buffers, Cache Hit Rate                         |
-| Cluster metric | Replication      | Replication Lag                                        |
-| Node metric    | Node status      | Online Nodes                                           |
-| Node metric    | Resources        | CPU Usage, Mem Usage (Percent), Volume Usage (Percent) |
-
-To view more metrics beyond the default set, build your own dashboards, or create alarms, select **Monitored by vMonitor Platform** to go to vMonitor Platform and enable Detailed Monitoring. See also:
-
-* [Monitoring vDB with vMonitor Platform](../../working-with-rds/giam-sat-hoat-dong-vdb-bang-vmonitor-platform.md)
-* [List vDB's metrics](../../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/metrics/danh-sach-metrics-ho-tro/danh-sach-metrics-cua-vdb.md)
 
 ***
 
