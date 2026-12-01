@@ -8,7 +8,7 @@ GLM-5.3 is Z.ai's open-weight flagship model of the GLM-5 series, built for agen
 
 | Thông số | Giá trị |
 | --- | --- |
-| Ngữ cảnh | 300K tokens |
+| Ngữ cảnh | 1M tokens |
 | Output tối đa | 128K tokens |
 | Đầu vào | text |
 | Đầu ra | text |
