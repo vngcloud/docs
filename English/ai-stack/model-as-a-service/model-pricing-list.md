@@ -55,9 +55,6 @@ Unit: **VND / 1,000,000 tokens**. See how the pricing formula is applied in [Pri
 | GLM-5.2                  | Input  |      39,697 |
 | GLM-5.2                  | Output |     124,762 |
 | GLM-5.2                  | Cache  |       5,387 |
-| MiniMax M2.5             | Input  |       8,506 |
-| MiniMax M2.5             | Output |      34,026 |
-| MiniMax M2.5             | Cache  |         851 |
 | Gemma 4 31B-IT           | Input  |       5,671 |
 | Gemma 4 31B-IT           | Output |      14,178 |
 | Gemma 4 31B-IT           | Cache  |       2,552 |
