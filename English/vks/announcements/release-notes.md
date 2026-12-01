@@ -1,6 +1,6 @@
 # Release notes
 
-## Nov 26, 2026
+## Dec 1, 2026
 
 VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
 
@@ -212,7 +212,7 @@ VKS (GreenNode Kubernetes Service) has just released its latest update, bringing
 **New Features:**
 
 * **Automatically delete clusters with no active nodes after 30 days:** The system will automatically scan and delete clusters that have no active nodes for 30 consecutive days. During the scanning period and before deletion, warning emails will be sent to you to ensure you can take action if you need to keep the cluster.
-  * _Updated Nov 26, 2026: this period has been shortened from 30 days to 7 days — see the [Nov 26, 2026 update](#nov-26-2026)._
+  * _Updated Dec 1, 2026: this period has been shortened from 30 days to 7 days — see the [Dec 1, 2026 update](#dec-1-2026)._
 * **Placement Group support for each Node Group:** This feature allows you to more effectively control the physical placement of nodes to optimize performance and ensure high availability—especially useful for workloads that require physical distribution or co-location to reduce latency.
 * **Release of Kubernetes version v1.30.10:** The new version v1.30.10 is now available in both HCM and HAN regions with two supported Images (Ubuntu with containerd and Container-Optimized OS with containerd). This version is published under the Rapid release channel—ideal for testing environments or projects that need early access to updates.
 
