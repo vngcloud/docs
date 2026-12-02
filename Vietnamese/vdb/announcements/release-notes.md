@@ -4,15 +4,14 @@ Tổng hợp các bản cập nhật và tính năng mới của tất cả các
 
 ***
 
-## Tháng 11, 2026 - vDB PostgreSQL Cluster (RDS) — PostgreSQL 18, Resize Instance Type và Multi-AZ tại HAN
+## Tháng 11, 2026 - vDB PostgreSQL Cluster (RDS) — Resize Instance Type và Multi-AZ tại HAN
 
-GreenNode hỗ trợ thêm **PostgreSQL 18** cho PostgreSQL Cluster (RDS), bổ sung tính năng **Resize Instance Type** và mở chế độ **Multi-AZ** tại region HAN.
+GreenNode bổ sung tính năng **Resize Instance Type** cho PostgreSQL Cluster (RDS) và mở chế độ **Multi-AZ** tại region HAN.
 
 * **Resize Instance Type:** đổi instance type (CPU/RAM) cho cả cluster theo cả hai chiều tăng và giảm, không phải tạo cluster mới, không phải chuyển dữ liệu và giữ nguyên connection string. Tính năng khả dụng tại cả HCM và HAN.
 * Trong lúc resize, Writer chuyển sang node mới đúng một lần nên thao tác ghi có thể lỗi trong một khoảng ngắn. Nếu resize gặp lỗi, hệ thống tự đưa cluster về cấu hình cũ, dữ liệu không bị ảnh hưởng.
-* **PostgreSQL 18:** tạo cluster với version 18. Bộ tham số cluster áp dụng cho cả version 18.
 * **Multi-AZ tại HAN:** chế độ Multi-AZ khả dụng tại region HAN với hai availability zone HAN01-1A và HAN01-1B.
-* Tìm hiểu thêm tại [Khởi tạo và Quản lý PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-va-quan-ly-postgresql-cluster.md), [Cấu hình tham số cho PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/cau-hinh-tham-so-cho-cluster.md) và [Khởi tạo PostgreSQL Cluster Multi-AZ](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-postgresql-cluster-multi-az.md).
+* Tìm hiểu thêm tại [Khởi tạo và Quản lý PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-va-quan-ly-postgresql-cluster.md) và [Khởi tạo PostgreSQL Cluster Multi-AZ](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-postgresql-cluster-multi-az.md).
 
 ---
 

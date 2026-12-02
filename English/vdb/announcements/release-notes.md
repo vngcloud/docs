@@ -4,15 +4,14 @@ Summary of updates and new features across all engines in the vDB service.
 
 ***
 
-## November 2026 - vDB PostgreSQL Cluster (RDS) — PostgreSQL 18, Resize Instance Type, and Multi-AZ in HAN
+## November 2026 - vDB PostgreSQL Cluster (RDS) — Resize Instance Type and Multi-AZ in HAN
 
-GreenNode adds **PostgreSQL 18** to PostgreSQL Cluster (RDS), adds **Resize Instance Type**, and makes the **Multi-AZ** mode available in the HAN region.
+GreenNode adds **Resize Instance Type** to PostgreSQL Cluster (RDS) and makes the **Multi-AZ** mode available in the HAN region.
 
 * **Resize Instance Type:** change the instance type (CPU/RAM) of the whole cluster up or down, without creating a new cluster, moving data, or changing the connection string. Available in both HCM and HAN.
 * During a resize, the Writer switches to a new node exactly once, so writes may fail for a short moment. If a resize fails, the system automatically reverts the cluster to its previous configuration; data is not affected.
-* **PostgreSQL 18:** create clusters with version 18. Cluster parameters also apply to version 18.
 * **Multi-AZ in HAN:** the Multi-AZ mode is available in the HAN region with two availability zones, HAN01-1A and HAN01-1B.
-* Learn more at [Create and Manage PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-and-manage-postgresql-cluster.md), [Parameters for PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/postgresql-cluster-parameters.md), and [Create a Multi-AZ PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-multi-az-postgresql-cluster.md).
+* Learn more at [Create and Manage PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-and-manage-postgresql-cluster.md) and [Create a Multi-AZ PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-multi-az-postgresql-cluster.md).
 
 ---
 
