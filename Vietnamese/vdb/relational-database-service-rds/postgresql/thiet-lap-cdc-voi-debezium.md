@@ -6,7 +6,7 @@
 
 ## Điều kiện cần (Prerequisites)
 
-* Đã có PostgreSQL Cluster trên vDB (**phiên bản 16, 17 hoặc 18**).
+* Đã có PostgreSQL Cluster trên vDB (**phiên bản 16 hoặc 17**).
 * Người dùng thực hiện tạo Publication phải là owner của bảng hoặc liên hệ GreenNode Support để tạo `FOR ALL TABLES`.
 
 ***
