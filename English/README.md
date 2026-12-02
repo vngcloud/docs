@@ -13,8 +13,6 @@ GreenNode is a cloud computing platform developed by VNG, providing businesses w
 
 \- "[vCDN](https://www.vngcloud.vn/product/vcdn)": _is a content service distribution network-based including multiple servers located at different geographical locations inside and outside the territory of Vietnam, working together to distribute and transmit download information, images, movies (movies, clips), real-time media streaming and other content quickly and efficiently to end users._
 
-\- _Web Application Firewall (WAF) is a security solution designed to protect web applications and APIs by monitoring, analyzing, filtering, and blocking malicious HTTP/HTTPS traffic before it reaches the application server (origin server)._
-
 \- "[vServer](https://www.vngcloud.vn/product/vserver)": _a service that provides virtual server infrastructure on demand and can expand to the ability to handle virtual hardware configurations such as CPU, RAM, Disk. It flexibly chooses different virtual server configurations and ensures service management safety by VNG Cloud’s cloud virtualization architecture._
 
 \- "[vStorage](https://www.vngcloud.vn/product/vstorage)": _is a flexible, secure, and fast access solution on cloud computing._
