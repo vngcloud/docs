@@ -647,7 +647,6 @@
   * [Usage & Limits](vks/usage-limits.md)
   * [Announcements and Updates](vks/announcements/README.md)
     * [Release notes](vks/announcements/release-notes.md)
-    * [Version Release Schedule](vks/announcements/vks-release-schedule.md)
   * [Getting Started with VKS](vks/getting-started/README.md)
     * [Instructions for installing and configuring the kubectl in Kubenetes](vks/getting-started/instructions-for-installing-and-configuring-the-kubectl-in-kubenetes.md)
     * [Create a Public Cluster](vks/getting-started/create-a-public-cluster/README.md)

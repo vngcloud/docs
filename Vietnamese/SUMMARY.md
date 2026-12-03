@@ -718,7 +718,6 @@
   * [Usage & Limits](vks/usage-limits.md)
   * [Thông báo và cập nhật](vks/announcements/README.md)
     * [Release notes](vks/announcements/release-notes.md)
-    * [Lịch phát hành phiên bản](vks/announcements/vks-release-schedule.md)
   * [Bắt đầu với VKS](vks/getting-started/README.md)
     * [Hướng dẫn cài đặt và cấu hình công cụ kubectl trong Kubernetes](vks/getting-started/huong-dan-cai-dat-va-cau-hinh-cong-cu-kubectl-trong-kubernetes.md)
     * [Khởi tạo một Public Cluster](vks/getting-started/create-a-public-cluster/README.md)
