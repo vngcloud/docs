@@ -193,7 +193,7 @@ For example:
 {% hint style="info" %}
 **Attention**:
 
-* Currently Ingress only supports TLS port 443 and is the termination point for TLS (TLS termination). TLS Secret must contain fields with key names tls.crt and tls.key, which are the certificate and private key to use for TLS. If you want to use a Certificate for a host, please upload the Certificate according to the instructions at \[Upload a certificate] and use them as an annotation. For example:
+* Currently Ingress only supports TLS port 443 and is the termination point for TLS (TLS termination). TLS Secret must contain fields with key names tls.crt and tls.key, which are the certificate and private key to use for TLS. If you want to use a Certificate for a host, please upload the Certificate according to the instructions at [Upload a certificate](https://docs.greennode.ai/en/load-balancer/application-load-balancer/certificate/upload-a-certificate) and use them as an annotation. For example:
 {% endhint %}
 
 ```
@@ -336,7 +336,7 @@ spec:
   * **metadata:** Information describing Ingress, including name, annotations.
   * **spec:** Ingress configuration, including traffic route rules according to the conditions of incoming requests. Ingress resources only support rules to direct HTTP traffic.
 
-For general information about working with Ingress resources (Ingress Yaml files), see \[Configure for an Application Load Balancer]).
+For general information about working with Ingress resources (Ingress Yaml files), see [Configure for an Application Load Balancer](cau-hinh-cho-mot-application-load-balancer.md).
 
 ***
 
@@ -386,6 +386,16 @@ Events:       <none>
     ```
     kubectl edit ingress nginx-ingress
     ```
+
+{% hint style="info" %}
+The `Ensured` event on an Ingress only means the Ingress has been recorded; it does **not** mean the change has been applied to the ALB. To check whether the latest change has been applied, look at the state of the LoadBalancer resource:
+
+```bash
+kubectl get lbc -n <namespace> -o custom-columns=NAME:.metadata.name,GENERATION:.metadata.generation,OBSERVED:.status.observedGeneration,READY:'.status.conditions[?(@.type=="Ready")].status'
+```
+
+When `READY` is `True` and `OBSERVED` equals `GENERATION`, the latest change has been applied to the ALB. Otherwise, see the reason with `kubectl describe lbc -n <namespace> <name>`. The Controller only updates the ALB while it is ACTIVE; if the ALB stays in another state for more than 30 minutes, contact GreenNode with the Load Balancer ID.
+{% endhint %}
 
 ***
 

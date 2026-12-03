@@ -185,7 +185,7 @@ Ví dụ:
 {% hint style="info" %}
 Chú ý:
 
-* Hiện tại Ingress chỉ hỗ trợ duy nhất TLS port 443 và là điểm kết thúc cho TLS (TLS termination). TLS Secret phải chứa các trường với tên key là tls.crt và tls.key, đây chính là certificate và private key để sử dụng cho TLS. Nếu bạn muốn sử dụng Certificate cho một host, hãy thực hiện tải lên Certificate theo hướng dẫn tại \[Upload a certificate] và sử dụng chúng như một annotation. Ví dụ:
+* Hiện tại Ingress chỉ hỗ trợ duy nhất TLS port 443 và là điểm kết thúc cho TLS (TLS termination). TLS Secret phải chứa các trường với tên key là tls.crt và tls.key, đây chính là certificate và private key để sử dụng cho TLS. Nếu bạn muốn sử dụng Certificate cho một host, hãy thực hiện tải lên Certificate theo hướng dẫn tại [Upload a certificate](https://docs.greennode.ai/vn/vserver/compute-hcm03-1a/vlb-load-balancer-new-version/application-load-balancer/certificate/upload-a-certificate) và sử dụng chúng như một annotation. Ví dụ:
 
 ```
 apiVersion: networking.k8s.io/v1
@@ -328,7 +328,7 @@ spec:
   * **metadata:** Thông tin mô tả Ingress, bao gồm tên, annotations.
   * **spec:** Cấu hình Ingress, bao gồm các rule route traffic theo điều kiện của các incoming request. Tài nguyên Ingress chỉ hỗ trợ các rule để điều hướng HTTP traffic.
 
-Để biết thông tin chung về cách làm việc với tài nguyên Ingress (Ingress Yaml file), hãy xem tại \[Configure for an Application Load Balancer]).
+Để biết thông tin chung về cách làm việc với tài nguyên Ingress (Ingress Yaml file), hãy xem tại [Configure for an Application Load Balancer](cau-hinh-cho-mot-application-load-balancer.md).
 
 ***
 
@@ -376,6 +376,16 @@ Events:       <none>
     ```
     kubectl edit ingress nginx-ingress
     ```
+
+{% hint style="info" %}
+Event `Ensured` trên Ingress chỉ cho biết Ingress đã được ghi nhận, **chưa** có nghĩa thay đổi đã được áp lên ALB. Để kiểm tra thay đổi đã được áp lên ALB hay chưa, hãy xem trạng thái của LoadBalancer resource:
+
+```bash
+kubectl get lbc -n <namespace> -o custom-columns=NAME:.metadata.name,GENERATION:.metadata.generation,OBSERVED:.status.observedGeneration,READY:'.status.conditions[?(@.type=="Ready")].status'
+```
+
+Khi `READY` là `True` và `OBSERVED` bằng `GENERATION`, thay đổi mới nhất đã được áp lên ALB. Nếu không, xem lý do bằng `kubectl describe lbc -n <namespace> <tên>`. Controller chỉ cập nhật ALB khi ALB ở trạng thái ACTIVE; nếu ALB ở trạng thái khác quá 30 phút, hãy liên hệ GreenNode kèm Load Balancer ID.
+{% endhint %}
 
 ***
 
