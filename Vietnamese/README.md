@@ -14,8 +14,6 @@ Các dịch vụ đang được cung cấp trên GreenNode Cloud, bao gồm:
 
 \- "vCDN": là dịch vụ phân phối dịch vụ nội dung trên cơ sở mạng lưới gồm nhiều máy chủ lưu trữ đặt tại nhiều vị trí địa lý khác nhau trong và ngoài lãnh thổ Việt Nam, cùng làm việc chung để phân phối và truyền tải dữ liệu thông tin, hình ảnh, phim (movies, clips), truyền hình trực tiếp (real-time media streaming) và các nội dung khác một cách nhanh chóng và hiệu quả nhất đến người dùng cuối.
 
-\- Web Application Firewall (WAF) là một giải pháp bảo mật được thiết kế để bảo vệ ứng dụng web và API bằng cách giám sát, phân tích, lọc và chặn các lưu lượng HTTP/HTTPS độc hại trước khi chúng truy cập vào máy chủ ứng dụng (origin server).
-
 \- "vServer": là dịch vụ cung cấp hạ tầng máy chủ ảo theo yêu cầu và có thể mở rộng về khả năng xử lý với các cấu hình phần cứng ảo như CPU, RAM, Disk. Giúp linh hoạt trong việc lựa chọn các cấu hình máy chủ ảo khác nhau và đảm bảo sự an toàn trong quản lý dịch vụ bởi kiến trúc ảo hoá đám mây của GreenNode.
 
 \- "vStorage": là giải pháp lưu trữ linh hoạt, an toàn, truy cập nhanh trên điện toán đám mây.
@@ -50,6 +48,26 @@ Các dịch vụ đang được cung cấp trên GreenNode Cloud, bao gồm:
 
 \- "GreenNode AgentBase": là nền tảng hạ tầng chuyên biệt dành cho AI Agent, cung cấp đầy đủ lớp vận hành, bảo mật và kiểm soát cần thiết để đưa agent từ code lên production. AgentBase bao gồm Agent Runtime (deploy, scaling, rollback), Marketplace (triển khai agent dựng sẵn như OpenClaw chỉ với một cú click), Access Control (quản lý Agent Identity và credential), MCP Governance (kiểm soát MCP tool calls qua MCP Gateway và Policy Group), Protect & Govern (rate limiting), Memory (ghi nhớ xuyên session), Container Registry, Team & Permissions và Usage & Budget (theo dõi chi phí, đặt budget limit và cảnh báo tự động).
 
+\- "Model as a Service (MaaS)": cung cấp các mô hình AI (Chat, Embedding, Rerank, OCR) của GreenNode và các nhà cung cấp như OpenAI, Anthropic, Google dưới dạng API, kèm Playground để thử nghiệm và so sánh mô hình trước khi tích hợp. Prompt và kết quả chỉ được xử lý trong bộ nhớ, không được lưu lại hay dùng để huấn luyện mô hình.
+
+\- "AI Coding": dùng các mô hình của MaaS với công cụ lập trình có giao diện (GUI), dòng lệnh (CLI), SDK/IDE extension theo chuẩn OpenAI-compatible và MCP server, thanh toán theo mức dùng hoặc qua gói Token Plan.
+
+\- "GreenNode IDP" (Intelligent Document Processing): nền tảng xử lý tài liệu thông minh, tự động tiếp nhận, phân loại, trích xuất, chuẩn hoá và kiểm tra tài liệu theo quy tắc nghiệp vụ, chấm điểm rủi ro cho từng bộ hồ sơ rồi đẩy dữ liệu sang hệ thống của khách hàng.
+
+\- "vDNS": là dịch vụ phân giải tên miền (DNS) do GreenNode phát triển và vận hành, chuyển đổi tên miền thành địa chỉ IP nhanh chóng và tin cậy. vDNS hỗ trợ các loại bản ghi phổ biến (A, CNAME, MX, SRV, PTR, TXT), các chính sách định tuyến Simple, Geolocation, Weighted và tích hợp với các dịch vụ GreenNode như VPC, vLB, VKS, Endpoint.
+
+\- "vCR" (Container Registry): là dịch vụ lưu trữ và quản lý container image với cổng web thân thiện, tích hợp với các dịch vụ đám mây của GreenNode và kiểm soát quyền truy cập qua GreenNode IAM.
+
+\- Cross Connect: là kết nối mạng giữa các VPC ở những region khác nhau (ví dụ HCM03 và HAN01) bằng địa chỉ IPv4 riêng, cho phép máy chủ ảo của một VPC truy cập tài nguyên của VPC ở vùng khác.
+
+\- "vColocation": là dịch vụ cho thuê không gian trung tâm dữ liệu (tủ rack, rack unit, lồng/cage) của GreenNode, kèm vColo Customer Portal để theo dõi công suất điện, nhiệt độ, độ ẩm, sơ đồ bố trí thiết bị và gửi yêu cầu hỗ trợ.
+
+\- "vCloudStack": là giải pháp được quản lý, đưa hạ tầng và dịch vụ GreenNode đến hạ tầng tại chỗ (on-premise) của doanh nghiệp, tạo môi trường hybrid nhất quán với đám mây và giúp tuân thủ yêu cầu lưu trữ dữ liệu trong biên giới quốc gia.
+
+\- Key Management System (KMS): giúp quản lý khoá mã hoá an toàn và hiệu quả, gồm GreenNode Managed Key (do GreenNode tạo tự động, miễn phí) và Customer Managed Key (do người dùng tự tạo hoặc import).
+
+\- "Veka.ai": giải pháp camera giám sát thông minh trên nền tảng điện toán đám mây, hỗ trợ Web, Mobile App, Desktop; tích hợp AI để nhận diện khuôn mặt, phát hiện bất thường và cảnh báo xâm nhập.
+
 <figure><img src=".gitbook/assets/greennode cover.png" alt=""><figcaption></figcaption></figure>
 
 {% tabs %}
@@ -57,10 +75,19 @@ Các dịch vụ đang được cung cấp trên GreenNode Cloud, bao gồm:
 [**vServer - Hệ thống máy chủ ảo thông minh**](vserver/)
 
 * [vServer HCM03-1A](vserver/compute/vserver-la-gi.md)
+* [vMarketplace - Trung tâm giải pháp từ bên thứ ba](vserver/vmarketplace/)
 
 [**vStorage - Bộ giải pháp lưu trữ toàn diện trên đám mây**](vstorage/)
 
 * [vStorage (Giao diện mới)](vstorage/)
+
+[**Backup Center - Sao lưu và khôi phục thảm hoạ tập trung**](backup-center/)
+
+[**vNetwork - Mạng ảo: Endpoint, Public NAT, Cross Connect, VPN Site-to-Site**](vnetwork.md)
+
+[**vColocation - Cho thuê không gian trung tâm dữ liệu**](vcolocation/)
+
+[**vCloudStack - Hạ tầng GreenNode tại chỗ (on-premise)**](vcloudstack/)
 {% endtab %}
 
 {% tab title="Platform as a Service" %}
@@ -71,9 +98,30 @@ Các dịch vụ đang được cung cấp trên GreenNode Cloud, bao gồm:
 [**vDB - Giải pháp quản lý cơ sở dữ liệu chuyên nghiệp và toàn diện cho doanh nghiệp**](vdb/)
 
 [**VKS - Quản lý và điều phối Container với Kubernetes**](vks/)
+
+[**vCR - Kho lưu trữ container image**](vcontainer-registry/)
+
+[**vLB - Cân bằng tải cho ứng dụng**](vserver/compute-hcm03-1a/vlb-load-balancer-new-version/)
+
+[**GLB - Cân bằng tải đa vùng địa lý**](global-load-balancer/)
+
+[**vDNS - Phân giải tên miền nhanh và bảo mật**](vdns/)
+
+[**Key Management System - Quản lý khoá mã hoá**](key-management-system/)
+
+[**AI Stack - Nền tảng AI toàn diện trên hạ tầng GPU**](ai-stack/)
+
+* [AI Platform](ai-stack/ai-platform/)
+* [Model as a Service (MaaS)](ai-stack/model-as-a-service/)
+* [AI Coding](ai-stack/ai-coding/)
+* [GreenNode AgentBase](ai-stack/agent-base/)
 {% endtab %}
 
 {% tab title="Software as a Service" %}
-[Veka.ai - Giải pháp Camera trực tuyến](https://help.vcloudcam.vn/#/support-center)
+[**GreenNode IDP - Xử lý tài liệu thông minh**](intelligent-document-processing-idp/)
+
+[**Veka.ai - Giải pháp Camera giám sát thông minh**](vcloudcam/)
+
+* [Hướng dẫn sử dụng Veka.ai](https://help.vcloudcam.vn/#/support-center)
 {% endtab %}
 {% endtabs %}

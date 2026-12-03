@@ -13,15 +13,13 @@ GreenNode is a cloud computing platform developed by VNG, providing businesses w
 
 \- "[vCDN](https://www.vngcloud.vn/product/vcdn)": _is a content service distribution network-based including multiple servers located at different geographical locations inside and outside the territory of Vietnam, working together to distribute and transmit download information, images, movies (movies, clips), real-time media streaming and other content quickly and efficiently to end users._
 
-\- _Web Application Firewall (WAF) is a security solution designed to protect web applications and APIs by monitoring, analyzing, filtering, and blocking malicious HTTP/HTTPS traffic before it reaches the application server (origin server)._
-
 \- "[vServer](https://www.vngcloud.vn/product/vserver)": _a service that provides virtual server infrastructure on demand and can expand to the ability to handle virtual hardware configurations such as CPU, RAM, Disk. It flexibly chooses different virtual server configurations and ensures service management safety by VNG Cloud’s cloud virtualization architecture._
 
 \- "[vStorage](https://www.vngcloud.vn/product/vstorage)": _is a flexible, secure, and fast access solution on cloud computing._
 
 \- _BlockStorage is a flexible, secure, and high-performance block-based storage service on a cloud computing platform._
 
-\- "[vDB](https://www.vngcloud.vn/product/vdb)": _is a service that makes it easy to set up, operate and expand the enterprise database on the cloud computing platform of VNG Cloud. With vDB, clients can absolutely._
+\- "[vDB](https://www.vngcloud.vn/product/vdb)": _is a service that makes it easy to set up, operate and expand the enterprise database on the cloud computing platform of VNG Cloud. With vDB, clients can fully focus on building and running their applications._
 
 \- "vLB": _is a service that automatically distributes traffic to the application on multiple vServers, responding to a large number of application loads. vLB provides scalability, fault tolerance and security for the application, helping clients minimize time and money in investing in load balancing solutions._
 
@@ -49,6 +47,24 @@ GreenNode is a cloud computing platform developed by VNG, providing businesses w
 
 \- _GreenNode AgentBase is a specialized infrastructure platform for AI Agents, providing the operational, security, and governance layers needed to take agents from code to production. AgentBase includes Agent Runtime (deploy, scaling, rollback), Marketplace (one-click deployment of prebuilt agents such as OpenClaw), Access Control (Agent Identity and credential management), MCP Governance (controlling MCP tool calls via MCP Gateway and Policy Group), Protect & Govern (rate limiting), Memory (cross-session memory), Container Registry, Team & Permissions, and Usage & Budget (cost tracking, budget limits, and automatic alerts)._
 
+\- _Model as a Service (MaaS) provides AI models (Chat, Embedding, Rerank, OCR) from GreenNode and providers such as OpenAI, Anthropic and Google through an API, with a Playground to test and compare models before integrating them. Prompts and outputs are processed in memory only and are not stored or used to train models._
+
+\- _AI Coding lets you use MaaS models with GUI tools, command-line tools, OpenAI-compatible SDKs/IDE extensions and MCP servers, paying as you go or with a Token Plan._
+
+\- _GreenNode IDP (Intelligent Document Processing) is an intelligent document processing platform that automatically ingests, classifies, extracts, normalizes and validates documents against business rules, assigns a risk score to each document set, and pushes the data to the customer's systems._
+
+\- _vDNS is a Domain Name System (DNS) service developed and operated by GreenNode that resolves domain names to IP addresses quickly and reliably. vDNS supports common record types (A, CNAME, MX, SRV, PTR, TXT), Simple, Geolocation and Weighted routing policies, and integrates with GreenNode services such as VPC, vLB, VKS and Endpoint._
+
+\- _vCR (Container Registry) is a service for storing and managing container images, with a user-friendly web portal, integration with GreenNode cloud services and access control through GreenNode IAM._
+
+\- _Cross Connect is a network connection between VPCs in different regions (for example HCM03 and HAN01) using private IPv4 addresses, so virtual machines in one VPC can access resources in a VPC in another region._
+
+\- _vColocation is GreenNode's data center space rental service (racks, rack units, cages), with the vColo Customer Portal for monitoring power, temperature, humidity and equipment layout and for submitting support requests._
+
+\- _Key Management System (KMS) helps you manage encryption keys securely and efficiently, with GreenNode Managed Keys (created automatically by GreenNode, free of charge) and Customer Managed Keys (created or imported by the user)._
+
+\- _Veka.ai is a cloud-based smart camera surveillance solution for Web, Mobile App and Desktop, with AI for face recognition, anomaly detection and intrusion alerts._
+
 <figure><img src=".gitbook/assets/greennode cover.png" alt=""><figcaption></figcaption></figure>
 
 {% tabs %}
@@ -56,23 +72,53 @@ GreenNode is a cloud computing platform developed by VNG, providing businesses w
 [**vServer - SmartCloud Server System**](vserver/)
 
 * [vServer HCM03-1A](vserver/)
+* [vMarketplace - Hub for third-party solutions](vserver/vmarketplace/)
 
-[**vStorage - Mul-ti tier cloud storage solution**](vstorage/object-storage/vstorage-hcm03/)
+[**vStorage - Multi-tier cloud storage solution**](vstorage/object-storage/vstorage-hcm03/)
 
-* [vStorage (Object Storage, new UI portal)](vstorage/object-storage/vstorage-hcm03/)<br>
+* [vStorage (Object Storage, new UI portal)](vstorage/object-storage/vstorage-hcm03/)
+
+[**Backup Center - Centralized backup and disaster recovery**](backup-center/)
+
+[**vNetwork - Endpoint, Public NAT, Cross Connect, VPN Site-to-Site**](vnetwork/)
+
+[**vColocation - Data center space rental**](vcolocation/)
+
+
 {% endtab %}
 
 {% tab title="Platform as a Service" %}
-[vMonitor Platform -Active & comprehensive system monitoring](/broken/pages/24gc1gsfx6hkhbB1kG9t)
+[**vMonitor Platform - Active & comprehensive system monitoring**](/broken/pages/24gc1gsfx6hkhbB1kG9t)
 
-[vDB - Professional database management solution](vdb/)
+[**vDB - Professional database management solution**](vdb/)
 
-[VKS - Container management with Kubernetes](vks/)
+[**VKS - Container management with Kubernetes**](vks/)
 
-[vCDN: Optimal content delivery network](vcdn/)
+[**vCDN - Optimal content delivery network**](vcdn/)
+
+[**vCR - Container image registry**](vcontainer-registry/)
+
+[**vLB - Load balancing for applications**](load-balancer/)
+
+[**GLB - Multi-region load balancing**](glb/)
+
+[**vDNS - Fast and secure domain name resolution**](vdns/)
+
+[**Key Management System - Encryption key management**](key-management-system/)
+
+[**AI Stack - End-to-end AI platform on GPU infrastructure**](ai-stack/)
+
+* [AI Platform](ai-stack/ai-platform/)
+* [Model as a Service (MaaS)](ai-stack/model-as-a-service/)
+* [AI Coding](ai-stack/ai-coding/)
+* [GreenNode AgentBase](ai-stack/agent-base/)
 {% endtab %}
 
 {% tab title="Software as a Service" %}
-[Veka.ai -Smart surveillance solution](vcloudcam/)
+[**GreenNode IDP - Intelligent document processing**](intelligent-document-processing-idp/)
+
+[**Veka.ai - Smart surveillance solution**](vcloudcam/)
+
+* [Veka.ai user guide](https://help.vcloudcam.vn/#/support-center)
 {% endtab %}
 {% endtabs %}

@@ -4,34 +4,33 @@ Tổng hợp các bản cập nhật và tính năng mới của tất cả các
 
 ***
 
-## Tháng 11, 2026 - vDB PostgreSQL Cluster (RDS) — PostgreSQL 18, Monitoring và Multi-AZ tại HAN
+## Tháng 11, 2026 - vDB PostgreSQL Cluster (RDS) — Resize Instance Type và Multi-AZ tại HAN
 
-GreenNode hỗ trợ thêm **PostgreSQL 18** cho PostgreSQL Cluster (RDS), đưa metric của cluster lên vMonitor Platform và mở chế độ **Multi-AZ** tại region HAN.
+GreenNode bổ sung tính năng **Resize Instance Type** cho PostgreSQL Cluster (RDS) và mở chế độ **Multi-AZ** tại region HAN.
 
-* **PostgreSQL 18:** tạo cluster với version 18. Bộ tham số cluster áp dụng cho cả version 18.
-* **Monitoring:** metric của cluster hiển thị ở tab **Monitor** trong trang chi tiết, kèm dashboard mặc định trên vMonitor Platform.
+* **Resize Instance Type:** đổi instance type (CPU/RAM) cho cả cluster theo cả hai chiều tăng và giảm, không phải tạo cluster mới, không phải chuyển dữ liệu và giữ nguyên connection string. Tính năng khả dụng tại cả HCM và HAN.
+* Trong lúc resize, Writer chuyển sang node mới đúng một lần nên thao tác ghi có thể lỗi trong một khoảng ngắn. Nếu resize gặp lỗi, hệ thống tự đưa cluster về cấu hình cũ, dữ liệu không bị ảnh hưởng.
 * **Multi-AZ tại HAN:** chế độ Multi-AZ khả dụng tại region HAN với hai availability zone HAN01-1A và HAN01-1B.
-* Tìm hiểu thêm tại [Khởi tạo và Quản lý PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-va-quan-ly-postgresql-cluster.md), [Cấu hình tham số cho PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/cau-hinh-tham-so-cho-cluster.md) và [Khởi tạo PostgreSQL Cluster Multi-AZ](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-postgresql-cluster-multi-az.md).
+* Tìm hiểu thêm tại [Khởi tạo và Quản lý PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-va-quan-ly-postgresql-cluster.md) và [Khởi tạo PostgreSQL Cluster Multi-AZ](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-postgresql-cluster-multi-az.md).
 
 ---
 
-## Tháng 11, 2026 - vDB Redis Cluster (MDS) — Resize Instance Type tại HCM, kiểm tra instance type khi restore và Monitoring
+## Tháng 11, 2026 - vDB Redis Cluster (MDS) — Resize Instance Type tại HCM và kiểm tra instance type khi restore
 
-GreenNode mở **Resize Instance Type** của Redis Cluster (MDS) tại region **HCM**, bổ sung bước kiểm tra instance type khi restore từ backup và đưa metric của cluster lên vMonitor Platform.
+GreenNode mở **Resize Instance Type** của Redis Cluster (MDS) tại region **HCM** và bổ sung bước kiểm tra instance type khi restore từ backup.
 
 * **Resize Instance Type tại HCM:** tính năng trước đây chỉ có ở HAN nay khả dụng ở cả HCM và HAN.
 * **Kiểm tra instance type khi restore:** khi tạo cluster từ backup, hệ thống kiểm tra instance type mới có đủ bộ nhớ chứa dữ liệu của backup hay không, dựa trên dung lượng bộ nhớ Redis đang dùng (`used_memory`) lúc tạo backup. Không đủ thì hệ thống báo lỗi ngay và không tạo cluster.
-* **Monitoring:** metric của cluster hiển thị ở tab **Monitor** trong trang chi tiết, kèm dashboard mặc định trên vMonitor Platform.
 * Tìm hiểu thêm tại [Khởi tạo Redis Cluster](../memorystore-database-service-mds/redis-cluster/khoi-tao-redis-cluster.md) và [Quản lý Redis Cluster](../memorystore-database-service-mds/redis-cluster/quan-ly-redis-cluster.md).
 
 ---
 
-## Tháng 11, 2026 - vDB OpenSearch Cluster (ODS) — version 2.8, 2.12 và Monitoring
+## Tháng 11, 2026 - vDB OpenSearch Cluster (ODS) — version 2.8 và 2.12
 
-GreenNode hỗ trợ thêm **OpenSearch 2.8** và **2.12** cho OpenSearch Cluster (ODS), đồng thời đưa metric của cluster lên vMonitor Platform.
+GreenNode hỗ trợ thêm **OpenSearch 2.8** và **2.12** cho OpenSearch Cluster (ODS).
 
-* **Version mới:** OpenSearch Cluster hỗ trợ 4 version 2.8, 2.12, 2.15 và 2.17. Mỗi version có một Configuration Group mặc định riêng.* **Monitoring:** metric của cluster hiển thị ở tab **Monitor** trong trang chi tiết, chia theo cluster và theo node, kèm dashboard mặc định trên vMonitor Platform.
-* Tìm hiểu thêm tại [Khởi tạo OpenSearch Cluster](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/khoi-tao-opensearch-cluster.md), [Làm việc với Configuration Group](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/lam-viec-voi-configuration-group.md) và [Giám sát OpenSearch Cluster](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/giam-sat-opensearch-cluster.md).
+* **Version mới:** OpenSearch Cluster hỗ trợ 4 version 2.8, 2.12, 2.15 và 2.17. Mỗi version có một Configuration Group mặc định riêng.
+* Tìm hiểu thêm tại [Khởi tạo OpenSearch Cluster](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/khoi-tao-opensearch-cluster.md) và [Làm việc với Configuration Group](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/lam-viec-voi-configuration-group.md).
 
 ---
 

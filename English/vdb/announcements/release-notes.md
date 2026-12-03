@@ -4,34 +4,33 @@ Summary of updates and new features across all engines in the vDB service.
 
 ***
 
-## November 2026 - vDB PostgreSQL Cluster (RDS) — PostgreSQL 18, Monitoring, and Multi-AZ in HAN
+## November 2026 - vDB PostgreSQL Cluster (RDS) — Resize Instance Type and Multi-AZ in HAN
 
-GreenNode adds **PostgreSQL 18** to PostgreSQL Cluster (RDS), sends cluster metrics to vMonitor Platform, and makes the **Multi-AZ** mode available in the HAN region.
+GreenNode adds **Resize Instance Type** to PostgreSQL Cluster (RDS) and makes the **Multi-AZ** mode available in the HAN region.
 
-* **PostgreSQL 18:** create clusters with version 18. Cluster parameters also apply to version 18.
-* **Monitoring:** cluster metrics are shown in the **Monitor** tab of the detail page, with a default dashboard on vMonitor Platform.
+* **Resize Instance Type:** change the instance type (CPU/RAM) of the whole cluster up or down, without creating a new cluster, moving data, or changing the connection string. Available in both HCM and HAN.
+* During a resize, the Writer switches to a new node exactly once, so writes may fail for a short moment. If a resize fails, the system automatically reverts the cluster to its previous configuration; data is not affected.
 * **Multi-AZ in HAN:** the Multi-AZ mode is available in the HAN region with two availability zones, HAN01-1A and HAN01-1B.
-* Learn more at [Create and Manage PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-and-manage-postgresql-cluster.md), [Parameters for PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/postgresql-cluster-parameters.md), and [Create a Multi-AZ PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-multi-az-postgresql-cluster.md).
+* Learn more at [Create and Manage PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-and-manage-postgresql-cluster.md) and [Create a Multi-AZ PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-multi-az-postgresql-cluster.md).
 
 ---
 
-## November 2026 - vDB Redis Cluster (MDS) — Resize Instance Type in HCM, instance type check on restore, and Monitoring
+## November 2026 - vDB Redis Cluster (MDS) — Resize Instance Type in HCM and instance type check on restore
 
-GreenNode makes **Resize Instance Type** for Redis Cluster (MDS) available in the **HCM** region, adds an instance type check when restoring from a backup, and sends cluster metrics to vMonitor Platform.
+GreenNode makes **Resize Instance Type** for Redis Cluster (MDS) available in the **HCM** region and adds an instance type check when restoring from a backup.
 
 * **Resize Instance Type in HCM:** previously available in HAN only, the feature is now available in both HCM and HAN.
 * **Instance type check on restore:** when you create a cluster from a backup, the system checks whether the new instance type has enough memory to hold the backup's data, based on the Redis memory in use (`used_memory`) recorded when the backup was created. If it does not, the system returns an error right away and does not create the cluster.
-* **Monitoring:** cluster metrics are shown in the **Monitor** tab of the detail page, with a default dashboard on vMonitor Platform.
 * Learn more at [Create a Redis Cluster](../memorystore-database-service-mds/redis-cluster/create-redis-cluster.md) and [Manage a Redis Cluster](../memorystore-database-service-mds/redis-cluster/manage-redis-cluster.md).
 
 ---
 
-## November 2026 - vDB OpenSearch Cluster (ODS) — versions 2.8, 2.12, and Monitoring
+## November 2026 - vDB OpenSearch Cluster (ODS) — versions 2.8 and 2.12
 
-GreenNode adds **OpenSearch 2.8** and **2.12** to OpenSearch Cluster (ODS) and sends cluster metrics to vMonitor Platform.
+GreenNode adds **OpenSearch 2.8** and **2.12** to OpenSearch Cluster (ODS).
 
-* **New versions:** OpenSearch Cluster supports 4 versions: 2.8, 2.12, 2.15, and 2.17. Each version has its own default Configuration Group.* **Monitoring:** cluster metrics are shown in the **Monitor** tab of the detail page, grouped into cluster and node metrics, with a default dashboard on vMonitor Platform.
-* Learn more at [Create an OpenSearch Cluster](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/khoi-tao-opensearch-cluster.md), [Work with Configuration Group](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/lam-viec-voi-configuration-group.md), and [Monitor OpenSearch Cluster](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/giam-sat-opensearch-cluster.md).
+* **New versions:** OpenSearch Cluster supports 4 versions: 2.8, 2.12, 2.15, and 2.17. Each version has its own default Configuration Group.
+* Learn more at [Create an OpenSearch Cluster](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/khoi-tao-opensearch-cluster.md) and [Work with Configuration Group](../opensearch-cluster-database-ods/cac-tinh-nang-cua-opensearch-cluster/lam-viec-voi-configuration-group.md).
 
 ---
 

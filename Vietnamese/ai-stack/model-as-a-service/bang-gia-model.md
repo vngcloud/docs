@@ -19,6 +19,9 @@ Bảng giá hiện hành của các model trên GreenNode MaaS. Các lần thay 
 | DeepSeek V4.1 Flash      | Input  |     8.507 |
 | DeepSeek V4.1 Flash      | Output |    34.026 |
 | DeepSeek V4.1 Flash      | Cache  |       170 |
+| DeepSeek V4.1 Flash 1017 | Input  |     7.950 |
+| DeepSeek V4.1 Flash 1017 | Output |    31.800 |
+| DeepSeek V4.1 Flash 1017 | Cache  |       159 |
 | Qwen 3.8 27B             | Input  |    13.250 |
 | Qwen 3.8 27B             | Output |    79.500 |
 | Qwen 3.8 27B             | Cache  |     2.650 |
@@ -55,9 +58,6 @@ Bảng giá hiện hành của các model trên GreenNode MaaS. Các lần thay 
 | GLM-5.2                  | Input  |    39.697 |
 | GLM-5.2                  | Output |   124.762 |
 | GLM-5.2                  | Cache  |     5.387 |
-| MiniMax M2.5             | Input  |     8.506 |
-| MiniMax M2.5             | Output |    34.026 |
-| MiniMax M2.5             | Cache  |       851 |
 | Gemma 4 31B-IT           | Input  |     5.671 |
 | Gemma 4 31B-IT           | Output |    14.178 |
 | Gemma 4 31B-IT           | Cache  |     2.552 |

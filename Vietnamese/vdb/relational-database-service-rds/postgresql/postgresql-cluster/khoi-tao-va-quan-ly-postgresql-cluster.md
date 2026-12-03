@@ -152,7 +152,7 @@ Khi click vào một cluster trong danh sách, trang chi tiết hiển thị cá
 | **Connectivity & Security** | Connection endpoints và cài đặt bảo mật                                         |
 | **Backup**                  | Lịch sử backup, tạo manual backup, xem backup information                       |
 | **History**                 | Activity logs                                                                   |
-| **Monitor**                 | Metrics và biểu đồ giám sát, xem mục **Giám sát cluster (Monitoring)** bên dưới |
+| **Monitor**                 | Metrics và biểu đồ giám sát |
 
 ***
 
@@ -195,6 +195,40 @@ Hệ thống sẽ tự động thêm hoặc bớt Reader nodes. Writer node khô
 2. Nhập dung lượng storage mới (chỉ hỗ trợ tăng, không hỗ trợ giảm).
 3. Xác nhận thay đổi.
 
+### Thay đổi Instance Type (Resize Instance Type)
+
+Bạn có thể tăng hoặc giảm instance type (CPU/RAM) của cluster ngay trên portal mà không phải tạo cluster mới, không phải chuyển dữ liệu và không phải đổi connection string trong ứng dụng.
+
+* Resize áp cho **cả cluster**: mọi node cùng đổi sang một instance type, không resize riêng từng node.
+* Áp cho cả hai chiều: tăng lên package lớn hơn hoặc giảm xuống package nhỏ hơn.
+* Chỉ resize được khi cluster đang ở trạng thái **ACTIVE**.
+
+Để thay đổi Instance Type:
+
+1. Mở dialog **Resize instance type** theo một trong hai cách:
+   * Tại trang danh sách Database, chọn biểu tượng Action (⋮) của cluster, rồi chọn **Resize Instance Type**.
+   * Tại trang chi tiết cluster, click **Resize Instance Type** trên thanh action.
+2. Trong dialog, chọn **Instance family** và **CPU Platform**, rồi chọn package mới trong bảng. Package đang dùng bị làm mờ và không chọn được.
+3. Kiểm tra chi phí:
+   * **CURRENT INSTANCE TYPE**: package và giá của instance type đang dùng.
+   * **NEW INSTANCE TYPE**: package và giá của package vừa chọn.
+   * **Total**: giá của package mới cộng phí storage hiện tại của cluster.
+
+   Giá hiển thị là giá tháng của một node nhân với số node của cluster.
+4. Click **RESIZE** để áp dụng, hoặc **CANCEL** để đóng dialog mà không thay đổi gì.
+
+Khi tăng instance type, hệ thống kiểm tra quota cho phần CPU/RAM tăng thêm nhân với số node. Nếu không đủ quota, yêu cầu bị từ chối kèm thông báo và cluster giữ nguyên cấu hình cũ. Khi giảm instance type, hệ thống không kiểm tra quota.
+
+**Trong và sau khi resize:**
+
+* Cluster chuyển sang trạng thái **BUILDING**. Trong thời gian này, mọi action ở menu Action (kể cả Resize Instance Type và Delete) đều bị làm mờ và không thao tác được.
+* Hệ thống chuyển Writer sang node mới đúng một lần, nên thao tác ghi vào database có thể lỗi trong một khoảng ngắn. Connection string giữ nguyên.
+* Khi hoàn tất, cluster trở về **ACTIVE** và mục Instance type hiển thị package mới. Toàn bộ dữ liệu, cùng các giá trị `max_connections` và `shared_buffers` bạn đã đặt, được giữ nguyên.
+* Giá của package mới bắt đầu tính từ lúc resize thành công. Dung lượng Free Backup cũng thay đổi theo package mới. Node tạm hệ thống tạo ra trong lúc resize không tính phí và không tính vào quota của bạn.
+* Tab **History** ghi lại thao tác với Action **Resize**, Description "Change instance type from" kèm tên package cũ và package mới. Status chuyển từ **IN PROGRESS** sang **FINISHED**.
+
+Nếu resize gặp lỗi, hệ thống tự đưa cluster về instance type cũ và trạng thái **ACTIVE**, dữ liệu không bị ảnh hưởng và giá không đổi. Dòng Resize trong tab History chuyển sang **FAILED**, nội dung lỗi hiển thị ở cột **Message**.
+
 ### Chỉnh sửa Configuration Group
 
 1. Tại trang chi tiết cluster, click **More Actions (⋮)** > **Edit Configuration Group**.
@@ -205,32 +239,6 @@ Hệ thống sẽ tự động thêm hoặc bớt Reader nodes. Writer node khô
 
 1. Tại trang chi tiết cluster, click **Reboot** trên thanh action.
 2. Xác nhận khởi động lại.
-
-### Giám sát cluster (Monitoring)
-
-Khi bạn tạo PostgreSQL Cluster, hệ thống tự động thu thập metric của cluster qua vMonitor Platform và hiển thị ở tab **Monitor** trong trang chi tiết. Một số metric được bật sẵn, bạn không cần cấu hình thêm.
-
-Để xem metric:
-
-1. Truy cập trang chi tiết PostgreSQL Cluster.
-2. Chọn tab **Monitor**.
-3. Chọn **Cluster metric** để xem metric của cả cluster, hoặc **Node metric** để xem metric của từng node.
-4. Chọn khoảng thời gian cần xem ở góc phải, từ 15 phút đến 1 ngày.
-
-Các biểu đồ chính có sẵn ở tab Monitor:
-
-| Chế độ xem     | Nhóm            | Biểu đồ                                                |
-| -------------- | --------------- | ------------------------------------------------------ |
-| Cluster metric | Kết nối         | Max Connections, Connection Usage Per Node             |
-| Cluster metric | Bộ nhớ và cache | Shared Buffers, Cache Hit Rate                         |
-| Cluster metric | Replication     | Replication Lag                                        |
-| Node metric    | Trạng thái node | Online Nodes                                           |
-| Node metric    | Tài nguyên      | CPU Usage, Mem Usage (Percent), Volume Usage (Percent) |
-
-Để xem thêm metric ngoài tập bật sẵn, tự vẽ dashboard hoặc tạo cảnh báo (alarm), chọn **Monitored by vMonitor Platform** để chuyển sang vMonitor Platform và bật Detailed Monitoring. Tham khảo:
-
-* [Giám sát hoạt động vDB bằng vMonitor Platform](../../working-with-rds/giam-sat-hoat-dong-vdb-bang-vmonitor-platform.md)
-* [Danh sách metrics của vDB](../../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/metrics/danh-sach-metrics-ho-tro/danh-sach-metrics-cua-vdb.md)
 
 ***
 

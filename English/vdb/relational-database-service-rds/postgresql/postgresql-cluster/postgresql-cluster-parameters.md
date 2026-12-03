@@ -3,7 +3,7 @@
 This page lists the parameters that can be customized through a **DB Configuration Group** when using vDB PostgreSQL Cluster (1 Writer + N Readers).
 
 {% hint style="info" %}
-* These parameters apply to PostgreSQL versions **15, 16, 17, 18**.
+* These parameters apply to PostgreSQL versions **15, 16, 17**.
 * **Restart Required** = Yes: Changing this parameter requires a **restart** of the cluster to take effect.
 * **Restart Required** = No: Changes are applied immediately without a restart.
 * All parameters in the list are modifiable.
