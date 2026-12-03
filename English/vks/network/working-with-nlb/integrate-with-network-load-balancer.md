@@ -305,7 +305,7 @@ spec:
   * **metadata:** Information describing Ingress, including name, annotations.
   * **spec:** Configure the conditions of incoming requests.
 
-For general information about working with **vngcloud-controller-manager,** see \[Configure for a Network Load Balancer]
+For general information about working with **vngcloud-controller-manager,** see [Configure for a Network Load Balancer](cau-hinh-cho-mot-network-load-balancer.md)
 
 * Deploy this Service using:
 

@@ -223,7 +223,7 @@ At this time, the vLB system will automatically create a LB corresponding to the
 {% hint style="info" %}
 **Attention:**
 
-* Currently Ingress only supports TLS port 443 and is the termination point for TLS (TLS termination). TLS Secret must contain fields with key names tls.crt and tls.key, which are the certificate and private key to use for TLS. If you want to use a Certificate for a host, please upload the Certificate according to the instructions at \[Upload a certificate] and use them as an annotation. For example:
+* Currently Ingress only supports TLS port 443 and is the termination point for TLS (TLS termination). TLS Secret must contain fields with key names tls.crt and tls.key, which are the certificate and private key to use for TLS. If you want to use a Certificate for a host, please upload the Certificate according to the instructions at [Upload a certificate](https://docs.greennode.ai/en/load-balancer/application-load-balancer/certificate/upload-a-certificate) and use them as an annotation. For example:
 {% endhint %}
 
 ```
