@@ -19,7 +19,8 @@ https://maas-llm-aiplatform-hcm.api.vngcloud.vn
 | [`POST /v1/responses`](responses.md) | OpenAI Responses | ✓ |
 | [`POST /v1/embeddings`](embeddings.md) | OpenAI Embeddings | — |
 | [`POST /v1/rerank`](rerank.md) | Rerank (`query` + `documents`) | — |
-| [`GET /v1/models`](../models/README.md) | Danh mục model | — |
+| [`GET /v1/models`](models.md) | Danh mục model (OpenAI/OpenRouter) | — |
+| [`GET /v1/models/{id}`](models.md) | Chi tiết một model | — |
 
 ## Xác thực
 
@@ -30,7 +31,7 @@ Gửi API key qua một trong hai header sau:
 | `Authorization: Bearer <key>` | OpenAI SDK, curl |
 | `x-api-key: <key>` | Anthropic SDK, Claude Code |
 
-Thiếu key hoặc key không hợp lệ → **401** `request_denied`. Model chưa được bật cho key → **403** `request_denied`.
+Thiếu key hoặc key không hợp lệ → **401** `request_denied`. Model chưa được bật cho key → **403** `request_denied`. Riêng `/v1/models` trả **401** `invalid_api_key` khi thiếu hoặc sai key. Xem [Lỗi](errors.md).
 
 ## Chọn model
 

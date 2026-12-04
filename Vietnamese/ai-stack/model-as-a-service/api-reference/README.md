@@ -8,6 +8,7 @@ Các trang trong mục này:
 * [Responses](responses.md)
 * [Embeddings](embeddings.md)
 * [Rerank](rerank.md)
+* [Models](models.md)
 * [OCR API](ocr.md)
 * [Streaming](streaming.md)
 * [Tham số](parameters.md)

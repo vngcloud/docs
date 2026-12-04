@@ -15,19 +15,17 @@ description: "Model phải được bật cho tài khoản thì API key mới g�
 ## Cách bật / tắt
 
 1. Mở [Models](https://aiplatform.console.greennode.ai/models) trong AI Platform.
-2. Bấm **Toggle models**. Một popup liệt kê các model; có thể tìm kiếm hoặc lọc theo Provider, Status, Type.
+2. Bấm **Enable / disable models**. Một popup liệt kê các model; có thể tìm kiếm hoặc lọc theo Provider, Status, Type.
 3. Bật/tắt từng model hoặc nhiều model cùng lúc.
 4. Lưu thay đổi.
 
+## Bật / tắt trên thẻ model
+
+Ngoài popup, mỗi thẻ model trên trang [Models](models.md) có switch bật/tắt riêng. Model nhiều biến thể có switch cho từng biến thể; badge hiển thị `1/2 ENABLED` cho biết số biến thể đã bật.
+
 ## Tìm model
 
-Trang Models có bộ lọc ở thanh bên trái:
-
-| Bộ lọc | Giá trị |
-| --- | --- |
-| Provider | BAAI, DeepSeek, Google, GreenNode, Kimi, Minimax, Qwen, Z.ai |
-| Model Type | Chat, Messages, Responses, Embedding, Rerank, OCR |
-| Use case | Vietnamese, General Tasks, Translation, Research, Finance, Marketing, Technology |
+Trang Models có bộ lọc ở thanh bên trái (Context length, Hosting mode, API compatibility, Input modality, Provider) và **Sort by**. Xem chi tiết từng bộ lọc tại [Trang Models và Model detail](models.md).
 
 ## Trạng thái model
 
@@ -49,8 +47,8 @@ Trang Models có bộ lọc ở thanh bên trái:
 
 Model chạy trên hạ tầng GreenNode (**GreenNode self-host**) hoặc được chuyển tới nhà cung cấp model theo hợp đồng chính thức (**Third-party**). Một số dòng model có cả hai; biến thể qua đối tác có ID kết thúc bằng `-thirdparty` và công tắc bật/tắt riêng.
 
-Theo [Cam kết SLA](../cam-ket-sla.md), cam kết về Tỷ Lệ Uptime Hàng Tháng áp dụng đối với tính sẵn sàng của Dịch Vụ đối với các Mô Hình GreenNode; GreenNode không cam kết SLA đối với Mô Hình Bên Thứ Ba. Danh sách các mô hình được cung cấp và phân loại mô hình được GreenNode công bố và cập nhật trên [Console của Dịch Vụ](https://aiplatform.console.greennode.ai/models).
+SLA chỉ áp dụng cho Mô Hình GreenNode, không áp dụng cho Mô Hình Bên Thứ Ba — xem [Cam kết SLA](../cam-ket-sla.md). Danh sách và phân loại model được GreenNode công bố trên [Console của Dịch Vụ](https://aiplatform.console.greennode.ai/models).
 
 ## Kiểm tra kết quả
 
-`GET /v1/models` chỉ trả các model mà key dùng được nên là cách kiểm tra nhanh nhất sau khi đổi. Gọi model đã tắt sẽ trả `403 request_denied` — “model not allowed for this key”. Xem [Danh sách model](../models/README.md).
+`GET /v1/models` chỉ trả các model mà key dùng được nên là cách kiểm tra nhanh nhất sau khi đổi. Gọi model đã tắt sẽ trả `403 request_denied` — “model not allowed for this key”. Xem [Models API](../api-reference/models.md) và [Danh sách model](../models/README.md).

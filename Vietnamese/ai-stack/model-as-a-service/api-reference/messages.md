@@ -30,9 +30,7 @@ description: "Messages API tương thích Anthropic, dùng được với mọi 
 | `tool_choice` | object | Tuỳ chọn | auto · any · tool · none | auto | Định dạng tool-choice của Anthropic. |
 
 {% hint style="info" %}
-**Về khoảng giá trị và mặc định**
-
-Khoảng giá trị theo đặc tả API mà endpoint tương thích. Model có nhận một tham số hay không được liệt kê trong `supported_parameters` (`GET /v1/models`); tham số không có trong danh sách đó bị bỏ qua (không báo lỗi). Xem [Tham số](parameters.md) để biết bao nhiêu model hỗ trợ từng tham số.
+Khoảng giá trị theo đặc tả API tương thích; tham số model không nhận bị bỏ qua (không báo lỗi). Xem [Tham số](parameters.md).
 {% endhint %}
 
 ## Ví dụ

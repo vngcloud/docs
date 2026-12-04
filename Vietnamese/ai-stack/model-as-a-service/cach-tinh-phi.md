@@ -10,7 +10,7 @@ description: >-
 
 MaaS hỗ trợ nhiều loại model khác nhau, và **cách tính phí phụ thuộc vào loại model được sử dụng**.
 
-Đơn giá chi tiết của từng model được hiển thị trực tiếp trên [Portal AI Platform](https://aiplatform.console.greennode.ai/models).
+Đơn giá chi tiết của từng model được hiển thị trực tiếp trên [Portal AI Platform](https://aiplatform.console.greennode.ai/models). Số dư và đơn giá trên Portal tính bằng **credit**; `1 credit = 1 VND` nên giá trị không đổi.
 
 #### Phân loại model theo billing
 

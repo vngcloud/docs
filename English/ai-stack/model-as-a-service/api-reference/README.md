@@ -8,6 +8,7 @@ Pages in this section:
 * [Responses](responses.md)
 * [Embeddings](embeddings.md)
 * [Rerank](rerank.md)
+* [Models](models.md)
 * [OCR API](ocr.md)
 * [Streaming](streaming.md)
 * [Parameters](parameters.md)

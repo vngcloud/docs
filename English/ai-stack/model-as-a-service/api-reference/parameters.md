@@ -21,7 +21,7 @@ description: "The same concept has a different field name on each endpoint. This
 | Stop reason | `finish_reason` | `stop_reason` | `status` |
 
 {% hint style="info" %}
-Not every model supports every parameter. Check `supported_parameters` in [`GET /v1/models`](../models/README.md). `top_k`, `min_p` and `repetition_penalty` are accepted only by models that list them.
+Not every model supports every parameter. Check `supported_parameters` in [`GET /v1/models`](models.md). `top_k`, `min_p` and `repetition_penalty` are accepted only by models that list them.
 {% endhint %}
 
 ## Parameter support by model

@@ -19,7 +19,8 @@ https://maas-llm-aiplatform-hcm.api.vngcloud.vn
 | [`POST /v1/responses`](responses.md) | OpenAI Responses | ✓ |
 | [`POST /v1/embeddings`](embeddings.md) | OpenAI Embeddings | — |
 | [`POST /v1/rerank`](rerank.md) | Rerank (`query` + `documents`) | — |
-| [`GET /v1/models`](../models/README.md) | Model catalog | — |
+| [`GET /v1/models`](models.md) | Model catalog (OpenAI/OpenRouter) | — |
+| [`GET /v1/models/{id}`](models.md) | One model | — |
 
 ## Authentication
 
@@ -30,7 +31,7 @@ Send your API key in one of these two headers:
 | `Authorization: Bearer <key>` | OpenAI SDK, curl |
 | `x-api-key: <key>` | Anthropic SDK, Claude Code |
 
-Missing or unknown key → **401** `request_denied`. Model not enabled for the key → **403** `request_denied`.
+Missing or unknown key → **401** `request_denied`. Model not enabled for the key → **403** `request_denied`. `/v1/models` alone returns **401** `invalid_api_key` for a missing or invalid key. See [Errors](errors.md).
 
 ## Selecting the model
 

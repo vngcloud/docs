@@ -24,7 +24,7 @@ The **Reasoning** column of the [Model list](../models/README.md) has three valu
 
 Accepted values: `none` · `minimal` · `low` · `medium` · `high` · `xhigh` · `max`. Any other value → 400.
 
-* Each model supports a subset (see `reasoning.supported_efforts` on the [Models](../models/README.md) page). A value the model doesn't support natively is mapped to the closest level it does.
+* Each model supports a subset (see `reasoning.supported_efforts` in the [Models API](../api-reference/models.md)). A value the model doesn't support natively is mapped to the closest level it does.
 * If you don't set an effort, the model's `default_effort` applies — for several models that is `max`, which is slow and token-hungry.
 * Models with `reasoning.mandatory: true` always reason; `none` lowers effort to the minimum rather than disabling it.
 

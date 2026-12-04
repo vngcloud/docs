@@ -12,7 +12,7 @@ Cột **Reasoning** trong [Danh sách model](../models/README.md) có ba giá tr
 | --- | --- | --- |
 | **Luôn bật** | Model luôn suy luận. Bạn có thể hạ mức effort nhưng không tắt được. | `reasoning.mandatory: true` |
 | **Mặc định bật** | Model suy luận nếu bạn không chỉ định gì; có thể tắt hoặc hạ effort. | `mandatory: false`, `default_enabled: true` |
-| **Tùy chọn** | Model chỉ suy luận khi bạn bật (đặt `reasoning_effort`). | `mandatory: false`, `default_enabled: false` |
+| **Tuỳ chọn** | Model chỉ suy luận khi bạn bật (đặt `reasoning_effort`). | `mandatory: false`, `default_enabled: false` |
 
 ## Đặt mức effort
 
@@ -24,7 +24,7 @@ Cột **Reasoning** trong [Danh sách model](../models/README.md) có ba giá tr
 
 Giá trị hợp lệ: `none` · `minimal` · `low` · `medium` · `high` · `xhigh` · `max`. Giá trị khác → 400.
 
-* Mỗi model hỗ trợ một tập con (xem `reasoning.supported_efforts` ở trang [Danh sách model](../models/README.md)). Giá trị model không hỗ trợ trực tiếp sẽ được ánh xạ sang mức gần nhất.
+* Mỗi model hỗ trợ một tập con (xem `reasoning.supported_efforts` trong [Models API](../api-reference/models.md)). Giá trị model không hỗ trợ trực tiếp sẽ được ánh xạ sang mức gần nhất.
 * Nếu không đặt effort, mức `default_effort` của model được dùng — với nhiều model đó là `max`, chậm và tốn token.
 * Model có `reasoning.mandatory: true` luôn suy luận; `none` chỉ hạ effort xuống mức thấp nhất chứ không tắt hẳn.
 

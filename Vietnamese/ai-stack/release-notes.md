@@ -4,6 +4,16 @@ Tổng hợp các bản cập nhật của toàn bộ sản phẩm trong GreenNo
 
 ***
 
+## Tháng 12, 2026
+
+**GreenNode MaaS — Nâng cấp danh mục model: UI Portal, Models API và docs tự đồng bộ**
+
+* **Portal:** trang Models lọc theo Provider / Model type / Context length / Input modality / Use case và bật/tắt model ngay trên thẻ; trang chi tiết model có giá credit/1M token, capabilities, thông số self-host và code mẫu Chat / Messages / Responses.
+* **API:** `GET /v1/models` và `GET /v1/models/{id}` trả đầy đủ metadata chuẩn OpenAI/OpenRouter (context length, modality, pricing, supported parameters).
+* **Docs:** danh mục model tự đồng bộ từ Portal, không còn lệch — xem [Models API](model-as-a-service/api-reference/models.md) và [hướng dẫn dùng Portal](model-as-a-service/portal/models.md).
+
+***
+
 ## Tháng 10, 2026
 
 **GreenNode AI Platform — Guardrail**

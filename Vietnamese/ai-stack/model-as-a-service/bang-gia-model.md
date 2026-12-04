@@ -12,9 +12,9 @@ Bảng giá hiện hành của các model trên GreenNode MaaS. Các lần thay 
 
 ### 1. Model tính theo Token
 
-Đơn vị: **VNĐ / 1.000.000 token**. Xem cách áp dụng công thức tính phí tại [Cách tính phí](cach-tinh-phi.md).
+Đơn vị: **credit / 1.000.000 token** (`1 credit = 1 VND`). Xem cách áp dụng công thức tính phí tại [Cách tính phí](cach-tinh-phi.md).
 
-| Model                    | Loại   | Giá (VNĐ) |
+| Model                    | Loại   | Giá (credit) |
 | ------------------------ | ------ | --------: |
 | DeepSeek V4.1 Flash      | Input  |     8.507 |
 | DeepSeek V4.1 Flash      | Output |    34.026 |
@@ -37,9 +37,9 @@ Bảng giá hiện hành của các model trên GreenNode MaaS. Các lần thay 
 | GLM-5.3 Flash            | Input  |     4.253 |
 | GLM-5.3 Flash            | Output |    14.178 |
 | GLM-5.3 Flash            | Cache  |       851 |
-| GLM-5.3 Flash Thirdparty | Input  |     4.253 |
-| GLM-5.3 Flash Thirdparty | Output |    14.178 |
-| GLM-5.3 Flash Thirdparty | Cache  |       851 |
+| GLM-5.3 Flash Third-party | Input  |     4.253 |
+| GLM-5.3 Flash Third-party | Output |    14.178 |
+| GLM-5.3 Flash Third-party | Cache  |       851 |
 | Kimi K2.7 Code           | Input  |    26.937 |
 | Kimi K2.7 Code           | Output |   113.420 |
 | Kimi K2.7 Code           | Cache  |     5.387 |
@@ -70,7 +70,7 @@ Bảng giá hiện hành của các model trên GreenNode MaaS. Các lần thay 
 
 ### 2. Model Embedding, Rerank & OCR
 
-| Model               | Loại   |    Giá (VNĐ) |
+| Model               | Loại   |    Giá (credit) |
 | ------------------- | ------ | -----------: |
 | BGE Reranker v2 m3  | Input  |          265 |
 | BGE-M3              | Input  |        2.836 |

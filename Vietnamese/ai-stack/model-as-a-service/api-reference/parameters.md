@@ -21,7 +21,7 @@ description: "Cùng một khái niệm nhưng tên trường khác nhau trên m�
 | Lý do dừng | `finish_reason` | `stop_reason` | `status` |
 
 {% hint style="info" %}
-Không phải model nào cũng hỗ trợ mọi tham số. Kiểm tra `supported_parameters` trong [`GET /v1/models`](../models/README.md). `top_k`, `min_p`, `repetition_penalty` chỉ dùng được với model có liệt kê chúng.
+Không phải model nào cũng hỗ trợ mọi tham số. Kiểm tra `supported_parameters` trong [`GET /v1/models`](models.md). `top_k`, `min_p`, `repetition_penalty` chỉ dùng được với model có liệt kê chúng.
 {% endhint %}
 
 ## Mức hỗ trợ tham số theo model
