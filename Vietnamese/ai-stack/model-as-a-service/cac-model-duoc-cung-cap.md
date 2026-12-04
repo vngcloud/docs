@@ -8,18 +8,7 @@ Danh mục model bên dưới gồm model do GreenNode self-host và model third
 
 ### Rate limit
 
-Mặc định áp dụng cho **mọi tài khoản mới** dùng MaaS API, tính **riêng cho từng model**:
-
-| Giới hạn | Giá trị mặc định (mỗi model) |
-| --- | --- |
-| Request | **10 RPM** — 10 request/phút |
-| Token | **1.000.000 TPM** — 1 triệu token/phút |
-
-Mỗi model có bộ đếm riêng: gọi model A không làm giảm hạn mức của model B. Xem chi tiết tại [Rate limit](portal/rate-limits.md).
-
-{% hint style="info" %}
-Cần mức cao hơn? Hãy [liên hệ GreenNode](https://helpdesk.greennode.ai/portal/vi/newticket) để được xem xét đưa vào **whitelist**. Whitelist được xét theo từng trường hợp cụ thể.
-{% endhint %}
+Mặc định **10 RPM** và **1.000.000 TPM** trên từng model, đếm riêng từng model. Xem chi tiết và cách đề nghị tăng tại [Rate limit](portal/rate-limits.md).
 
 ***
 
@@ -34,4 +23,4 @@ Model được cung cấp theo một trong hai hình thức:
 
 Theo [Cam kết SLA](cam-ket-sla.md), cam kết về Tỷ Lệ Uptime Hàng Tháng áp dụng đối với tính sẵn sàng của Dịch Vụ đối với các Mô Hình GreenNode; GreenNode không cam kết SLA đối với Mô Hình Bên Thứ Ba. Danh sách các mô hình được cung cấp và phân loại mô hình được GreenNode công bố và cập nhật trên [Console của Dịch Vụ](https://aiplatform.console.greennode.ai/models).
 
-MaaS hỗ trợ các loại model: **Chat**, **Embedding**, **Rerank** và **OCR**.
+MaaS hỗ trợ các loại model **Chat**, **Embedding**, **Rerank** và **OCR**. Model Chat gọi được qua một hoặc nhiều chuẩn API: **Chat Completions**, **Messages** (Anthropic) và **Responses** — xem cột `API compatibility` trên trang Model detail.

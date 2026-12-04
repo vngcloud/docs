@@ -12,9 +12,9 @@ Current pricing for models on GreenNode MaaS. Catalog and price changes are reco
 
 ### 1. Token-based Models
 
-Unit: **VND / 1,000,000 tokens**. See how the pricing formula is applied in [Pricing](pricing.md).
+Unit: **credits / 1,000,000 tokens** (`1 credit = 1 VND`). See how the pricing formula is applied in [Pricing](pricing.md).
 
-| Model                    | Type   | Price (VND) |
+| Model                    | Type   | Price (credits) |
 | ------------------------ | ------ | ----------: |
 | DeepSeek V4.1 Flash      | Input  |       8,507 |
 | DeepSeek V4.1 Flash      | Output |      34,026 |
@@ -37,9 +37,9 @@ Unit: **VND / 1,000,000 tokens**. See how the pricing formula is applied in [Pri
 | GLM-5.3 Flash            | Input  |       4,253 |
 | GLM-5.3 Flash            | Output |      14,178 |
 | GLM-5.3 Flash            | Cache  |         851 |
-| GLM-5.3 Flash Thirdparty | Input  |       4,253 |
-| GLM-5.3 Flash Thirdparty | Output |      14,178 |
-| GLM-5.3 Flash Thirdparty | Cache  |         851 |
+| GLM-5.3 Flash Third-party | Input  |       4,253 |
+| GLM-5.3 Flash Third-party | Output |      14,178 |
+| GLM-5.3 Flash Third-party | Cache  |         851 |
 | Kimi K2.7 Code           | Input  |      26,937 |
 | Kimi K2.7 Code           | Output |     113,420 |
 | Kimi K2.7 Code           | Cache  |       5,387 |
@@ -70,7 +70,7 @@ Unit: **VND / 1,000,000 tokens**. See how the pricing formula is applied in [Pri
 
 ### 2. Embedding, Rerank & OCR Models
 
-| Model               | Type   |       Price (VND) |
+| Model               | Type   |       Price (credits) |
 | ------------------- | ------ | ----------------: |
 | BGE Reranker v2 m3  | Input  |               265 |
 | BGE-M3              | Input  |             2,836 |

@@ -1,4 +1,4 @@
-# GLM-5.3 Flash Thirdparty
+# GLM-5.3 Flash Third-party
 
 Model ID: `z-ai/glm-5.3-flash-thirdparty` · Loại: Chat
 

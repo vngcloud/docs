@@ -10,7 +10,7 @@ description: >-
 
 MaaS supports multiple model types, and pricing depends on the type of model used.
 
-Per-model unit prices are shown directly on the [AI Platform Portal](https://aiplatform.console.greennode.ai/models).
+Per-model unit prices are shown directly on the [AI Platform Portal](https://aiplatform.console.greennode.ai/models). Balance and prices on the Portal are in **credits**; `1 credit = 1 VND`, so the values are unchanged.
 
 #### Model Classification for Billing
 

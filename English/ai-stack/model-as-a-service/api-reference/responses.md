@@ -30,9 +30,7 @@ description: "OpenAI Responses API, available on every chat model. Used by Codex
 | `previous_response_id` | string | Optional | — | — | **Not supported.** The gateway is stateless; send the full conversation in `input` every turn. |
 
 {% hint style="info" %}
-**About ranges and defaults**
-
-Ranges follow the API specification the endpoint is compatible with. Whether a given model accepts a parameter is listed in its `supported_parameters` (`GET /v1/models`); a parameter not on that list is ignored (no error). See [Parameters](parameters.md) for how many models support each one.
+Ranges follow the API specification the endpoint is compatible with; a parameter the model does not accept is ignored (no error). See [Parameters](parameters.md).
 {% endhint %}
 
 {% hint style="info" %}

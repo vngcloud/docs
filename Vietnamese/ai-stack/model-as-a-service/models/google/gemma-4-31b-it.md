@@ -16,7 +16,7 @@ Gemma 4 31B-IT is Google's open-weight instruction-tuned model from the Gemma 4 
 
 ## Reasoning
 
-* Trạng thái: Tùy chọn
+* Trạng thái: Tuỳ chọn
 * Các mức `reasoning_effort`: `low`, `medium`, `high`
 
 ## Tham số hỗ trợ

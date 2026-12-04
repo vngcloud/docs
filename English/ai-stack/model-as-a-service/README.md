@@ -6,33 +6,18 @@ description: >-
 
 # Model as a Service (MaaS)
 
-Access the [Models ](https://aiplatform.console.greennode.ai/models)section in AI Platform:
+Access the [Models ](https://aiplatform.console.greennode.ai/models)section in AI Platform. Your balance is shown at the top in **credits** (`1 credit = 1 VND`).
 
 * To use and enable any model, you need an API key. [See more details](../ai-platform/getting-started-with-ai-platform.md).
 
-You can filter models using the options on the left sidebar:
-
-* Provider: Google, Anthropic, OpenAI, GreenNode, ...
-* Model Type:
-  * Chat: Designed for interactive conversations. Called through Chat Completions, Messages (Anthropic) or Responses, depending on the model.
-  * Embedding: Converts data (text, images, audio, etc.) into high-dimensional vectors, allowing machines to understand and compare semantics for search, classification, or recommendation.
-  * Rerank: Reorders a list of documents by relevance to a query.
-  * OCR: Extracts text and data from images and documents.
-* Use Case::
-  * Vietnamese: Optimized for Vietnamese language tasks.
-  * General Tasks: Suitable for a wide range of general-purpose tasks.
-  * Translation: Specialized for translation tasks.
-  * Research: Supports research-related tasks.
-  * Finance: Focused on financial domain applications.
-  * Marketing: Optimized for marketing use cases.
-  * Technology: Designed for technology-related tasks.
+You can filter and sort models right on the Models page: **Context length**, **Hosting mode**, **API compatibility**, **Input modality**, **Provider**, plus **Sort by** and **Search models by name**. See [Models and Model detail pages](portal/models.md) for each filter, the model card and the detail page.
 
 ### Enable / Disable Models
 
-1. Click the "Toggle models" button. Users must activate billing to enable models. For Prepaid users, quota must be added before enabling models, while Postpaid users can enable and use models immediately. Refer to [pricing details](pricing.md).\
+1. Click the **Enable / disable models** button. Users must activate billing to enable models. For Prepaid users, quota must be added before enabling models, while Postpaid users can enable and use models immediately. Refer to [pricing details](pricing.md).\
    ![](<../../.gitbook/assets/image (390).png>)
 2. Model Selection: A popup window will appear, allowing you to search and filter models by Provider, Status, or Type.
-3. Enable/disable models individually or in bulk.
+3. Enable/disable models individually or in bulk. You can also flip the switch on the right of a model card.
 4. Save your changes.
 
 <figure><img src="../../.gitbook/assets/image (391).png" alt=""><figcaption></figcaption></figure>

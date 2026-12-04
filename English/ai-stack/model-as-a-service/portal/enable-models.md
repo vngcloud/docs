@@ -15,19 +15,17 @@ description: "A model must be enabled for your account before your API keys can 
 ## Enable or disable
 
 1. Open [Models](https://aiplatform.console.greennode.ai/models) in AI Platform.
-2. Click **Toggle models**. A popup lists the models; search or filter by Provider, Status or Type.
+2. Click **Enable / disable models**. A popup lists the models; search or filter by Provider, Status or Type.
 3. Switch models on or off, one by one or in bulk.
 4. Save your changes.
 
+## Enable or disable on the card
+
+Besides the popup, each model card on the [Models](models.md) page has its own switch. A model with several variants has one switch per variant; the `1/2 ENABLED` badge shows how many variants are enabled.
+
 ## Find a model
 
-The Models page has filters in the left sidebar:
-
-| Filter | Values |
-| --- | --- |
-| Provider | BAAI, DeepSeek, Google, GreenNode, Kimi, Minimax, Qwen, Z.ai |
-| Model Type | Chat, Messages, Responses, Embedding, Rerank, OCR |
-| Use case | Vietnamese, General Tasks, Translation, Research, Finance, Marketing, Technology |
+The Models page has filters in the left sidebar (Context length, Hosting mode, API compatibility, Input modality, Provider) and **Sort by**. See [Models and Model detail pages](models.md) for each filter.
 
 ## Model status
 
@@ -49,8 +47,8 @@ The Models page has filters in the left sidebar:
 
 A model is either hosted on GreenNode infrastructure (**GreenNode self-host**) or forwarded to the model vendor under an official contract (**Third-party**). Some model families are offered both ways; the partner variant has an ID ending in `-thirdparty` and its own on/off switch.
 
-Under the [SLA](../sla.md), the commitment on Monthly Uptime Percentage applies to the availability of the Service for GreenNode Models; GreenNode does not commit to any SLA for Third-party Models. The list of available models and their classification are published and updated by GreenNode on the [Service Console](https://aiplatform.console.greennode.ai/models).
+The SLA applies to GreenNode Models only, not to Third-party Models — see [SLA](../sla.md). The list and classification of models are published by GreenNode on the [Service Console](https://aiplatform.console.greennode.ai/models).
 
 ## Check the result
 
-`GET /v1/models` returns only the models your key can use, so it is the quickest check after a change. Calling a disabled model returns `403 request_denied` — “model not allowed for this key”. See [Models](../models/README.md).
+`GET /v1/models` returns only the models your key can use, so it is the quickest check after a change. Calling a disabled model returns `403 request_denied` — “model not allowed for this key”. See [Models API](../api-reference/models.md) and [Models](../models/README.md).

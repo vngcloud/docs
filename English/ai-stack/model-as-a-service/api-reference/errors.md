@@ -10,6 +10,7 @@ description: "Errors produced by the gateway carry a machine-readable code in th
 | --- | --- | --- | --- |
 | `invalid_request` | 400 | No prompt (`messages` missing or empty — message "request body doesn't contain valid prompts"), unsupported parameter or value, `max_tokens` too large, unsupported content type. | No — fix the request |
 | `request_denied` | 401 | API key missing, unknown, inactive or expired. | No |
+| `invalid_api_key` | 401 | Missing or invalid API key on `/v1/models` — the model catalog endpoint. | No |
 | `request_denied` | 403 | The model is not enabled for the account (“model not allowed for this key”). | No — enable the model |
 | `request_denied` | 400 | A content-safety guardrail blocked the request. See [Content safety](../features/content-safety.md). | No |
 | `request_denied` | 429 | Your rate limit is exceeded. The message names the limit and the seconds until it resets. See [Rate limits & limits](limits.md). | Yes, after the reset |

@@ -7,35 +7,20 @@ description: >-
 
 # Model as a Service
 
-Truy cập vào phần [Models ](https://aiplatform.console.greennode.ai/models)trong AI Platform:
+Truy cập vào phần [Models ](https://aiplatform.console.greennode.ai/models)trong AI Platform. Số dư hiển thị ở góc trên theo **credit** (`1 credit = 1 VND`).
 
 * Để sử dụng và enable bất kỳ mô hình nào, bạn cần có API key. [xem thêm](../ai-platform/bat-dau-voi-ai-platform.md#id-6.-quan-ly-api-keys)
 
-Bạn có thể lọc các mô hình bằng các tùy chọn ở thanh bên trái:
-
-* Nhà cung cấp (Provider): Google, Anthropic, OpenAI, GreenNode, ...
-* Loại mô hình (Model Type):
-  * Chat: Được thiết kế cho các cuộc hội thoại tương tác. Gọi qua Chat Completions, Messages (Anthropic) hoặc Responses tuỳ model.
-  * Embedding: chuyển đổi dữ liệu (văn bản, hình ảnh, âm thanh,…) thành vector nhiều chiều, giúp máy tính hiểu và so sánh ngữ nghĩa để phục vụ tìm kiếm, phân loại hoặc gợi ý nội dung.
-  * Rerank: Sắp xếp lại danh sách tài liệu theo mức độ liên quan với câu truy vấn.
-  * OCR: Trích xuất văn bản và dữ liệu từ ảnh, tài liệu.
-* Trường hợp sử dụng (Use-case):
-  * Vietnamese: Tối ưu cho các tác vụ tiếng Việt.
-  * General Tasks: Phù hợp cho nhiều tác vụ chung.
-  * Translation: Chuyên về dịch thuật.
-  * Research: Hỗ trợ các tác vụ nghiên cứu.
-  * Finance: Chuyên về lĩnh vực tài chính.
-  * Marketing: Tối ưu cho tiếp thị.
-  * Technology: Phục vụ các tác vụ liên quan đến công nghệ.
+Bạn có thể lọc và sắp xếp model ngay trên trang Models: **Context length**, **Hosting mode**, **API compatibility**, **Input modality**, **Provider**, cùng **Sort by** và **Search models by name**. Xem chi tiết từng bộ lọc, thẻ model và trang Model detail tại [Trang Models và Model detail](portal/models.md).
 
 ### Bật / Tắt mô hình
 
-1. Nhấp vào nút "Bật/Tắt model" (Toggle models). User cần activate billing để enable model, đối với user Prepaid cần nạp quota để enable model còn user Postpaid có thể enable model và sử dụng được ngay. Tham khảo [cách tính phí](cach-tinh-phi.md)<br>
+1. Nhấp vào nút **Enable / disable models**. User cần activate billing để enable model, đối với user Prepaid cần nạp quota để enable model còn user Postpaid có thể enable model và sử dụng được ngay. Tham khảo [cách tính phí](cach-tinh-phi.md)<br>
 
 <figure><img src="../../.gitbook/assets/image (779).png" alt=""><figcaption></figcaption></figure>
 
 2. Lựa chọn mô hình: Một cửa sổ popup sẽ hiện ra. Tại đây, bạn có thể tìm kiếm và lọc mô hình theo Nhà cung cấp (Provider), Trạng thái (Status) hoặc Loại mô hình (Type).
-3. Bật/tắt riêng lẻ hoặc hàng loạt mô hình.
+3. Bật/tắt riêng lẻ hoặc hàng loạt mô hình. Bạn cũng có thể bật/tắt ngay trên thẻ model bằng switch ở góc phải.
 4. Lưu (Save) các thay đổi.
 
 <figure><img src="../../.gitbook/assets/image (16) (1) (2).png" alt=""><figcaption></figcaption></figure>

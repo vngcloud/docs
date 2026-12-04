@@ -30,9 +30,7 @@ description: "OpenAI Responses API, dùng được với mọi model chat. Đư�
 | `previous_response_id` | string | Tuỳ chọn | — | — | **Không hỗ trợ.** Gateway không lưu trạng thái; hãy gửi toàn bộ hội thoại trong `input` ở mỗi lượt. |
 
 {% hint style="info" %}
-**Về khoảng giá trị và mặc định**
-
-Khoảng giá trị theo đặc tả API mà endpoint tương thích. Model có nhận một tham số hay không được liệt kê trong `supported_parameters` (`GET /v1/models`); tham số không có trong danh sách đó bị bỏ qua (không báo lỗi). Xem [Tham số](parameters.md) để biết bao nhiêu model hỗ trợ từng tham số.
+Khoảng giá trị theo đặc tả API tương thích; tham số model không nhận bị bỏ qua (không báo lỗi). Xem [Tham số](parameters.md).
 {% endhint %}
 
 {% hint style="info" %}

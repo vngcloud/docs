@@ -16,7 +16,7 @@ Có trên `google/gemma-4-31b-it`. Các model khác từ chối tool (400 `inval
 | Responses | `{"type": "web_search"}` |
 | Messages | `{"type": "web_search_20250305", "name": "web_search"}` |
 
-Tùy chọn trên tool:
+Tuỳ chọn trên tool:
 
 | Option | Ý nghĩa |
 | --- | --- |

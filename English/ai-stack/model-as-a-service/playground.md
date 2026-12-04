@@ -9,6 +9,8 @@ description: >-
 
 ### Access [Playground](https://aiplatform.console.greennode.ai/playground)
 
+From the [Models](portal/models.md) page, click **Go to Playground**. From a Model detail page, click **Try Playground** to open the Playground with that exact model and variant.
+
 ### Model Testing Guide
 
 1. Select the model type based on your task: Chat, Embedding, Rerank, OCR

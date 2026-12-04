@@ -9,7 +9,7 @@ description: "OCR xử lý tài liệu — upload file và xử lý bất đồn
 | Header | Bắt buộc | Giá trị |
 | --- | --- | --- |
 | `Authorization` | **Bắt buộc** | `Bearer <API_KEY>` |
-| `portal-user-id` | Tùy chọn | Gateway tự gắn theo API key; nếu gửi thì phải trùng user ID trong đường dẫn URL. |
+| `portal-user-id` | Tuỳ chọn | Gateway tự gắn theo API key; nếu gửi thì phải trùng user ID trong đường dẫn URL. |
 
 ## Gửi tài liệu
 

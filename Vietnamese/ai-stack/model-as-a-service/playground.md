@@ -9,6 +9,8 @@ description: >-
 
 ### Truy cập [Playground](https://aiplatform.console.greennode.ai/playground)
 
+Từ trang [Models](portal/models.md), bấm **Go to Playground** để mở Playground. Từ trang Model detail, bấm **Try Playground** để mở Playground với đúng model và biến thể đang xem.
+
 ### Hướng dẫn thử nghiệm mô hình
 
 1. Chọn loại mô hình tùy thuộc vào tác vụ của bạn: Chat, Embedding, Rerank, OCR

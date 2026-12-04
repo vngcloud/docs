@@ -4,6 +4,16 @@ A single timeline of updates across all GreenNode AI Stack products — GreenNod
 
 ***
 
+## December 2026
+
+**GreenNode MaaS — Model catalog upgrade: Portal UI, Models API, and auto-synced docs**
+
+* **Portal:** the Models page filters by Provider / Model type / Context length / Input modality / Use case and toggles a model right on its card; the model detail page shows credit/1M-token pricing, capabilities, self-hosted specs, and sample code for Chat / Messages / Responses.
+* **API:** `GET /v1/models` and `GET /v1/models/{id}` return full OpenAI/OpenRouter metadata (context length, modality, pricing, supported parameters).
+* **Docs:** the model catalog is auto-synced from the Portal and no longer drifts — see [Models API](model-as-a-service/api-reference/models.md) and [using the Portal](model-as-a-service/portal/models.md).
+
+***
+
 ## October 2026
 
 **GreenNode AI Platform — Guardrail**
