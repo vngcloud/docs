@@ -23,7 +23,7 @@ Currently, there are two main model groups:
 
 ### 2. General Principles
 
-#### 2.1. oken-based Models
+#### 2.1. Token-based Models
 
 Applies to models such as:
 
