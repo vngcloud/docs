@@ -36,13 +36,13 @@ Mỗi lần chỉnh sửa, bạn có thể thay đổi một hoặc nhiều para
 
 | Parameter | Giá trị mặc định | Giá trị cho phép | Kiểu | Unit | Công dụng | Restart Required |
 | --- | --- | --- | --- | --- | --- | --- |
-| `max_connections` | 100 | 25 - 2000 | integer | | Số lượng tối đa các connection đồng thời truy cập đến database | **Có** |
+| `max_connections` | Thay đổi theo RAM | 25 - 2000 | integer | | Số lượng tối đa các connection đồng thời truy cập đến database | **Có** |
 
 ### Memory & Buffers
 
 | Parameter | Giá trị mặc định | Giá trị cho phép | Kiểu | Unit | Công dụng | Restart Required |
 | --- | --- | --- | --- | --- | --- | --- |
-| `shared_buffers` | 16384 | 16 - 1073741823 | integer | 8kB | Memory dùng làm buffer cho shared memory giữa các backend process | **Có** |
+| `shared_buffers` | Thay đổi theo RAM | 16 - 1073741823 | integer | 8kB | Memory dùng làm buffer cho shared memory giữa các backend process | **Có** |
 | `work_mem` | 4096 | 64 - 2147483647 | integer | kB | Memory cho ORDER BY, JOIN, DISTINCT; vượt ngưỡng sẽ dùng disk | Không |
 | `maintenance_work_mem` | 65536 | 1024 - 2147483647 | integer | kB | Memory cho VACUUM, CREATE INDEX | Không |
 | `temp_buffers` | 1024 | 100 - 1073741823 | integer | 8kB | Buffer memory cho mỗi session | Không |
