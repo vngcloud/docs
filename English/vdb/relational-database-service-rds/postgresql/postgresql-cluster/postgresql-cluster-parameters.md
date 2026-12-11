@@ -36,13 +36,13 @@ Each time you edit, you can change one or more parameters. Parameters that you d
 
 | Parameter | Default Value | Allowed Values | Type | Unit | Description | Restart Required |
 | --- | --- | --- | --- | --- | --- | --- |
-| `max_connections` | 100 | 25 - 2000 | integer | | Maximum number of concurrent connections to the database | **Yes** |
+| `max_connections` | Varies with RAM | 25 - 2000 | integer | | Maximum number of concurrent connections to the database | **Yes** |
 
 ### Memory & Buffers
 
 | Parameter | Default Value | Allowed Values | Type | Unit | Description | Restart Required |
 | --- | --- | --- | --- | --- | --- | --- |
-| `shared_buffers` | 16384 | 16 - 1073741823 | integer | 8kB | Memory used as a shared buffer between backend processes | **Yes** |
+| `shared_buffers` | Varies with RAM | 16 - 1073741823 | integer | 8kB | Memory used as a shared buffer between backend processes | **Yes** |
 | `work_mem` | 4096 | 64 - 2147483647 | integer | kB | Memory for ORDER BY, JOIN, DISTINCT; uses disk when exceeded | No |
 | `maintenance_work_mem` | 65536 | 1024 - 2147483647 | integer | kB | Memory for VACUUM, CREATE INDEX | No |
 | `temp_buffers` | 1024 | 100 - 1073741823 | integer | 8kB | Buffer memory per session | No |
