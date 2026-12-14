@@ -1,36 +1,133 @@
 # Upgrade Kubernetes Version
 
-## Manualy Upgrade
+VKS hỗ trợ hai cách để cluster của bạn lên phiên bản Kubernetes mới hơn:
 
-**Manually Upgrade** là quá trình nâng cấp thủ công ngay lập tức theo chỉ định của bạn trên hệ thông VKS. Cụ thể, hệ thống VKS của chúng tôi đã hỗ trợ bạn nâng cấp Control Plane Version hoặc Node Group Version trong các trường hợp:
+| Cách | Khi nào chạy | Ai quyết định | Bật/tắt được không |
+|---|---|---|---|
+| **Nâng cấp thủ công** | Ngay khi bạn thực hiện | Bạn | — |
+| **Nâng cấp tự động theo lịch** (Regular Upgrade) | Theo ngày/giờ trong tuần bạn chọn | Hệ thống, trong khung giờ bạn chọn | Có — mặc định theo lựa chọn khi tạo cluster |
 
-* Nâng cấp **Minor Version** mới hơn (ví dụ: 1.24 lên 1.25)
-* Nâng cấp **Patch Version** mới hơn (ví dụ: 1.24.2-VKS.100 lên 1.24.5-VKS.200)
+Trang này trình bày các quy tắc và lưu ý chung cho mọi cách nâng cấp. Hướng dẫn chi tiết:
 
-## **Automatically Upgrade**
+* [Manually Upgrade](manually-upgrade.md) — nâng cấp thủ công Control Plane và Node Group.
+* [Automatically Upgrade](automatically-upgrade.md) — nâng cấp tự động theo lịch.
 
-**Automatically Upgrade Cluster trên VKS** là quá trình hệ thống VKS tự động nâng cấp cluster theo upgrade window mà bạn chỉ định, hoặc tự động nâng cấp nhằm cải thiện hiệu suất, bảo mật và khả năng tương thích của hệ thống. Hiện tại, VKS cung cấp 2 loại tự động nâng cấp bao gồm:
+***
 
-### **1. Required Upgrades (Nâng cấp bắt buộc)**
+## Phiên bản Kubernetes trên VKS
 
-* **Mục đích**: Các nâng cấp bắt buộc nhằm bảo vệ cụm khỏi các rủi ro liên quan đến bảo mật, ổn định và việc sử dụng các phiên bản Kubernetes không còn được hỗ trợ.
-* **Cụ thể**: hệ thống VKS sẽ thực hiện upgrade cluster trong các trường hợp:
-  * **End-of-Life (EOL) Upgrades**: Cập nhật Cluster lên các phiên bản mới hơn khi phiên bản hiện tại của Cluster sắp hết hạn.
-  * **Security Upgrades**: Vá các lỗ hổng bảo mật, đảm bảo an toàn dữ liệu.
-  * **Stability Upgrades**: Sửa các lỗi nghiêm trọng ảnh hưởng đến sự ổn định của hệ thống.
-* **Thời gian thực hiện**:
-  * Các nâng cấp này sẽ được hệ thống VKS tự động thực hiện <mark style="color:red;">**sau 8 giờ tối vào bất kỳ ngày nào**</mark> nếu cần, nhằm giảm thiểu ảnh hưởng đến bạn. Chúng tôi sẽ thông báo cho bạn về các nâng cấp này trong thời gian sớm nhất.
+Mỗi phiên bản Kubernetes trên VKS có dạng:
 
-### **2. Regular Upgrades (Nâng cấp thông thường)**
+```text
+v1.33.13-vks.1796983200
+ │ │  │       └─ mã bản build của VKS
+ │ │  └─ patch
+ │ └─ minor
+ └─ major
+```
 
-* **Mục đích**: Các nâng cấp định kỳ theo **upgrade window** mà bạn chỉ định nhằm giúp cluster của bạn luôn cập nhật với các phiên bản mới nhất, bao gồm cả **minor version** và **patch version**.
-* **Cụ thể**:&#x20;
-  * **Minor Version Upgrades**: Cập nhật các tính năng và API mới. Ví dụ, nếu cluster hiện tại đang sử dụng phiên bản 1.28.2, hệ thống sẽ tự động nâng cấp lên phiên bản 1.29.6.
-  * **Patch Version Upgrades**: Vá lỗi nhỏ và cải thiện hiệu suất. Ví dụ, nếu cluster hiện tại đang sử dụng phiên bản 1.29.1, hệ thống sẽ tự động nâng cấp lên phiên bản 1.29.2.
-* **Thời gian thực hiện**:
-  * Bạn có thể tự cấu hình lịch trình nâng cấp thông qua **VKS Portal** theo hướng dẫn dưới đây. Sau khi bạn chọn lịch auto-upgrade qua VKS Portal, hệ thống sẽ **bắt đầu thực hiện nâng cấp sau ít nhất&#x20;**<mark style="color:red;">**6 ngày**</mark> kể từ ngày hiện tại. Thời gian này giúp bạn có đủ thời gian để chuẩn bị và kiểm tra trước khi nâng cấp diễn ra.
-  * Hệ thống sẽ **lặp lại cho các tuần kế tiếp** kể từ lần nâng cấp trước đó và tuân theo các ngày đã được bạn chọn.
-  * **Trước mỗi lần nâng cấp**, hệ thống sẽ gửi một **email thông báo** cho bạn trước 6 ngày tính tới thời điểm chạy auto-upgrade thực tế. Trong email, chúng tôi sẽ nêu rõ thời gian cụ thể mà việc auto-upgrade sẽ diễn ra.
-  * Nếu **chọn nhiều ngày trong tuần** (như Thứ Hai, Thứ Năm), hệ thống sẽ tính toán chu kỳ nâng cấp cho các ngày đã chọn, không ảnh hưởng đến các ngày khác.
+* **Minor version** (ví dụ 1.32 → 1.33): có tính năng mới, có thể **gỡ bỏ các API cũ**. Cần kiểm tra workload trước khi nâng cấp — xem [Trước khi nâng cấp](#truoc-khi-nang-cap).
+* **Patch version** (cùng minor, khác số cuối, ví dụ 1.33.x → 1.33.y): sửa lỗi và vá bảo mật, không thay đổi API.
+* **Bản build VKS** (cùng `v1.33.13`, khác phần `-vks.…`): VKS phát hành lại cùng một phiên bản Kubernetes khi có bản vá riêng của VKS. Bản build có số lớn hơn là bản mới hơn.
 
-Cụ thể, bạn vui lòng tham khảo thêm tại [Automatically Upgrade](automatically-upgrade.md).
+Xem danh sách phiên bản đang hỗ trợ:
+
+* Trên **VKS Portal**: màn hình chọn phiên bản khi tạo cluster hoặc khi nâng cấp.
+* Bằng **GreenNode CLI**: `grn vks list-cluster-versions`.
+
+{% hint style="warning" %}
+Bản vá bảo mật chỉ được phát hành cho các phiên bản VKS công bố trong release note. Một phiên bản còn trong thời gian hỗ trợ **không có nghĩa là đã được vá mọi lỗ hổng** — hãy theo dõi release note và chủ động nâng cấp khi VKS khuyến nghị.
+{% endhint %}
+
+***
+
+## Quy tắc nâng cấp
+
+Các quy tắc sau áp dụng cho cả nâng cấp thủ công và tự động:
+
+1. **Mỗi lần chỉ lên tối đa 1 minor version.** Ví dụ cluster 1.30 muốn lên 1.33 phải đi lần lượt 1.30 → 1.31 → 1.32 → 1.33.
+2. **Nâng Control Plane trước, Node Group sau.** Node Group không thể có phiên bản mới hơn Control Plane.
+3. **Node Group chỉ được chậm hơn Control Plane tối đa 1 minor version.** Vì vậy, trước khi nâng Control Plane lên minor tiếp theo, mọi Node Group phải đang ở cùng minor với Control Plane.
+
+   Ví dụ: Control Plane 1.32, Node Group 1.31 → phải nâng Node Group lên 1.32 trước khi nâng Control Plane lên 1.33.
+4. **Không hạ cấp.** Sau khi nâng cấp thành công, không thể quay về phiên bản cũ. Hãy thử trên cluster test trước khi nâng cấp cluster production.
+5. Trong cùng một phiên bản Kubernetes (cùng `x.y.z`), chỉ có thể chuyển sang **bản build VKS mới hơn**.
+
+***
+
+## Trước khi nâng cấp
+
+* [ ] **Kiểm tra API sẽ bị gỡ** ở minor version đích. VKS liệt kê các tài nguyên trong cluster đang dùng API sắp bị gỡ, kèm API thay thế, tại chi tiết cluster → tab **Upgrade** → mục **Upgrade insight**. Hãy chuyển các tài nguyên này sang API mới trước khi nâng cấp.
+* [ ] **Kiểm tra tương thích** của các thành phần bạn tự cài (ingress controller, operator, service mesh, Helm chart…) với phiên bản đích.
+* [ ] **Kiểm tra PodDisruptionBudget**: PDB không cho phép gián đoạn pod nào (ví dụ `maxUnavailable: 0`, hoặc `minAvailable` bằng số replicas) sẽ chặn drain. VKS chỉ chờ drain tối đa 10 phút, sau đó vẫn xóa node — các pod chưa evict được sẽ bị dừng đột ngột.
+* [ ] **Kiểm tra quota và số dư**: nâng cấp Node Group tạo thêm node tạm thời — xem [Chi phí và quota](#chi-phi-va-quota).
+* [ ] **Sao lưu** dữ liệu quan trọng.
+
+***
+
+## Điều gì xảy ra khi nâng cấp
+
+### Control Plane
+
+Control Plane (kube-apiserver, kube-controller-manager, kube-scheduler…) do VKS quản lý và được thay bằng phiên bản mới. Trong lúc thay, **Kubernetes API có thể gián đoạn ngắn**: `kubectl`, CI/CD hoặc controller gọi API có thể gặp lỗi tạm thời. **Workload đang chạy trên node không bị ảnh hưởng.**
+
+Bạn không cần thao tác gì trên node hay workload khi nâng cấp Control Plane.
+
+### Node Group
+
+Node Group được nâng cấp theo cơ chế **surge** — tạo node mới trước, rồi mới xóa node cũ:
+
+1. Tạo node mới với phiên bản đích và join vào cluster.
+2. Drain một node cũ: cordon node, evict các pod sang node khác (tuân theo PodDisruptionBudget). VKS chờ drain **tối đa 10 phút**.
+3. Chờ các volume gỡ khỏi node cũ (**tối đa 10 phút**), rồi xóa node cũ. Nếu hết thời gian chờ ở bước 2 hoặc 3, node cũ vẫn bị xóa.
+4. Lặp lại cho đến khi mọi node trong Node Group đã ở phiên bản mới.
+
+Tốc độ và mức tài nguyên dự phòng được điều khiển bởi cấu hình nâng cấp của từng Node Group:
+
+| Tham số | Ý nghĩa | Mặc định | Giới hạn |
+|---|---|---|---|
+| `maxSurge` | Số node mới tối đa được tạo thêm cùng lúc | 1 | 1 – 100 |
+| `maxUnavailable` | Số node tối đa được phép không sẵn sàng cùng lúc | 0 | 0 – 100 |
+
+Với mặc định (`maxSurge=1`, `maxUnavailable=0`), mỗi lần VKS thay một node và số node sẵn sàng không giảm. Tăng `maxSurge` giúp nâng cấp nhanh hơn nhưng cần nhiều quota và chi phí tạm thời hơn.
+
+#### Khi node mới không sẵn sàng
+
+* **Auto Healing bật** (mặc định): node mới không join vào cluster sau 30 phút, hoặc ở trạng thái NotReady/Unknown quá thời gian cấu hình trong Auto Healing (mặc định 10 phút), sẽ được tự động thay bằng node khác và quá trình nâng cấp tiếp tục. Xem [Auto Healing](https://docs.greennode.ai/vn/vks/clusters/cau-hinh-auto-healing).
+* **Auto Healing tắt**: node mới giữ nguyên trạng thái lỗi, quá trình nâng cấp dừng lại và Node Group ở trạng thái **Updating**. Với `maxUnavailable=0`, các node cũ chưa bị xóa nên workload không bị ảnh hưởng. Hãy liên hệ bộ phận hỗ trợ kèm ID cluster.
+
+***
+
+## Giảm downtime khi nâng cấp
+
+| Nguyên nhân | Hậu quả | Cách xử lý |
+|---|---|---|
+| Pod chỉ có 1 replica, hoặc pod tạo trực tiếp không qua Deployment/StatefulSet | Dịch vụ ngừng khi node chứa pod bị drain; pod tạo trực tiếp sẽ không được tạo lại | Dùng Deployment/StatefulSet, ứng dụng quan trọng chạy ≥ 2 replicas, phân bố trên nhiều node (`topologySpreadConstraints` hoặc pod anti-affinity) |
+| PodDisruptionBudget quá chặt (`maxUnavailable: 0` hoặc `minAvailable` = số replicas) | Drain không evict được pod; sau 10 phút node vẫn bị xóa và pod bị dừng đột ngột — PDB không bảo vệ được ứng dụng | Cho phép gián đoạn ít nhất 1 pod, ví dụ `maxUnavailable: 1`, để pod được evict có kiểm soát |
+| Pod dùng Persistent Volume chế độ `ReadWriteOnce` (Block Storage) | Volume phải gỡ khỏi node cũ và gắn sang node mới — pod gián đoạn trong lúc chuyển | Chạy ứng dụng có nhiều replica tự đồng bộ dữ liệu (StatefulSet), hoặc chấp nhận và lên lịch nâng cấp vào giờ thấp điểm. Chỉ dùng storage chia sẻ (`ReadWriteMany`, ví dụ File Storage) khi ứng dụng thật sự cần nhiều node cùng ghi |
+| Thiếu readiness probe / liveness probe | Traffic được chuyển tới pod chưa sẵn sàng, hoặc pod lỗi không được khởi động lại | Cấu hình readiness probe để chỉ nhận traffic khi sẵn sàng, liveness probe để tự phục hồi |
+| Affinity / anti-affinity quá chặt | Pod không tìm được node để chạy lại, ở trạng thái Pending | Nới lỏng quy tắc, hoặc tăng `maxSurge` để có thêm node trong lúc nâng cấp |
+
+### Chi phí và quota
+
+* **Chi phí:** node mới được tạo trước khi node cũ bị xóa, nên chi phí cluster **tạm thời tăng** trong lúc nâng cấp. Nếu số dư không đủ, node mới không tạo được và nâng cấp bị gián đoạn.
+* **Quota:** số node tạo thêm (tối đa `maxSurge` cho mỗi Node Group) cần nằm trong quota của bạn. Nếu thiếu, hãy yêu cầu tăng quota trước khi nâng cấp.
+
+***
+
+## Xử lý lỗi thường gặp
+
+| Thông báo lỗi | Nguyên nhân | Cách xử lý |
+|---|---|---|
+| `Version is not compatible.` | Phiên bản đích của Control Plane cũ hơn phiên bản hiện tại hoặc vượt quá 1 minor | Chọn phiên bản trong minor hiện tại hoặc minor kế tiếp |
+| `Version is not compatible with node group.` | Có Node Group sẽ chậm hơn Control Plane quá 1 minor sau khi nâng cấp | Nâng các Node Group lên cùng minor với Control Plane trước |
+| `A node group is updating. The node group minor version must be the same as the cluster.` | Có Node Group đang cập nhật ở minor khác | Đợi Node Group cập nhật xong rồi thử lại |
+| `Target version must be strictly newer than current version.` | Phiên bản đích của Node Group không mới hơn phiên bản hiện tại | Chọn phiên bản mới hơn |
+| `Target version must not be more than 1 minor version ahead of current version.` | Node Group nhảy quá 1 minor | Nâng từng minor một |
+| `Target version is not compatible with cluster version.` | Phiên bản đích của Node Group mới hơn Control Plane, hoặc chậm hơn Control Plane quá 1 minor | Nâng Control Plane trước, hoặc chọn phiên bản cùng minor với Control Plane |
+
+Nếu gặp lỗi khác hoặc nâng cấp bị treo lâu, liên hệ bộ phận hỗ trợ kèm ID cluster.
+
+***
+
+Xem tiếp: [Manually Upgrade](manually-upgrade.md) · [Automatically Upgrade](automatically-upgrade.md)

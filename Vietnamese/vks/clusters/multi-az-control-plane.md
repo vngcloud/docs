@@ -105,7 +105,7 @@ Thông tin chi tiết Node Group hiển thị **Subnet** kèm theo **AZ** tươn
 Quy trình upgrade Control Plane cho Multi-AZ Cluster **không khác biệt** so với Single-AZ Cluster:
 
 1. Truy cập vào trang chi tiết cluster
-2. Thực hiện upgrade Control Plane lên version mới theo hướng dẫn tại [đây](upgrading-control-plane-version.md)
+2. Thực hiện upgrade Control Plane lên version mới theo hướng dẫn tại [đây](../upgrade-kubernetes-version/manually-upgrade.md#nang-cap-control-plane)
 
 {% hint style="info" %}
 **Đặc điểm upgrade Multi-AZ Cluster:**

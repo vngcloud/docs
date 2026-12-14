@@ -105,7 +105,7 @@ The Node Group details display **Subnet** along with the corresponding **AZ**, h
 The Control Plane upgrade process for Multi-AZ Cluster is **the same** as for Single-AZ Cluster:
 
 1. Navigate to the cluster detail page
-2. Upgrade the Control Plane to a new version following the guide [here](upgrading-control-plane-version.md)
+2. Upgrade the Control Plane to a new version following the guide [here](../upgrade-kubernetes-version/manually-upgrade.md#upgrading-control-plane)
 
 {% hint style="info" %}
 **Multi-AZ Cluster upgrade characteristics:**
