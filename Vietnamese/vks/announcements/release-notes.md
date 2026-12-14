@@ -1,5 +1,19 @@
 # Release notes
 
+## Dec 14, 2026
+
+VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
+
+**Nâng cấp mới:**
+
+* **Bản cập nhật bảo mật Kubernetes 1.33.13:** VKS phát hành phiên bản `v1.33.13-vks.1796983200`, vá 2 lỗ hổng bảo mật mức **High** trên control plane.
+  * **CVE-2026-124275** — `kube-apiserver`, CVSS 8.0: lỗi race khi xử lý printer column của CRD, có thể dẫn tới thực thi mã trong tiến trình `kube-apiserver`.
+  * **CVE-2026-126533** — `kube-controller-manager`, CVSS 8.8: ownerReference được chế tạo đặc biệt làm lộ token service account của garbage collector, dẫn tới leo thang đặc quyền trong cụm.
+  * **Phạm vi ảnh hưởng:** cụm chạy Kubernetes v1.29, v1.30, v1.31, v1.32. Bản vá chỉ phát hành cho `v1.33.13-vks.1796983200` — các version 1.29–1.32 hiện không có bản vá riêng.
+  * Khuyến nghị nâng cấp cụm lên `v1.33.13-vks.1796983200` để VKS có thể hỗ trợ các bản vá CVE (nếu có) và nâng cấp lên các version Kubernetes mới nhất trong thời gian sớm nhất.
+  * Hướng dẫn nâng cấp tại [Nâng cấp phiên bản Kubernetes](../upgrade-kubernetes-version/); chi tiết lỗ hổng tại [CVE-2026-124275](https://github.com/kubernetes/kubernetes/issues/144789) và [CVE-2026-126533](https://github.com/kubernetes/kubernetes/issues/144790).
+* **Ngừng tạo mới cụm Kubernetes 1.30:** từ 14/12/2026, bạn không thể tạo mới cụm v1.30 qua Portal, API hoặc Terraform. Các cluster hiện tại chạy version v1.30 vẫn hoạt động bình thường.
+
 ## Dec 1, 2026
 
 VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
@@ -44,7 +58,7 @@ VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các c
   * Gỡ annotation trả listener về giá trị ACL trước đó; ACL đặt tay trên Portal không bị ghi đè.
   * Hướng dẫn chi tiết tại [Integrate with Network Load Balancer](../network/working-with-nlb/integrate-with-network-load-balancer.md) và [Cấu hình cho một Network Load Balancer](../network/working-with-nlb/cau-hinh-cho-mot-network-load-balancer.md).
 
-## Sep 28, 2026 <a href="#sep_07_2026" id="sep_07_2026"></a>
+## Sep 28, 2026
 
 VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
 
@@ -53,7 +67,7 @@ VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các c
 * **Control Plane Logging:** Bật thu thập log Control Plane của Cluster — gồm **Audit**, **API Server**, **Controller Manager**, **Scheduler** — và gửi về **OpenSearch** hoặc **Kafka** trên vDB của bạn, phục vụ audit, compliance và troubleshooting. Chính thức hỗ trợ trên **region HCM.**
   * Hướng dẫn chi tiết tại [Cấu hình Logging cho Cluster](https://docs.greennode.ai/vn/vks/monitoring/cau-hinh-logging-cho-cluster).
 
-## Sep 07, 2026 <a href="#sep_07_2026" id="sep_07_2026"></a>
+## Sep 07, 2026
 
 VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
 
@@ -66,7 +80,7 @@ VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các c
 
 ***
 
-## Aug 10, 2026 <a href="#jul_13_2026" id="jul_13_2026"></a>
+## Aug 10, 2026
 
 VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
 
@@ -77,7 +91,7 @@ VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các c
   * **Local (stdio):** chạy server ngay trên máy, dùng chung credentials `~/.greennode` với GreenNode CLI. Xem [Configure Local MCP](../vks-mcp-server/configure-local-mcp.md).
   * Hướng dẫn chi tiết tại [VKS MCP Server](../vks-mcp-server/).
 
-## Jul 13, 2026 <a href="#jul_13_2026" id="jul_13_2026"></a>
+## Jul 13, 2026
 
 VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
 
@@ -88,7 +102,7 @@ VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các c
 
 ***
 
-## Jun 29, 2026 <a href="#jun_29_2026" id="jun_29_2026"></a>
+## Jun 29, 2026
 
 VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
 
@@ -101,7 +115,7 @@ VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các c
 
 ***
 
-## Jun 10, 2026 <a href="#may-21-2026" id="may-21-2026"></a>
+## Jun 10, 2026
 
 VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
 
@@ -400,7 +414,7 @@ VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhấ
 
 ***
 
-## July 18, 2024 `<a href="#april_19_2024" id="april_19_2024"></a>`
+## July 18, 2024
 
 VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhất cho VKS đã có sẵn, mang đến nhiều cải tiến mới cho người dùng. Dưới đây là chi tiết về bản cập nhật:
 
@@ -410,7 +424,7 @@ VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhấ
 
 ***
 
-## July 17, 2024 `<a href="#april_19_2024" id="april_19_2024"></a>`
+## July 17, 2024
 
 VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhất cho VKS đã có sẵn, mang đến nhiều cải tiến cho người dùng. Dưới đây là chi tiết về bản cập nhật:
 
@@ -421,7 +435,7 @@ VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhấ
 
 ***
 
-## July 02, 2024 `<a href="#april_19_2024" id="april_19_2024"></a>`
+## July 02, 2024
 
 VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhất cho VKS đã có sẵn, mang đến nhiều tính năng và cải tiến mới cho người dùng. Dưới đây là chi tiết về bản cập nhật:
 
@@ -437,7 +451,7 @@ VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhấ
 
 ***
 
-## June 27, 2024 `<a href="#april_19_2024" id="april_19_2024"></a>`
+## June 27, 2024
 
 VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhất cho VKS đã có sẵn, mang đến nhiều cải tiến mới cho người dùng. Dưới đây là chi tiết về bản cập nhật:
 
@@ -447,7 +461,7 @@ VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhấ
 
 ***
 
-## June 19, 2024 `<a href="#april_19_2024" id="april_19_2024"></a>`
+## June 19, 2024
 
 VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhất cho VKS đã có sẵn, mang đến nhiều cải tiến mới cho người dùng. Dưới đây là chi tiết về bản cập nhật:
 
@@ -474,7 +488,7 @@ Chi tiết tham khảo thêm tại [Integrate with Container Storage Interface](
 
 ***
 
-## June 12, 2024 `<a href="#april_19_2024" id="april_19_2024"></a>`
+## June 12, 2024
 
 VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhất cho VKS đã có sẵn, mang đến nhiều tính năng và cải tiến mới cho người dùng. Dưới đây là chi tiết về bản cập nhật:
 
@@ -488,7 +502,7 @@ VKS (GreenNode Kubernetes Service) giới thiệu bản cập nhật mới nhấ
 
 ***
 
-## May 30, 2024 `<a href="#april_19_2024" id="april_19_2024"></a>`
+## May 30, 2024
 
 Chúng tôi vô cùng trân trọng thông báo, bản release chính thức (**General Availability**) của dịch vụ GreenNode Kubernetes Service đã có sẵn. Với bản release chính thức này, ngoài các tính năng mà chúng tôi đã cung cấp trên các bản release trước đó, phiên bản này sẽ mang đến nhiều tính năng và cải tiến mới cho người dùng. Dưới đây là chi tiết về bản cập nhật:
 
@@ -512,7 +526,7 @@ Nếu bạn gặp bất kỳ vấn đề với bản phát hành chính thức n
 
 ***
 
-## May 03, 2024 `<a href="#april_19_2024" id="april_19_2024"></a>`
+## May 03, 2024
 
 Bản cập nhật mới nhất cho VKS đã có sẵn, mang đến nhiều tính năng và cải tiến mới cho người dùng. Dưới đây là chi tiết về bản cập nhật:
 
@@ -529,7 +543,7 @@ Nếu bạn gặp bất kỳ vấn đề nào sau khi cập nhật, vui lòng li
 
 ***
 
-## April 17, 2024 `<a href="#april_19_2024" id="april_19_2024"></a>`
+## April 17, 2024
 
 **GreenNode vừa ra phiên bản đầu tiên cho dịch vụ VKS (GreenNode Kubernetes Service), mang đến cho bạn trải nghiệm quản lý Kubernetes mạnh mẽ và hiệu quả hơn bao giờ hết!**
 
