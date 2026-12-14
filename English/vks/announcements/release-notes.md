@@ -1,5 +1,19 @@
 # Release notes
 
+## Dec 14, 2026
+
+VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
+
+**Updates:**
+
+* **Kubernetes 1.33.13 security update:** VKS releases `v1.33.13-vks.1796983200`, patching 2 **High**-severity control plane vulnerabilities.
+  * **CVE-2026-124275** — `kube-apiserver`, CVSS 8.0: a race condition when processing a CRD printer column that can lead to code execution in the `kube-apiserver` process.
+  * **CVE-2026-126533** — `kube-controller-manager`, CVSS 8.8: a specially crafted ownerReference leaks the garbage collector's service account token, leading to privilege escalation in the cluster.
+  * **Affected scope:** clusters running Kubernetes v1.29, v1.30, v1.31, v1.32. The patch is released only for `v1.33.13-vks.1796983200` — versions 1.29–1.32 currently have no separate patch.
+  * We recommend upgrading your cluster to `v1.33.13-vks.1796983200` so VKS can best support CVE patches (if any) and upgrade you to the latest Kubernetes versions as early as possible.
+  * See [Upgrade Kubernetes Version](../upgrade-kubernetes-version/) for instructions; vulnerability details at [CVE-2026-124275](https://github.com/kubernetes/kubernetes/issues/144789) and [CVE-2026-126533](https://github.com/kubernetes/kubernetes/issues/144790).
+* **No new Kubernetes 1.30 clusters:** from Dec 14, 2026, you can no longer create v1.30 clusters via the Portal, API or Terraform. Existing v1.30 clusters keep running normally.
+
 ## Dec 1, 2026
 
 VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
@@ -44,7 +58,7 @@ VKS (VNG Kubernetes Engine) has just released a new update with the following im
   * Removing an annotation restores the listener to its previous ACL value; ACLs configured manually on the Portal are never overwritten.
   * See [Integrate with Network Load Balancer](../network/working-with-nlb/integrate-with-network-load-balancer.md) and [Configure for a Network Load Balancer](../network/working-with-nlb/cau-hinh-cho-mot-network-load-balancer.md) for details.
 
-## Sep 28, 2026 <a href="#sep_07_2026" id="sep_07_2026"></a>
+## Sep 28, 2026
 
 VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
 
@@ -53,7 +67,7 @@ VKS (VNG Kubernetes Engine) has just released a new update with the following im
 * **Control Plane Logging:** Collect the Control Plane logs of a Cluster — including **Audit**, **API Server**, **Controller Manager**, **Scheduler** — and send them to your **OpenSearch** or **Kafka** on vDB, for audit, compliance, and troubleshooting. Officially supported in the HCM region.
   * See [Configure Cluster Logging](../monitoring/configure-cluster-logging.md) for details.
 
-## Sep 07, 2026 <a href="#sep_07_2026" id="sep_07_2026"></a>
+## Sep 07, 2026
 
 VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
 
@@ -66,7 +80,7 @@ VKS (VNG Kubernetes Engine) has just released a new update with the following im
 
 ***
 
-## Aug 10, 2026 <a href="#jul_13_2026" id="jul_13_2026"></a>
+## Aug 10, 2026
 
 VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
 
@@ -77,7 +91,7 @@ VKS (VNG Kubernetes Engine) has just released a new update with the following im
   * **Local (stdio):** run the server on your own machine, sharing the `~/.greennode` credentials with the GreenNode CLI. See [Configure Local MCP](../vks-mcp-server/configure-local-mcp.md).
   * See [VKS MCP Server](../vks-mcp-server/) for details.
 
-## Jul 13, 2026 <a href="#jul_13_2026" id="jul_13_2026"></a>
+## Jul 13, 2026
 
 VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
 
@@ -88,7 +102,7 @@ VKS (VNG Kubernetes Engine) has just released a new update with the following im
 
 ***
 
-## Jun 29, 2026 <a href="#jun_29_2026" id="jun_29_2026"></a>
+## Jun 29, 2026
 
 VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
 
@@ -101,7 +115,7 @@ VKS (VNG Kubernetes Engine) has just released a new update with the following im
 
 ***
 
-## Jun 10, 2026 <a href="#may_21_2026" id="may_21_2026"></a>
+## Jun 10, 2026
 
 VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
 
@@ -114,7 +128,7 @@ VKS (VNG Kubernetes Engine) has just released a new update with the following im
 
 ***
 
-## May 21, 2026 <a href="#may_21_2026" id="may_21_2026"></a>
+## May 21, 2026
 
 VKS (VNG Kubernetes Engine) has just released its latest update with the following improvements:
 
@@ -130,7 +144,7 @@ VKS (VNG Kubernetes Engine) has just released its latest update with the followi
 
 ***
 
-## May 13, 2026 <a href="#may_13_2026" id="may_13_2026"></a>
+## May 13, 2026
 
 VKS (VNG Kubernetes Engine) has just released its latest update, bringing a notable new feature to users. Below are the key highlights of this release:
 
@@ -143,7 +157,7 @@ VKS (VNG Kubernetes Engine) has just released its latest update, bringing a nota
 
 ***
 
-## Apr 15, 2026 <a href="#apr_15_2026" id="apr_15_2026"></a>
+## Apr 15, 2026
 
 VKS (VNG Kubernetes Engine) has just released its latest update, bringing a notable new feature to users. Below are the key highlights of this release:
 
@@ -158,7 +172,7 @@ VKS (VNG Kubernetes Engine) has just released its latest update, bringing a nota
 
 ***
 
-## Mar 10, 2026 <a href="#mar_10_2026" id="mar_10_2026"></a>
+## Mar 10, 2026
 
 VKS (VNG Kubernetes Engine) has just released its latest update, bringing a major new feature to users. Below are the key highlights of this release:
 
@@ -173,7 +187,7 @@ VKS (VNG Kubernetes Engine) has just released its latest update, bringing a majo
 
 ***
 
-## Feb 24, 2026 <a href="#feb_24_2026" id="feb_24_2026"></a>
+## Feb 24, 2026
 
 VKS (VNG Kubernetes Engine) has just released its latest update, bringing several new upgrades to users. Below are the key highlights of this release:
 
@@ -183,7 +197,7 @@ VKS (VNG Kubernetes Engine) has just released its latest update, bringing severa
 
 ***
 
-## Feb 4, 2026 <a href="#feb_4_2026" id="feb_4_2026"></a>
+## Feb 4, 2026
 
 VKS (VNG Kubernetes Engine) has just released its latest update, bringing several new upgrades to users. Below are the key highlights of this release:
 
@@ -193,7 +207,7 @@ VKS (VNG Kubernetes Engine) has just released its latest update, bringing severa
 
 ***
 
-## Nov 10, 2025 <a href="#nov_10_2025" id="nov_10_2025"></a>
+## Nov 10, 2025
 
 VKS (VNG Kubernetes Engine) has just released its latest update, bringing several important enhancements to users. Below are the key highlights of this release:
 
@@ -205,7 +219,7 @@ If you are still running this version, please manually upgrade your clusters to 
 
 ***
 
-## May 9, 2025 <a href="#may_9_2025" id="may_9_2025"></a>
+## May 9, 2025
 
 VKS (GreenNode Kubernetes Service) has just released its latest update, bringing several new features to users. Below are the key highlights of this release:
 
@@ -218,7 +232,7 @@ VKS (GreenNode Kubernetes Service) has just released its latest update, bringing
 
 ***
 
-## April 25, 2025 <a href="#april_25_2025" id="april_25_2025"></a>
+## April 25, 2025
 
 VKS (GreenNode Kubernetes Service) has just released its latest update, bringing several improvements to users. Below are the key highlights of this release:
 
@@ -230,7 +244,7 @@ If you need assistance, please contact our technical support team through the av
 
 ***
 
-## April 16, 2025 <a href="#april_16_2025" id="april_16_2025"></a>
+## April 16, 2025
 
 VKS (GreenNode Kubernetes Service) has just released its latest update, bringing several new features to users. Below are the key highlights of this release:
 
@@ -243,7 +257,7 @@ VKS (GreenNode Kubernetes Service) has just released its latest update, bringing
 
 ***
 
-## Mar 5, 2025 <a href="#april_19_2024-3" id="april_19_2024-3"></a>
+## Mar 5, 2025
 
 VKS (GreenNode Kubernetes Service) has just released the latest update, bringing many new features to users. Here are the highlights of the update:
 
@@ -253,7 +267,7 @@ VKS (GreenNode Kubernetes Service) has just released the latest update, bringing
 
 ***
 
-## Feb 27, 2025 <a href="#april_19_2024-3-1" id="april_19_2024-3-1"></a>
+## Feb 27, 2025
 
 VKS (GreenNode Kubernetes Service) has just released the latest update, bringing many new features to users. Here are the highlights of the update:
 
@@ -267,7 +281,7 @@ For details, please refer to the user manual [here ](../network/fleet-management
 
 ***
 
-## Jan 20, 2025 <a href="#april_19_2024-3-2" id="april_19_2024-3-2"></a>
+## Jan 20, 2025
 
 VKS (GreenNode Kubernetes Service) has just released the latest update, bringing many new features to users. Here are the highlights of the update:
 
@@ -277,7 +291,7 @@ VKS (GreenNode Kubernetes Service) has just released the latest update, bringing
 
 ***
 
-## Jan 2, 2025 <a href="#april_19_2024-3-3" id="april_19_2024-3-3"></a>
+## Jan 2, 2025
 
 VKS (GreenNode Kubernetes Service) has just released the latest update, bringing many new features to users. Here are the highlights of the update:
 
@@ -289,7 +303,7 @@ VKS (GreenNode Kubernetes Service) has just released the latest update, bringing
 
 ***
 
-## Dec 5, 2024 <a href="#april_19_2024-3" id="april_19_2024-3"></a>
+## Dec 5, 2024
 
 VKS (GreenNode Kubernetes Service) has just released the latest update, bringing many new features to users. Here are the highlights of the update:
 
@@ -299,7 +313,7 @@ VKS (GreenNode Kubernetes Service) has just released the latest update, bringing
 
 ***
 
-## Oct 23, 2024 <a href="#april_19_2024-3-1" id="april_19_2024-3-1"></a>
+## Oct 23, 2024
 
 VKS (GreenNode Kubernetes Service) has just released the latest update, bringing many improvements to users. Here are the highlights of the update:
 
@@ -312,7 +326,7 @@ VKS (GreenNode Kubernetes Service) has just released the latest update, bringing
 
 ***
 
-## Oct 03, 2024 <a href="#april_19_2024-3" id="april_19_2024-3"></a>
+## Oct 03, 2024
 
 VKS (GreenNode Kubernetes Service) has just released its latest update, bringing many features and improvements to users. Here are the highlights of the update:
 
@@ -333,7 +347,7 @@ VKS (GreenNode Kubernetes Service) has just released its latest update, bringing
 
 ***
 
-## Aug 28, 2024 <a href="#april_19_2024-3" id="april_19_2024-3"></a>
+## Aug 28, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the existing VKS, bringing many new features to users. Here are the details about the update:
 
@@ -343,7 +357,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the existing 
 
 ***
 
-## Aug 26, 2024 <a href="#april_19_2024-3" id="april_19_2024-3"></a>
+## Aug 26, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update for VKS, bringing numerous new improvements for users. Here are the details of the update:
 
@@ -362,7 +376,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update for VKS, bringin
 
 ***
 
-## Aug 13, 2024 <a href="#april_19_2024-3" id="april_19_2024-3"></a>
+## Aug 13, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the existing VKS, bringing many new improvements to users. Here are the details about the update:
 
@@ -372,7 +386,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the existing 
 
 ***
 
-## Aug 01, 2024 <a href="#april_19_2024-3" id="april_19_2024-3"></a>
+## Aug 01, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the already available VKS, bringing many new features and improvements to users. Here are the details about the update:
 
@@ -382,7 +396,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the already a
 
 ***
 
-## July 25, 2024 <a href="#april_19_2024-3-1" id="april_19_2024-3-1"></a>
+## July 25, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the existing VKS, bringing many new improvements to users. Here are the details about the update:
 
@@ -392,7 +406,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the existing 
 
 ***
 
-## July 23, 2024 <a href="#april_19_2024-3-2" id="april_19_2024-3-2"></a>
+## July 23, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the existing VKS, bringing many new improvements to users. Here are the details about the update:
 
@@ -402,7 +416,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the existing 
 
 ***
 
-## July 18, 2024 <a href="#april_19_2024" id="april_19_2024"></a>
+## July 18, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the existing VKS, bringing many new improvements to users. Here are the details about the update:
 
@@ -412,7 +426,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the existing 
 
 ***
 
-## July 17, 2024 <a href="#april_19_2024-1" id="april_19_2024-1"></a>
+## July 17, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the already available VKS, bringing many improvements to users. Here are the details about the update:
 
@@ -423,7 +437,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the already a
 
 ***
 
-## July 02, 2024 <a href="#april_19_2024-2" id="april_19_2024-2"></a>
+## July 02, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the already available VKS, bringing many new features and improvements to users. Here are the details about the update:
 
@@ -439,7 +453,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the already a
 
 ***
 
-## June 27, 2024 <a href="#april_19_2024-4" id="april_19_2024-4"></a>
+## June 27, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the existing VKS, bringing many new improvements to users. Here are the details about the update:
 
@@ -449,7 +463,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the existing 
 
 ***
 
-## June 19, 2024 <a href="#april_19_2024-5" id="april_19_2024-5"></a>
+## June 19, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the existing VKS, bringing many new improvements to users. Here are the details about the update:
 
@@ -476,7 +490,7 @@ For more details, refer to Integrate with Container Storage Interface .
 
 ***
 
-## June 12, 2024 <a href="#april_19_2024-6" id="april_19_2024-6"></a>
+## June 12, 2024
 
 VKS (GreenNode Kubernetes Service) introduces the latest update to the already available VKS, bringing many new features and improvements to users. Here are the details about the update:
 
@@ -490,7 +504,7 @@ VKS (GreenNode Kubernetes Service) introduces the latest update to the already a
 
 ***
 
-## May 30, 2024 <a href="#april_19_2024-7" id="april_19_2024-7"></a>
+## May 30, 2024
 
 We are extremely pleased to announce that the official release ( **General Availability** ) of GreenNode Kubernetes Service is available. With this official release, in addition to the features we have provided on previous releases, this version will bring many new features and improvements to users. Here are the details about the update:
 
@@ -514,7 +528,7 @@ If you encounter any problems with this official release, please contact VKS sup
 
 ***
 
-## May 03, 2024 <a href="#april_19_2024-8" id="april_19_2024-8"></a>
+## May 03, 2024
 
 The latest update for VKS is available, bringing many new features and improvements to users. Here are the details about the update:
 
@@ -531,7 +545,7 @@ If you encounter any problems after updating, please contact VKS support for ass
 
 ***
 
-## April 17, 2024 <a href="#april_19_2024-9" id="april_19_2024-9"></a>
+## April 17, 2024
 
 **We're excited to introduce a new update to the VKS service, giving you a more powerful and efficient Kubernetes management experience than ever before!**
 
