@@ -1,192 +1,114 @@
 # Automatically Upgrade
 
-## **Overview**
+Automatically Upgrade (Regular Upgrade) is VKS upgrading your cluster on **the days and time you choose**, keeping the cluster on the latest version. The feature is optional: you turn it on or off with **Enable Automatic Upgrade**.
 
-**Automatically Upgrade Cluster on VKS** is the process where the VKS system automatically upgrades the cluster according to the upgrade window you specify, or automatically upgrades to improve system performance, security, and compatibility. Currently, VKS provides 2 types of automatic upgrades:
-
-### **1. Required Upgrades**
-
-* **Purpose**: Required upgrades to protect the cluster from risks related to security, stability, and the use of unsupported Kubernetes versions.
-* **Specifically**: the VKS system will upgrade the cluster in the following cases:
-  * **End-of-Life (EOL) Upgrades**: Update the Cluster to newer versions when the current version is about to expire.
-  * **Security Upgrades**: Patch security vulnerabilities to ensure data safety.
-  * **Stability Upgrades**: Fix critical bugs affecting system stability.
-* **Execution time**:
-  * These upgrades will be automatically performed by the VKS system <mark style="color:red;">**after 8 PM on any day**</mark> if needed, to minimize impact on you. We will notify you about these upgrades as soon as possible.
-
-### **2. Regular Upgrades**
-
-* **Purpose**: Periodic upgrades according to the **upgrade window** you specify to keep your cluster up to date with the latest versions, including both **minor version** and **patch version**.
-* **Specifically**:
-  * **Minor Version Upgrades**: Update new features and APIs. For example, if the current cluster is using version 1.28.2, the system will automatically upgrade to version 1.29.6.
-  * **Patch Version Upgrades**: Fix minor bugs and improve performance. For example, if the current cluster is using version 1.29.1, the system will automatically upgrade to version 1.29.2.
-*   **Execution time**:
-
-    * You can configure the upgrade schedule through **VKS Portal** following the guide below. After you select the auto-upgrade schedule via VKS Portal, the system will **start the upgrade after at least&#x20;**<mark style="color:red;">**6 days**</mark> from the current date. This time allows you to prepare and test before the upgrade takes place.
-    * The system will **repeat for subsequent weeks** from the previous upgrade and follow the days you selected.
-    * **Before each upgrade**, the system will send a **notification email** 6 days before the actual auto-upgrade time. In the email, we will specify the exact time the auto-upgrade will take place.
-    * If you **select multiple days in the week** (such as Monday, Thursday), the system will calculate the upgrade cycle for the selected days, without affecting other days.
-
-    _Please refer to the 2 examples below to understand how the VKS system performs Regular Upgrades._
-
-<details>
-
-<summary>Case 1: You select the schedule to run on Tuesday every week at 08:00 PM</summary>
-
-Suppose _**Today is Monday (02/12/2024)**_
-
-* _You select auto-upgrade on **Tuesday, 08:00 PM**._
-* _The system schedule will be as follows:_
-  * _**04/12/2024 (Wednesday)**: Send email notification for upgrade **#1**._
-  * _**10/12/2024 (Tuesday, 08:00 PM)**: Perform **auto-upgrade #1 successfully.**_
-  * _**11/12/2024 (Wednesday)**: Send email notification for upgrade **#2**._
-  * _**17/12/2024 (Tuesday, 08:00 PM)**: Perform **auto-upgrade #2 successfully.**_
-  * _**18/12/2024 (Wednesday)**: Send email notification for upgrade **#3**._
-  * _**24/12/2024 (Tuesday, 08:00 PM)**: Perform **auto-upgrade #3 successfully**, and continue repeating._
-
-</details>
-
-<details>
-
-<summary>Case 2: You select the Auto-upgrade schedule for Monday and Thursday every week at 12:00 PM</summary>
-
-_Suppose **Today is Tuesday (03/12/2024)**_
-
-* _You select auto-upgrade on **Monday and Thursday, 12:00 PM**._
-* _The system schedule will be as follows:_
-
-_**Thursday schedule (12:00 PM)**:_
-
-* _**06/12/2024 (Friday)**: Send email notification for upgrade **#1**._
-* _**12/12/2024 (Thursday, 12:00 PM)**: Perform **auto-upgrade #1 successfully.**._
-* _**13/12/2024 (Friday)**: Send email notification for upgrade **#2**._
-* _**19/12/2024 (Thursday, 12:00 PM)**: Perform **auto-upgrade #2 successfully.**._
-* _**20/12/2024 (Friday)**: Send email notification for upgrade **#3**._
-* _**26/12/2024 (Thursday, 12:00 PM)**: Perform **auto-upgrade #3 successfully,** and continue repeating._
-
-_**Monday schedule (12:00 PM)**:_
-
-* _**10/12/2024 (Tuesday)**: Send email notification for upgrade **#1**._
-* _**16/12/2024 (Monday, 12:00 PM)**: Perform **auto-upgrade #1 successfully.**._
-* _**17/12/2024 (Tuesday)**: Send email notification for upgrade **#2**._
-* _**23/12/2024 (Monday, 12:00 PM)**: Perform **auto-upgrade #2 successfully..**_
-* _**24/12/2024 (Tuesday)**: Send email notification for upgrade **#3**._
-* _**30/12/2024 (Monday, 12:00 PM)**: Perform **auto-upgrade #3 successfully,** and continue repeating._
-
-</details>
+Regular Upgrade follows the [Upgrade rules](README.md#upgrade-rules): at most 1 minor version per run, Control Plane first then Node Groups, no downgrade.
 
 {% hint style="info" %}
-**Note:**
-
-* The VKS system **will try to perform upgrades** according to the schedule you configured via **VKS Portal**. However, depending on system load, **some upgrades may be delayed** or not performed on schedule. In that case, the system will automatically reschedule the upgrade to **the next appropriate time**, which is the repeat cycle in the following week.
+If you do not enable Regular Upgrade, VKS **does not upgrade** your cluster automatically, even when a security patch is available. Follow the release notes and [upgrade manually](manually-upgrade.md) when VKS recommends it.
 {% endhint %}
 
 ***
 
-## **Steps to configure**
+## Regular Upgrade
 
-Below are instructions for updating the Upgrade Policy on the VKS system:
+### Which version the system upgrades to
 
-**Step 1:** Go to [https://vks.console.greennode.ai/overview](https://vks.console.greennode.ai/overview)
+Each run moves the cluster **one step**:
 
-**Step 2:** Select **Create a Cluster.**
+* If any Node Group trails the Control Plane: this run only upgrades the Node Groups to the Control Plane version.
+* Otherwise: upgrade the Control Plane, then the Node Groups to **the latest version in the current or next minor** that VKS allows for automatic upgrades.
 
-**Step 3:** On the Cluster creation screen, we have pre-configured information for the Cluster and a **Default Node Group.** In the Cluster Upgrade policy section, you can select **Enable/ Disable Automatic upgrade.** Where:
+{% hint style="warning" %}
+Regular Upgrade **includes minor version upgrades**. For example, a 1.31.x cluster may go to 1.32.x in one run and to 1.33.x in the next week's run. A new minor version may remove old APIs — while Regular Upgrade is on, check [APIs that will be removed](README.md#before-upgrading) regularly. If you need to control when a new minor is adopted, turn Regular Upgrade off and upgrade manually.
+{% endhint %}
 
-* **Enable Automatic upgrade**, in this case:
-  * **Required Upgrades** will be automatically performed after 8 PM on any day by the VKS system when needed.
-  * **Regular Upgrades** will be performed according to the schedule you set.
-* **Disable Automatic upgrade, in this case**:
-  * Only **Required Upgrades** will be automatically performed after 8 PM on any day by the VKS system when needed.
+A newly released version may not be selected for Regular Upgrade right away; you can still [upgrade manually](manually-upgrade.md) to that version.
 
-**Step 4:** If you select **Enable Automatic upgrade**, please select the time the system can perform the upgrade. Specifically, you need to:
+### Schedule
 
-* **Select one or more days** in the week that the VKS system can perform auto-upgrade (e.g. Monday, Tuesday, ...).
-* **Select a specific time** that you want the VKS system to perform auto-upgrade (e.g. 20:00 (08:00 PM - UTC+07:00 timezone)
+* You choose **one or more weekdays** and **a time** (24-hour format, for example `20:00`, Vietnam time UTC+07:00).
+* The first upgrade runs **at least 6 days** after you save the schedule, giving you time to prepare.
+* About **6 days before** each run, VKS emails you the current version, the target version, and the run time.
+* After each run, VKS schedules the next one on the weekdays you chose — **only when a newer version exists**. If the cluster is already on the newest allowed version, there is no email and no run.
+* Each cluster has at most one pending upgrade at a time.
 
-**Step 5:** Select **Create Kubernetes cluster/ Update Cluster.** Please wait a few minutes for us to create/update your Cluster. The Cluster status at this point will be **Creating/ Updating**.
+<details>
 
-**Step 6:** When the **Cluster** status is **Active**, the VKS system has completed creating/updating this cluster.
+<summary>Example: choose every Tuesday at 20:00</summary>
 
-***
+Suppose today is **Monday, 14/12/2026**, the cluster is on 1.31, and 1.32 and 1.33 are available.
 
-## **System operation rules**
+* **16/12/2026 (Wednesday):** email about upgrade run 1.
+* **22/12/2026 (Tuesday) 20:00:** run 1, the cluster moves to 1.32.
+* **23/12/2026 (Wednesday):** email about upgrade run 2.
+* **29/12/2026 (Tuesday) 20:00:** run 2, the cluster moves to 1.33.
+* After that there is no newer version → no email, no run until VKS releases a new version.
 
-### Required Upgrade
+The nearest Tuesday (15/12) is skipped because 6 days have not passed since the schedule was saved.
 
-On the VKS system, required upgrades include **End-of-Life (EOL) Upgrades, Security Upgrades, Stability Upgrades**. Required Upgrades will be performed **after 8:00 PM** on any necessary day. These upgrades do not follow a fixed schedule but are triggered when the system detects the need to ensure:
+</details>
 
-* The Cluster is using a Kubernetes version that is still on the supported list.
-* Avoid critical issues that could pose security or data risks.
+### When a run is skipped or postponed
 
-Before performing a Required Upgrade, the system will send you a detailed notification email, including:
+* **You change the schedule or turn Regular Upgrade off** before the run time: the announced run is cancelled; the new schedule is recalculated from scratch (at least 6 days).
+* **You already upgraded manually** to the target version before the run time: the run has nothing left to do. You can ignore the email you received.
+* **The cluster is not Active**, or a Node Group is not Active/Degraded (for example it is updating): the system does not schedule an upgrade.
+* **System load:** VKS limits how many clusters upgrade per day, so a run may move to the next cycle. A run also moves to the next cycle if it cannot start within about 3 hours after the scheduled time.
 
-* Information about the Cluster/Node Group planned for upgrade.
-* Current version and planned upgrade version.
-* Planned date and time for the upgrade,...
-
-After the upgrade is complete, the system will send a confirmation email about the cluster status and related changes.
-
-Specifically for the Force Upgrade case, when it detects that your Kubernetes version is about to expire. We will send you notification emails **60 days, 30 days, 7 days, and 1 day** in advance. During this time, you can manually upgrade the Kubernetes version. After this period, if you do not manually upgrade, we will proceed with a force upgrade to the nearest supported Kubernetes version. Depending on your workload, the upgrade process may cause service disruption for varying durations. Please refer to the section below for details.
-
-***
-
-### **Regular Upgrades**
-
-Regular Upgrades include **Minor** and **Patch** upgrades to improve performance, new features, and fix minor bugs in the Kubernetes system. You can configure the Regular Upgrades schedule through **VKS Portal**. The system will try to perform the upgrade in the cluster on the day and time you specified.
-
-Before performing a Regular Upgrade, the system will send you a detailed notification email, including:
-
-* Information about the Cluster/Node Group planned for upgrade.
-* Current version and planned upgrade version.
-* Planned date and time for the upgrade,...
-
-After the upgrade is complete, the system will send a confirmation email about the cluster status and related changes.
-
-Before the system performs the automatic upgrade, if you change the Upgrade Window or perform a manual upgrade, the system will skip this automatic upgrade. In that case, you can ignore the notification email we sent. Depending on your workload, the upgrade process may cause service disruption for varying durations. Please refer to the section below for details.
+A Node Group in the **Error** state is not upgraded automatically.
 
 ***
 
-## **Optimizing Upgrade Process and Minimizing Downtime When Upgrading Kubernetes Version**
+## Configure Regular Upgrade
 
-Upgrading a Kubernetes cluster is an important step to maintain system stability, security, and performance. However, this process can lead to downtime if not done properly. Below are details of common causes of disruption, along with solutions to help you minimize risks during the upgrade process.
+### When creating a cluster (VKS Portal)
 
-When upgrading a cluster, two main components are upgraded:
+**Step 1:** Go to [VKS Portal](https://vks.console.greennode.ai/overview) and select **Create a Cluster**.
 
-* **Control Plane (Kubernetes API Server)**: This component is replaced with a new version. During this process, the API server will be unavailable for a few minutes, but workloads will not be affected.
-* **Worker Nodes**: These nodes are upgraded via a **rolling update** mechanism, one node at a time in each node group.
+**Step 2:** In the **Cluster Upgrade Policy** section:
 
-Node group upgrade process:
+* Select **Enable Automatic Upgrade** to turn on Regular Upgrade, then choose:
+  * **Weekdays**: one or more days (for example Monday, Thursday).
+  * **Time**: for example 20:00.
+* Clear **Enable Automatic Upgrade** to turn Regular Upgrade off.
 
-* **Step 1:** The VKS system identifies nodes that need upgrading.
-* **Step 2:** The VKS system drains the node, moving all pods running on the old node to other nodes.
-* **Step 3:** The system creates a new node with the configuration set on the node group and joins it to the cluster. If after restart, the node still reports "NotReady" status, the system will continue restarting the node until it returns to normal operating status.
+![Cluster Upgrade Policy when creating a cluster](../../.gitbook/assets/vks_autoupgrade1.png)
 
-If **surge upgrades** are enabled, the system will create up to 10 new nodes before starting to upgrade the existing nodes. This ensures workloads have sufficient resources to run throughout the upgrade process.
+**Step 3:** Select **Create Kubernetes cluster** and wait for the cluster to move from **Creating** to **Active**.
 
-### **Common Causes of Downtime or Upgrade Failure and Solutions**
+### For an existing cluster (VKS Portal)
 
-* **Pods Without Enough Replicas or Not Deployed via Deployment/StatefulSet:** If a pod does not have enough replicas or is not deployed with Deployment/StatefulSet, when the node containing this pod is upgraded, the service will stop. **Solution:**
-  * Ensure critical pods always have replicas >=2.
-  * Use Deployment or StatefulSet to automatically manage pods.
-* **Pod Disruption Budget (PDB) Configured Too Small:** PDB limits the number of pods that can be disrupted at a time. If configured too small, the upgrade process may hang. **Solution:**
-  * Configure PDB appropriately for application requirements (e.g. allow at least 1 pod to always be running).
-* **Persistent Volume (PV) Not Configured With ReadWriteMany:** PV with `ReadWriteOnce` mode can only be attached to a single node. When this node is upgraded, the PV needs to be moved, causing downtime. **Solution:**
-  * Use `ReadWriteMany` mode if the application requires data to be available on multiple nodes.
-* **Pods Missing Liveness and Readiness Probes:** Without probes, Kubernetes cannot determine pod status, leading to incorrect routing or downtime. **Solution:**
-  * Configure **Liveness Probes** to check if pods are functioning correctly.
-  * Configure **Readiness Probes** to ensure traffic is only routed to ready pods.
-* **Unbalanced Workload (Affinity/Anti-Affinity):** Overly strict Affinity/Anti-Affinity rules may prevent Kubernetes from finding enough nodes to restart pods. **Solution:**
-  * Adjust Affinity/Anti-Affinity rules appropriately.
-  * Combine with **surge upgrades** to add temporary resources. **Surge Upgrades** is a feature that creates new nodes before upgrading existing nodes. This ensures workloads have backup resources, speeding up the upgrade process and limiting downtime.
+**Step 1:** Open the cluster details and select the **Upgrade** tab. The first item shows the **Automatic upgrade** state (Enabled/Disabled) and the current **Upgrade window**. Click the **Edit** (pencil) icon to open the **Edit Maintenance policy** dialog. The cluster must be **Active**.
 
-Additionally, for a successful upgrade, you should also consider the following 2 issues:
+**Step 2:** Turn **Enable Automatic Upgrade** on or off, then choose the days and time.
 
-* **Billing Problem:** When performing an upgrade, the VKS system will drain old nodes and create new nodes before deleting old nodes. Therefore, at the time the system performs the upgrade, cluster costs will temporarily increase. If the credit balance is insufficient, the system cannot create new nodes, causing the upgrade process to be interrupted. **Solution:**
-  * Monitor upgrade schedule notifications **via email and prepare sufficient credit balance** for the system to perform the upgrade.
-* **Resource Quota Problem:** If the number of nodes you can create exceeds the current quota, the Kubernetes upgrade may be interrupted because new nodes cannot be created. This is especially important when using **Surge Upgrade**, where the system needs to create additional new nodes before deleting old nodes to ensure service continuity. **Solution:**
-  * Monitor upgrade schedule notifications **via email and request quota increase if needed.**
+![Turn Enable Automatic Upgrade on or off](../../.gitbook/assets/vks-enable-automatic-upgrade.png)
 
-If you want to proactively control Kubernetes Cluster upgrades (manually upgrade) and do not want the system to automatically upgrade, you can disable the **Regular Upgrade** feature by unchecking **Enable Automatic Upgrade**.
+**Step 3:** Click **Save**. The new schedule is recalculated from the save time (the first run is at least 6 days later).
 
-<figure><img src="../../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+### Using GreenNode CLI
+
+```bash
+# Turn on or change the schedule: Monday and Thursday, 20:00
+grn vks config-auto-upgrade --cluster-id <cluster-id> --weekdays Mon,Thu --time 20:00
+
+# Turn Regular Upgrade off
+grn vks delete-auto-upgrade-config --cluster-id <cluster-id>
+```
+
+### Using Terraform
+
+Declare the `auto_upgrade_config` block in the `vngcloud_vks_cluster` resource. Changes are applied in place and do not recreate the cluster.
+
+```hcl
+resource "vngcloud_vks_cluster" "primary" {
+  # ...
+  auto_upgrade_config {
+    weekdays = "mon,thu"
+    time     = "20:00"
+  }
+}
+```
+
+Details: [Terraform Registry — vngcloud_vks_cluster](https://registry.terraform.io/providers/vngcloud/vngcloud/latest/docs/resources/vks_cluster).

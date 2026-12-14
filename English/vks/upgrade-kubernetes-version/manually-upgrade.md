@@ -1,104 +1,115 @@
 # Manually Upgrade
 
-## Upgrading Control Plane Version
+A manual upgrade runs as soon as you trigger it. Follow this order: Control Plane first, then Node Groups.
 
-Currently, the VKS system supports upgrading Control Plane Version. You can:
-
-* Upgrade to a newer **Minor Version** (e.g. 1.24 to 1.25)
-* Upgrade to a newer **Patch Version** (e.g. 1.24.2-VKS.100 to 1.24.5-VKS.200)
-
-**To upgrade the Control Plane version, follow these instructions:**&#x20;
-
-**Step 1:** Go to [https://vks.console.greennode.ai/overview](https://vks.console-dev.vngcloud.tech/overview)
-
-**Step 2:** On the **Overview** screen, select the **Kubernetes Cluster** menu.
-
-**Step 3:** Select the icon <img src="https://docs-admin.vngcloud.vn/download/thumbnails/73762076/image2024-4-16_15-51-55.png?version=1&#x26;modificationDate=1713257518000&#x26;api=v2" alt="" data-size="line"> and select **Upgrade control plane version** to upgrade the control plane version.
-
-**Step 4:** You can select a new version for the control plane. The new version must be valid and compatible with the current cluster version. Specifically, you can choose:
-
-* Upgrade to a newer Minor Version (e.g. 1.24 to 1.25)
-* Upgrade to a newer Patch Version (e.g. 1.24.2-VKS.100 to 1.24.5-VKS.200)
-
-**Step 4:** The VKS system will upgrade the Control Plane components of the Cluster to the new version. After the upgrade is complete, the Cluster status returns to **ACTIVE**.&#x20;
+Before you start, read the [Upgrade rules](README.md#upgrade-rules) and complete the [pre-upgrade checklist](README.md#before-upgrading).
 
 {% hint style="info" %}
-**Note:**
-
-* Upgrading Control Plane Version is not mandatory and is independent of upgrading Node Group Version. However, the Control Plane Version and Node Group Version in the same Cluster must not differ by more than 1 minor version. Additionally, the VKS system automatically upgrades the Control Plane Version when the Kubernetes Version currently used by your Cluster has exceeded the supported period.
-* During Control Plane Version upgrade, you cannot perform other actions on your Cluster.&#x20;
-* Below are some notes before, during, and after the upgrade process:&#x20;
-
-**Before upgrading:**
-
-* Back up data: You should back up your cluster data before upgrading to ensure safety in case the upgrade fails.
-* Check current version: Visit Releases to see the list of supported versions. Select a new version that is valid and compatible with the current cluster version.
-* Ensure cluster availability: Cluster must be in ACTIVE status and all nodes must be HEALTHY.
-* Stop running tasks: Stop running tasks on the cluster to avoid affecting the upgrade process.
-
-**During upgrade:**
-
-* Monitor cluster status: Monitor cluster status during the upgrade process. The cluster status will change to UPDATING and after completion will return to ACTIVE.
-* Check system logs: Check system logs to detect any errors or warnings during the upgrade process.
-
-**After upgrade:**
-
-* Verify cluster availability: Confirm that the cluster has been successfully upgraded and all nodes are operating normally.
-* Check applications: Check applications running on the cluster to ensure they are working normally after the upgrade.
-
-**Notes:**
-
-* Upgrading Control Plane Version may take some time depending on the size and complexity of the cluster.
-* In some rare cases, the Control Plane Version upgrade may fail. If this happens, the VKS system will automatically rollback the cluster to the current version.
+* The cluster must be **Active** and all Node Groups **Active** before upgrading.
+* During the upgrade, you cannot change the cluster configuration.
+* The upgrade time depends on the number of nodes and the cluster's workloads.
 {% endhint %}
 
 ***
 
-## Upgrading Node Group Version
+## Upgrading Control Plane
 
-Currently, the VKS system supports upgrading Node Group Version. You can upgrade Node Group Version to:
+### On VKS Portal
 
-* **Control Plane Version** (For example, upgrade from 1.24 (current Node Group version) to 1.25 (current Control Plane Version), but cannot upgrade to other versions.
+**Step 1:** Go to [VKS Portal](https://vks.console.greennode.ai/overview) and select the **Kubernetes Cluster** menu.
 
-**To upgrade the Node Group Version, follow these instructions:**&#x20;
+**Step 2:** Open the upgrade dialog in either of two ways:
 
-**Step 1:** Go to [https://vks.console.greennode.ai/overview](https://vks.console-dev.vngcloud.tech/overview)
+* In the cluster list, select the **⋮** (Menu) icon on the cluster to upgrade → **Upgrade control plane version**.
+* Or open the cluster details and click **Upgrade** next to **Version**.
 
-**Step 2:** On the **Overview** screen, select the **Kubernetes Cluster** menu. Select a **Cluster** for which you want to upgrade the **Node Group Version**.
+**Step 3:** Choose the target version. The list includes newer versions in the current minor (a newer patch or build) and versions of the next minor.
 
-**Step 3:** Select the icon <img src="https://docs-admin.vngcloud.vn/download/thumbnails/73762196/image2024-4-16_15-51-55.png?version=1&#x26;modificationDate=1713258271000&#x26;api=v2" alt="" data-size="line"> and select **Upgrade Node Group Version** to upgrade the node group version.
-
-**Step 4:** You can select a new version for all Node Groups. The new version must be valid and compatible with the current cluster version. Specifically, you can choose:
-
-* Upgrade Node Group to match the Control Plane Version (e.g. 1.24 to 1.25)
-
-**Step 5:** The VKS system will upgrade all Node Groups to the Control Plane version. After the upgrade is complete, the Node Group status returns to **ACTIVE**.&#x20;
+**Step 4:** Confirm. The cluster state changes to **Updating**; when it returns to **Active**, the Control Plane upgrade is complete.
 
 {% hint style="info" %}
-**Note:**
-
-* Upgrading Node Group Version is not mandatory and is independent of upgrading Control Plane Version. However, all Node Groups in a Cluster will be upgraded at the same time, and the Control Plane Version and Node Group Version in the same Cluster must not differ by more than 1 minor version. Additionally, the VKS system automatically upgrades the Node Group Version when the Kubernetes Version currently used by your Cluster has exceeded the supported period.
-* During Node Group Version upgrade, you cannot perform other actions on your Node Group.&#x20;
-* Below are some notes before, during, and after the upgrade process:&#x20;
-
-**Before upgrading:**
-
-* Check current version: Visit Releases to see the list of supported versions. Select a new version that is valid and compatible with the current cluster version.
-* Ensure Node Group availability: Node Group must be in ACTIVE status and all nodes must be HEALTHY.
-* Stop running tasks: Stop running tasks on the cluster to avoid affecting the upgrade process.
-
-**During upgrade:**
-
-* Monitor Node Group status: Monitor Node Group status during the upgrade process. The Node Group status will change to UPDATING and after completion will return to ACTIVE.
-* Check system logs: Check system logs to detect any errors or warnings during the upgrade process.
-
-**After upgrade:**
-
-* Verify Node Group availability: Confirm that the Node Group has been successfully upgraded and all nodes are operating normally.
-* Check applications: Check applications running on the cluster to ensure they are working normally after the upgrade.
-
-**Notes:**
-
-* Upgrading Node Group Version may take some time depending on the size and complexity of the Node Group.
-* In some rare cases, the Node Group Version upgrade may fail. If this happens, the VKS system will automatically rollback the cluster to the current version.
+If you pick the next minor and get `Version is not compatible with node group.`, a Node Group is trailing the Control Plane — [upgrade the Node Group](#upgrading-node-group) to the current Control Plane version first.
 {% endhint %}
+
+### Using GreenNode CLI
+
+```bash
+# List available versions
+grn vks list-cluster-versions
+
+# Upgrade the Control Plane
+grn vks update-cluster --cluster-id <cluster-id> --k8s-version <target-version>
+```
+
+### Using Terraform
+
+Change the `version` attribute of the `vngcloud_vks_cluster` resource, then run `terraform apply`. This upgrades the cluster in place and **does not** recreate it.
+
+```hcl
+resource "vngcloud_vks_cluster" "primary" {
+  # ...
+  version = "<target-version>"
+}
+```
+
+***
+
+## Upgrading Node Group
+
+A Node Group can only move to a version **not newer than the Control Plane**. Typically you bring the Node Groups up to exactly the Control Plane version after the Control Plane has finished upgrading.
+
+### On VKS Portal
+
+When a Node Group version differs from the Control Plane version, the Portal shows a notice and an upgrade button in the **Node group** tab.
+
+**Step 1:** Go to [VKS Portal](https://vks.console.greennode.ai/overview), select the **Kubernetes Cluster** menu, and open the details of the cluster to upgrade.
+
+**Step 2:** In the **Node group** tab, click **Upgrade Node group version**.
+
+**Step 3:** The target version is the current Control Plane version (pre-selected). Click **Save**.
+
+**Step 4:** The Node Groups change to **Updating**; when they return to **Active**, the Node Group upgrade is complete.
+
+{% hint style="info" %}
+On the Portal, this action upgrades **all** Node Groups of the cluster to the Control Plane version. To upgrade Node Groups individually, use the CLI or Terraform.
+{% endhint %}
+
+Node Groups are upgraded with the surge mechanism — see [What happens during an upgrade](README.md#node-group) and the `maxSurge` / `maxUnavailable` settings.
+
+### Using GreenNode CLI
+
+Upgrade each Node Group:
+
+```bash
+grn vks upgrade-nodegroup-version --cluster-id <cluster-id> --nodegroup-id <nodegroup-id> --k8s-version <target-version>
+```
+
+Add `--dry-run` to CLI commands to check a request without performing it.
+
+### Using Terraform
+
+Change the `kubernetes_version` attribute of the `vngcloud_vks_cluster_node_group` resource, then run `terraform apply`. This upgrades the nodes with the surge mechanism and **does not** recreate the Node Group.
+
+```hcl
+resource "vngcloud_vks_cluster_node_group" "primary" {
+  # ...
+  kubernetes_version = "<target-version>"
+}
+```
+
+{% hint style="warning" %}
+For a Node Group declared **inline** in `vngcloud_vks_cluster` (the `node_group` block), changing `kubernetes_version` has no effect. Manage the Node Group with the separate `vngcloud_vks_cluster_node_group` resource if you want to upgrade it through Terraform.
+{% endhint %}
+
+### References
+
+* API: [VKS API reference](https://docs.api.greennode.ai/service-docs/vks-api.html)
+* Terraform: [Working VKS with Terraform](https://docs.greennode.ai/vn/vks/su-dung-vks-voi-terraform) · [Terraform Registry — vngcloud_vks_cluster](https://registry.terraform.io/providers/vngcloud/vngcloud/latest/docs/resources/vks_cluster) · [vngcloud_vks_cluster_node_group](https://registry.terraform.io/providers/vngcloud/vngcloud/latest/docs/resources/vks_cluster_node_group)
+
+***
+
+## After upgrading
+
+* Check that the cluster and Node Groups are **Active** and every node is **Ready** (`kubectl get nodes`).
+* Check that your applications work normally.
+* If the upgrade reports errors or hangs for a long time, see [Common errors](README.md#common-errors) or contact support with the cluster ID.
