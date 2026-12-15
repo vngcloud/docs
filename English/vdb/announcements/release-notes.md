@@ -4,6 +4,16 @@ Summary of updates and new features across all engines in the vDB service.
 
 ***
 
+## December 2026 - vDB PostgreSQL Cluster (RDS) — PostgreSQL 18
+
+GreenNode adds **PostgreSQL 18** to PostgreSQL Cluster (RDS), available in both the **HCM** and **HAN** regions.
+
+* **New engine version:** select PostgreSQL 18 in the **Engine Version** field when creating a cluster. Clusters already running an older version keep running as before.
+* **Existing features:** DB Configuration Group, Logical Replication, and CDC with Debezium work on PostgreSQL 18 the same way as on 16 and 17.
+* Learn more at [Create and Manage PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-and-manage-postgresql-cluster.md) and [PostgreSQL Parameters for Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/postgresql-cluster-parameters.md).
+
+---
+
 ## November 2026 - vDB PostgreSQL Cluster (RDS) — Resize Instance Type and Multi-AZ in HAN
 
 GreenNode adds **Resize Instance Type** to PostgreSQL Cluster (RDS) and makes the **Multi-AZ** mode available in the HAN region.
