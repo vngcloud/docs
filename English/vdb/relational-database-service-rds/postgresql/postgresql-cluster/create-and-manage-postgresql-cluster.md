@@ -44,7 +44,7 @@ When selecting **Cluster** as the Deployment Type, the system also displays a **
 
 #### Step 2: Specifications
 
-* **Engine Version**: Select the PostgreSQL version (e.g., 15, 14, 13...).
+* **Engine Version**: Select the PostgreSQL version (e.g., 18, 17, 16...).
 * **Flavor**: Select the instance configuration (vCPU, RAM). This configuration applies to **all nodes** in the cluster.
 * **Storage Type**: Select the storage disk type.
 * **Storage Size**: Select the storage capacity (includes data and logs).
@@ -138,7 +138,7 @@ When clicking on a cluster in the list, the detail page shows the following info
 | Role                | Instance role                                  | Primary Writer / Replica Reader             |
 | Replica Source      | Replica source (if any)                        | N/A                                         |
 | Instance Type       | Instance configuration                         | db-postgre.s-general-2x4-n10 (2 Core, 4 GB) |
-| Engine              | Engine and deployment type                     | PostgreSQL 15 (Cluster, 3 Node)             |
+| Engine              | Engine and deployment type                     | PostgreSQL 18 (Cluster, 3 Node)             |
 | Storage             | Storage capacity and type                      | 20 GB (GEN2-NVME-IOPS5000)                  |
 | Free GB             | Free backup capacity included with the package | 20 GB                                       |
 | Configuration Group | Applied configuration group                    | default-group                               |

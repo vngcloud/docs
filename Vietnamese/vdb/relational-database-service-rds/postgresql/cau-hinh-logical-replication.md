@@ -6,12 +6,12 @@
 
 ## Điều kiện cần (Prerequisites)
 
-* Ít nhất một trong hai cluster (Publisher hoặc Subscriber) phải là PostgreSQL Cluster trên GreenNode vDB (**phiên bản 16 hoặc 17**).
+* Ít nhất một trong hai cluster (Publisher hoặc Subscriber) phải là PostgreSQL Cluster trên GreenNode vDB (**phiên bản 16, 17 hoặc 18**).
 * Cả hai cluster phải dùng **cùng phiên bản major** PostgreSQL.
 * Người dùng thực hiện các lệnh SQL phải có quyền **owner** trên các bảng cần replicate (để tạo Publication).
 
 {% hint style="info" %}
-GreenNode vDB hỗ trợ Logical Replication cho **PostgreSQL 16 và 17**.
+GreenNode vDB hỗ trợ Logical Replication cho **PostgreSQL 16, 17 và 18**.
 {% endhint %}
 
 ***

@@ -44,7 +44,7 @@ Khi chọn Deployment Type là **Cluster**, hệ thống hiển thị thêm sect
 
 #### Bước 2: Thông số kỹ thuật (Specifications)
 
-* **Engine Version**: Chọn phiên bản PostgreSQL (ví dụ: 15, 14, 13...).
+* **Engine Version**: Chọn phiên bản PostgreSQL (ví dụ: 18, 17, 16...).
 * **Flavor**: Chọn cấu hình instance (vCPU, RAM). Cấu hình này áp dụng cho **tất cả các node** trong cluster.
 * **Storage Type**: Chọn loại ổ cứng lưu trữ.
 * **Storage Size**: Chọn dung lượng ổ cứng (bao gồm data và log).
@@ -138,7 +138,7 @@ Khi click vào một cluster trong danh sách, trang chi tiết hiển thị cá
 | Role                | Vai trò của instance                      | Primary Writer / Replica Reader             |
 | Replica Source      | Nguồn replica (nếu có)                    | N/A                                         |
 | Instance Type       | Cấu hình instance                         | db-postgre.s-general-2x4-n10 (2 Core, 4 GB) |
-| Engine              | Engine và deployment type                 | PostgreSQL 15 (Cluster, 3 Node)             |
+| Engine              | Engine và deployment type                 | PostgreSQL 18 (Cluster, 3 Node)             |
 | Storage             | Dung lượng và loại storage                | 20 GB (GEN2-NVME-IOPS5000)                  |
 | Free GB             | Dung lượng backup miễn phí đi kèm package | 20 GB                                       |
 | Configuration Group | Configuration group đang áp dụng          | default-group                               |
