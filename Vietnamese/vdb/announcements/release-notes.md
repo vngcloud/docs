@@ -4,16 +4,6 @@ Tổng hợp các bản cập nhật và tính năng mới của tất cả các
 
 ***
 
-## Tháng 12, 2026 - vDB PostgreSQL Cluster (RDS) — PostgreSQL 18
-
-GreenNode bổ sung **PostgreSQL 18** cho PostgreSQL Cluster (RDS), khả dụng tại cả hai region **HCM** và **HAN**.
-
-* **Engine version mới:** chọn PostgreSQL 18 tại trường **Engine Version** khi khởi tạo cluster. Các cluster đang chạy version cũ vẫn hoạt động như trước.
-* **Tính năng hiện có:** DB Configuration Group, Logical Replication và CDC với Debezium hoạt động trên PostgreSQL 18 giống như trên 16 và 17.
-* Tìm hiểu thêm tại [Khởi tạo và Quản lý PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-va-quan-ly-postgresql-cluster.md) và [PostgreSQL Parameters cho Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/cau-hinh-tham-so-cho-cluster.md).
-
----
-
 ## Tháng 11, 2026 - vDB PostgreSQL Cluster (RDS) — Resize Instance Type và Multi-AZ tại HAN
 
 GreenNode bổ sung tính năng **Resize Instance Type** cho PostgreSQL Cluster (RDS) và mở chế độ **Multi-AZ** tại region HAN.
