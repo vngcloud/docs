@@ -10,7 +10,7 @@
 
 * **Máy chủ phải đang chạy**:
   * Sau khi máy chủ được khởi tạo thành công, thông tin của nó sẽ xuất hiện trên trang danh sách máy chủ của bảng điều khiển và trạng thái của máy chủ là Active
-*   **Thông tin kết nối đến máy chủ**: Để biết thông tin kết nối của máy chủ, vui lòng kiểm tra email đã đăng ký:
+*   **Thông tin kết nối đến máy chủ**: Tên đăng nhập và địa chỉ IP được gửi tới email đã đăng ký. Mật khẩu khởi tạo (**instancePassword** trong các bước bên dưới) **không** được gửi qua email mà được xem trên GreenNode Portal bằng mã OTP trong email, xem [Xem mật khẩu khởi tạo bằng mã OTP](../xem-mat-khau-khoi-tao-bang-otp.md). Với máy chủ tạo trước khi áp dụng mã OTP, mật khẩu nằm trong email như trước:
 
     <figure><img src="../../../../.gitbook/assets/image (12) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
