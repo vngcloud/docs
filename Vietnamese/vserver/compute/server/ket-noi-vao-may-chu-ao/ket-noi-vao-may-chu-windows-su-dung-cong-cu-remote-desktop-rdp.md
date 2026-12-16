@@ -19,11 +19,11 @@ Bạn có thể kết nối dễ dàng với các máy chủ Window được t�
 * **Quy tắc Inbound của nhóm bảo mật được tạo** :&#x20;
   * Đảm bảo rằng nhóm bảo mật được liên kết với phiên bản của bạn cho phép lưu lượng RDP đến (cổng 3389) từ địa chỉ IP của bạn. Nhóm bảo mật mặc định không cho phép lưu lượng RDP đến theo mặc định. Để biết thêm thông tin, hãy xem Cho phép lưu lượng truy cập đến cho các phiên bản Windows của bạn.
 * **Network Interface** của máy chủ cần có một địa chỉ IP Public
-* **Thông tin kết nối đến** máy chủ: Để biết thông tin kết nối của máy chủ, vui lòng kiểm tra email đã đăng ký:
+* **Thông tin kết nối đến** máy chủ: Tên đăng nhập và địa chỉ IP được gửi tới email đã đăng ký. Mật khẩu khởi tạo **không** được gửi qua email mà được xem trên GreenNode Portal bằng mã OTP trong email, xem [Xem mật khẩu khởi tạo bằng mã OTP](../xem-mat-khau-khoi-tao-bang-otp.md). Với máy chủ tạo trước khi áp dụng mã OTP, mật khẩu nằm trong email như trước:
 
 <figure><img src="../../../../.gitbook/assets/image (17) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-**Lưu ý:** Thông tin này là bảo mật và chỉ được gởi cho email đã đăng kí. GreenNode không thể can thiệp để phục hồi thông tin login của máy chủ (username/ password/ key) trong mọi tình huống.
+**Lưu ý:** Thông tin này là bảo mật và chỉ được gởi cho email đã đăng kí. Mật khẩu khởi tạo chỉ xem được 1 lần trên Portal. GreenNode không thể can thiệp để phục hồi thông tin login của máy chủ (username/ password/ key) trong mọi tình huống.
 
 ***
 
@@ -43,7 +43,7 @@ Bạn có thể kết nối dễ dàng với các máy chủ Window được t�
     <figure><img src="../../../../.gitbook/assets/image (418).png" alt=""><figcaption></figcaption></figure>
 
     <figure><img src="../../../../.gitbook/assets/image (419).png" alt=""><figcaption></figcaption></figure>
-6.  Tài khoản quản trị viên được chọn theo mặc định. Bạn cần sao chép và dán mật khẩu mà bạn đã lưu trước đó vào pop-up đăng nhập (Thông tin này lấy từ mail phía trên), trong đó nhập thông tin **InstanceLogin** vào **Username**, **InstancePassword** vào **Password**:
+6.  Tài khoản quản trị viên được chọn theo mặc định. Bạn cần sao chép và dán mật khẩu mà bạn đã lưu trước đó vào pop-up đăng nhập, trong đó nhập **Tên đăng nhập** vào **Username** và **mật khẩu khởi tạo** (xem trên Portal bằng mã OTP) vào **Password**:
 
     <figure><img src="../../../../.gitbook/assets/image (424).png" alt=""><figcaption></figcaption></figure>
 7.  Nhấn **OK.** Do tính chất của chứng chỉ tự ký, bạn có thể nhận được cảnh báo rằng chứng chỉ bảo mật không thể được xác thực. Sử dụng các bước sau để xác minh danh tính của máy tính từ xa hoặc chỉ cần chọn **Yes**(Windows) hoặc **Continue** (Mac OS X) nếu bạn tin cậy chứng chỉ.<br>
@@ -60,7 +60,7 @@ Bạn có thể kết nối dễ dàng với các máy chủ Window được t�
 ### **Câu hỏi thường gặp** <a href="#ketnoivaomaychuwindowssudungcongcuremotedesktop-rdp-cauhoithuonggap" id="ketnoivaomaychuwindowssudungcongcuremotedesktop-rdp-cauhoithuonggap"></a>
 
 * **Q. Màn hình xuất hiện yêu cầu tên người dùng và mật khẩu khi kết nối RDP. Tôi nên làm gì?**\
-  Nhập tên người dùng và mật khẩu của bạn từ email được gởi từ hệ thống khi khởi tạo máy chủ để đăng nhập vào máy chủ.
+  Nhập tên đăng nhập trong email thông báo tạo máy chủ và mật khẩu khởi tạo bạn đã xem trên Portal bằng mã OTP (xem [Xem mật khẩu khởi tạo bằng mã OTP](../xem-mat-khau-khoi-tao-bang-otp.md)).
 * **Q. Tôi nhận được cảnh báo về chứng chỉ không hợp lệ. Tôi nên làm gì?**\
   Nếu bạn chắc chắn rằng máy chủ là đáng tin cậy và bạn đã đúng địa chỉ IP hoặc tên máy chủ, bạn có thể tiếp tục và chấp nhận cảnh báo. Tuy nhiên, nếu bạn không chắc chắn về tính xác thực của máy chủ, hãy không tiếp tục kết nối và thông báo cho quản trị viên hệ thống.
 * **Q. Bạn có muốn kết nối tài nguyên của máy tính địa phương như ổ đĩa hoặc máy in vào máy chủ không?**\

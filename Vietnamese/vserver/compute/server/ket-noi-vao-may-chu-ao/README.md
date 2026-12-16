@@ -4,7 +4,7 @@ Người dùng có nhiều cách để kết nối vào máy chủ ảo như ch�
 
 ### **Kết nối sử dụng trình điều khiển vServer** <a href="#ketnoivaomaychuao-ketnoisudungtrinhdieukhienvserver" id="ketnoivaomaychuao-ketnoisudungtrinhdieukhienvserver"></a>
 
-Phương pháp này đòi hỏi bạn phải có mật khẩu của máy chủ. Mặc định, hệ thống GreenNode tự động sinh ra password cho máy chủ ảo khi bạn tạo mới. Thông tin này sẽ được gửi qua email khi máy chủ ảo đuợc tạo xong và ở trạng thái Active. Bạn cũng có thể dùng username và password đã điền vào trước đó trong quy trình tạo mới máy chủ.
+Phương pháp này đòi hỏi bạn phải có mật khẩu của máy chủ. Mặc định, hệ thống GreenNode tự động sinh ra password cho máy chủ ảo khi bạn tạo mới. Khi máy chủ ảo được tạo xong và ở trạng thái Active, email thông báo chứa tên đăng nhập và mã OTP để bạn xem mật khẩu khởi tạo trên GreenNode Portal, xem [Xem mật khẩu khởi tạo bằng mã OTP](../xem-mat-khau-khoi-tao-bang-otp.md). Bạn cũng có thể dùng username và password đã điền vào trước đó trong quy trình tạo mới máy chủ.
 
 Một số trường hợp cần phải dùng phương pháp kết nối này để giải quyết, chẳng hạn như:
 
