@@ -32,6 +32,7 @@
       * [Flavor](vserver/compute/server/flavor.md)
       * [Vòng đời máy chủ ảo](vserver/compute/server/vong-doi-may-chu-ao.md)
       * [Tạo máy chủ bằng bảng điều khiển](vserver/compute/server/tao-may-chu-bang-bang-dieu-khien.md)
+      * [Xem mật khẩu khởi tạo bằng mã OTP](vserver/compute/server/xem-mat-khau-khoi-tao-bang-otp.md)
       * [Thay đổi kích thước máy chủ ảo](vserver/compute/server/thay-doi-kich-thuoc-may-chu-ao.md)
       * [Khởi động lại máy chủ ảo](vserver/compute/server/khoi-dong-lai-may-chu-ao.md)
       * [Di chuyển máy chủ ảo](vserver/compute/server/di-chuyen-may-chu-ao.md)
