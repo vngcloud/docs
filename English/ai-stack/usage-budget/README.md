@@ -10,7 +10,7 @@
 
 | Page | Description | Access |
 |---|---|---|
-| **Usage & Cost** | Dashboard for viewing usage (requests, tokens, active agents) and cost by agent, provider, and model — with flexible filters and month-end cost projection | Root, Admin, Viewer (full org data); Member (own agents only) |
+| **Usage & Cost** | Dashboard for requests, errors, tokens and cost by agent, API key, provider and model — with filters and a time range shared by both tabs | Root, Admin, Viewer (full org data); Member (own data only) |
 | **Budget & Alerts** | Set a monthly budget limit (VND) and configure automated alerts when spending approaches the limit | Root only |
 
 ---
@@ -21,9 +21,9 @@
 
 A unified dashboard for org-wide usage and cost with multi-dimensional filters:
 
-- **Global filters:** Agent (including **Others** — direct MaaS calls not routed through an agent), Provider, Model, API Key, Time Range
-- **Usage tab:** Requests, Tokens, Active Agents; Requests over time chart; Token Breakdown chart; **Top Expensive Agent** table (top 10 agents by total cost, aggregated per agent)
-- **Cost tab:** Total Cost, Budget Used %, Monthly Projection; Cost by Agent, by Provider, by Model; Monthly Cost Trend
+- **Global filters:** Provider → Model (hierarchical), Agent or API Key (mutually exclusive), Time Range — shared by both tabs
+- **Usage tab:** 6 KPIs (Total Requests, Success Rate, Tokens Consumed, Active Agents, Client-side Errors, Server-side Errors); Requests over time; Token Breakdown; **Errors by group** (5 groups by HTTP status); **Usage by Agent** and **Usage by API Key** tables
+- **Cost tab:** Total cost (MaaS + Runtime), Budget used, Top cost driver; Cost over time; Cost by Provider, by Agent, by API Key, Cost per model — every table sums to Total cost
 
 ### Budget & Alerts
 
@@ -40,5 +40,5 @@ The budget automatically rolls over to the next month (always recurring) — no 
 
 | I want to... | Go to |
 |---|---|
-| View usage, cost, and month-end projection | [View Usage & Cost](view-usage-cost.md) |
+| View requests, errors, tokens and cost | [View Usage & Cost](view-usage-cost.md) |
 | Set a budget limit and configure alerts | [Configure Budget & Alerts](budget-alert.md) |

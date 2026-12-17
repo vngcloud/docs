@@ -6,6 +6,15 @@ Tổng hợp các bản cập nhật của toàn bộ sản phẩm trong GreenNo
 
 ## Tháng 12, 2026
 
+**GreenNode AI Platform – Usage & Cost: số liệu chi phí đúng theo bộ lọc và dễ hiểu hơn**
+
+Trang Usage & Cost tách lỗi theo phía gây lỗi, thêm tỉ lệ thành công và bảng lỗi theo nguyên nhân; Total cost giờ tính đúng theo bộ lọc và khoảng thời gian đã chọn.
+
+* 6 chỉ số thay vì 4: thêm **Success Rate**, tách **Client-side Errors** / **Server-side Errors**.
+* Bảng **Errors by group** chia lỗi theo nguyên nhân, ghi rõ bên nào xử lý và nên làm gì.
+* **Total cost** đúng theo bộ lọc và range; mọi bảng chi phí cộng lại đúng bằng Total, có dấu ✓ xác nhận.
+* Tìm hiểu thêm tại [Xem Usage & Cost](usage-budget/xem-usage-cost.md).
+
 **GreenNode MaaS — Nâng cấp danh mục model: UI Portal, Models API và docs tự đồng bộ**
 
 * **Portal:** trang Models lọc theo Provider / Model type / Context length / Input modality / Use case và bật/tắt model ngay trên thẻ; trang chi tiết model có giá credit/1M token, capabilities, thông số self-host và code mẫu Chat / Messages / Responses.

@@ -10,7 +10,7 @@
 
 | Trang | Mô tả | Quyền truy cập |
 |---|---|---|
-| **Usage & Cost** | Dashboard xem usage (requests, tokens, active agents) và cost theo agent, provider, model — kèm bộ lọc linh hoạt và dự báo chi phí cuối tháng | Root, Admin, Viewer (full org data); Member (data agent của mình) |
+| **Usage & Cost** | Dashboard xem request, lỗi, token và chi phí theo agent, API key, provider, model — kèm bộ lọc và range thời gian dùng chung cho cả 2 tab | Root, Admin, Viewer (full org data); Member (data của mình) |
 | **Budget & Alerts** | Đặt hạn mức ngân sách tháng (VND) và cấu hình cảnh báo tự động khi chi phí tiếp cận giới hạn | Chỉ Root |
 
 ---
@@ -21,9 +21,9 @@
 
 Dashboard tổng hợp usage và cost toàn org với bộ lọc đa chiều:
 
-- **Global filters:** Agent (bao gồm **Others** — MaaS gọi trực tiếp không qua agent), Provider, Model, API Key, Time Range
-- **Tab Usage:** Requests, Tokens, Active Agents; biểu đồ Requests over time; Token Breakdown; bảng **Top Expensive Agent** (top 10 agent tốn chi phí nhất, aggregate per agent)
-- **Tab Cost:** Total Cost, Budget Used %, Monthly Projection; Cost by Agent, by Provider, by Model; Monthly Cost Trend
+- **Global filters:** Provider → Model (phân cấp), Agent hoặc API Key (loại trừ nhau), Time Range — dùng chung cho cả 2 tab
+- **Tab Usage:** 6 KPI (Total Requests, Success Rate, Tokens Consumed, Active Agents, Client-side Errors, Server-side Errors); Requests over time; Token Breakdown; **Errors by group** (5 nhóm theo HTTP status); bảng **Usage by Agent** và **Usage by API Key**
+- **Tab Cost:** Total cost (MaaS + Runtime), Budget used, Top cost driver; Cost over time; Cost by Provider, by Agent, by API Key, Cost per model — mọi bảng cộng ra đúng Total cost
 
 ### Budget & Alerts
 
@@ -40,5 +40,5 @@ Budget tự động áp dụng lại cho tháng tiếp theo (always recurring) �
 
 | Tôi muốn... | Đi đến |
 |---|---|
-| Xem usage, cost và dự báo chi phí cuối tháng | [Xem Usage & Cost](xem-usage-cost.md) |
+| Xem request, lỗi, token và chi phí | [Xem Usage & Cost](xem-usage-cost.md) |
 | Đặt hạn mức ngân sách và cấu hình cảnh báo | [Cấu hình Budget & Alerts](budget-alert.md) |

@@ -6,6 +6,15 @@ A single timeline of updates across all GreenNode AI Stack products — GreenNod
 
 ## December 2026
 
+**GreenNode AI Platform – Usage & Cost: cost figures that follow your filters and read clearly**
+
+The Usage & Cost page splits errors by who caused them, adds a success rate and an error table by cause; Total cost is now computed from the filters and time range you picked.
+
+* 6 KPIs instead of 4: added **Success Rate**, split **Client-side Errors** / **Server-side Errors**.
+* An **Errors by group** table stating the cause, who handles it and what to do.
+* **Total cost** follows the filters and range; every cost table sums to the Total, marked with a ✓.
+* See [View Usage & Cost](usage-budget/view-usage-cost.md) for details.
+
 **GreenNode MaaS — Model catalog upgrade: Portal UI, Models API, and auto-synced docs**
 
 * **Portal:** the Models page filters by Provider / Model type / Context length / Input modality / Use case and toggles a model right on its card; the model detail page shows credit/1M-token pricing, capabilities, self-hosted specs, and sample code for Chat / Messages / Responses.
