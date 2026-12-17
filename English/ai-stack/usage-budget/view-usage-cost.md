@@ -1,126 +1,238 @@
 # View Usage & Cost
 
-> Guide for Root, Admin, and Viewer to monitor resource consumption (MaaS and Runtime/Agent), cost breakdown, and month-end cost projection on the **Usage & Cost** dashboard.
+> Guide for Root, Admin, Viewer and Member to track requests, errors, tokens and spend of models (MaaS) and agents (Runtime) on the **Usage & Cost** dashboard.
 
-***
+---
 
 ## Prerequisites
 
-* Signed in with role **Root**, **Admin**, or **Viewer** to see full org data
-* Or role **Member** to see data for agents you created
+- Signed in with role **Root**, **Admin** or **Viewer** to see full org data
+- Or role **Member** to see data for agents and API keys you created
 
-***
+---
 
 ## Open Usage & Cost
 
 1. Go to **AI Platform Console** → sidebar → **Usage & Budget** → **Usage & Cost**
-2. The dashboard opens on the **Usage tab** by default with Time Range = **Last 1h**
+2. The dashboard opens on the **Usage** tab; the default range is **Past 1 month**, timezone **GMT+7**
 
-***
+![Usage & Cost — Usage tab](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-usage-tab.png)
 
-## Apply Filters
-
-The global filter bar is pinned at the top of the page and applies to both the Usage and Cost tabs:
-
-| Filter           | Description                                                                                         |
-| ---------------- | --------------------------------------------------------------------------------------------------- |
-| **Agent**        | Multi-select — choose specific agents or **Others** (direct MaaS calls not routed through an agent) |
-| **All Provider** | Multi-select — filter by LLM provider (OpenAI, Anthropic, VNG AIP, ...)                             |
-| **All Models**   | Multi-select — filter by AI model (gpt-4o, claude-sonnet-4-6, ...)                                  |
-| **All API Keys** | Single select — filter by API Key                                                                   |
-| **Time Range**   | Quick bar + picker panel                                                                            |
-
-***
+---
 
 ## Select a Time Range
 
-**Quick bar:** Click any preset directly: **15m · 30m · 1h · 2h · 3h · 6h · 12h · 1d**
+The range applies to **every widget on both tabs**. The top bar shows the selected preset, the resolved interval and the timezone **GMT+7**.
 
-**Picker panel** (click **∨** to open):
+| Preset group | Presets |
+|---|---|
+| **Rolling** | Last 15 minutes · Last 1 hour · Last 6 hours · Last 24 hours · Last 7 days · Last 30 days · Last 90 days |
+| **Calendar** | Today · Yesterday · This week · This month · Last month |
+| **Custom** | Enter a From date and To date; validates To ≥ From and To ≤ now |
 
-| Tab          | How to use                                                                                            |
-| ------------ | ----------------------------------------------------------------------------------------------------- |
-| **Quick**    | Select a preset: Last 15 minutes through Last 6 months; Today, This week, This month, Last month, ... |
-| **Relative** | Enter a custom relative range (e.g., Last 45 minutes)                                                 |
-| **Absolute** | Select a specific From date and To date; validates that To ≥ From                                     |
+Display rules:
 
-***
+| Rule | Detail |
+|---|---|
+| Retention (Usage tab) | Usage data is kept for **90 days** — presets or dates beyond 90 days are disabled |
+| Resolution (Cost tab) | Cost is aggregated **hourly** — ranges shorter than 1 hour are disabled |
+| Chart bucket | Picked automatically by range: ≤ 1 hour → 1 minute · ≤ 6 hours → 5 minutes · ≤ 2 days → 1 hour · ≤ 90 days → 1 day |
+| **Data as of** | The latest usage/cost record already aggregated into the source; requests after this moment are not shown yet |
 
-## Usage Tab — View Usage Metrics
+Click the refresh icon to reload the numbers.
 
-The Usage tab shows 4 KPI cards and 3 main sections:
+---
 
-**KPI cards:**
+## Apply Filters
 
-| Card                | Description                                                             |
-| ------------------- | ----------------------------------------------------------------------- |
-| **Total Requests**  | Total API calls within the filter range                                 |
-| **Tokens Consumed** | Total Input Tokens + Output Tokens (including Cache)                    |
-| **Active Agents**   | Number of agents with at least 1 request — Others (MaaS) is not counted |
-| **Errors**          | Total number of failed requests within the filter range                 |
+Click **Filter** to open the filter panel. Filters apply to both the **Usage** and the **Cost** tab.
 
-**Charts:**
+| Filter | Selection type | Description |
+|---|---|---|
+| **Provider** | Multi-select | Filter by model provider (OpenAI, Google, Anthropic, Z.ai, DeepSeek, ...) |
+| **Model** | Multi-select, depends on Provider | Choosing providers narrows the Model list to their models; a model no longer under the selected providers is dropped. The label reads **All** by default and **n / total** only when you select a subset |
+| **Agent** | Single select, searchable | Includes the pinned **No agent** entry — requests not tied to any AgentBase agent (direct calls or your own app) |
+| **API key** | Single select, searchable | **Disabled** or deleted keys stay listed while they have usage in the range |
 
-* **Requests over time**: Line chart — X-axis grouped by hour (≤ 1 day) or by day (> 1 day); hover tooltip shows breakdown by model and total request count
-* **Token Breakdown**: Doughnut chart separating Cache / Output / Input tokens — hover to see values and percentages
+Combining filters:
 
-**Top Expensive Agent table:**
+- **Agent** and **API key** are mutually exclusive: selecting one disables the other dropdown with the tooltip "Agent and API key can't be combined". The system doesn't know which key an agent uses, so it never infers one from the other.
+- **Provider** and **Model** combine with both Agent and API key.
+- Selecting an **Agent** hides the **API keys** table (Usage tab) and **Cost by API key** (Cost tab) with a note. Selecting an **API key** hides the **Agents** table and **Cost by agent**, and excludes Runtime cost.
+- Click **Clear filters** to drop every filter and go back to the **All** scope.
 
-Shows the top 10 agents by total cost within the selected time range:
+---
 
-| Column          | Description                                         |
-| --------------- | --------------------------------------------------- |
-| **Agent**       | Agent name with icon                                |
-| **Tokens Used** | Total tokens consumed                               |
-| **Cost (VND)**  | Total cost (VND), sorted by highest cost by default |
-| **Started At**  | Timestamp of the most recent session start          |
+## Usage Tab — Requests, Errors and Tokens
 
-An **Others** row appears at the bottom of the table when there is MaaS usage not attached to any agent.
+### 6 KPI cards
 
-**Budget warning banner:**
+| Card | How it is calculated |
+|---|---|
+| **Total Requests** | Every request in the range, including failed ones. The denominator of every ratio |
+| **Success Rate** | Succeeded ÷ Total Requests. Succeeded = HTTP 1xx–3xx; status 0 (no response) counts as failed |
+| **Tokens Consumed** | Input (uncached) + Cache read + Output, succeeded requests only; the subline shows the average tokens per succeeded request |
+| **Active Agents** | Number of agents with at least one request in the range — **No agent** is not counted |
+| **Client-side Errors** | (Rate limited + Access denied + Bad request) ÷ Total Requests — orange, caused on your side |
+| **Server-side Errors** | (Provider / gateway error + No response) ÷ Total Requests — red, caused by MaaS or the provider |
 
-When current month spending reaches ≥ 80% of the budget limit, a warning banner is pinned to the top of the Usage tab:
+### Requests over time
 
-* **80–99%**: Yellow banner — "⚠️ 80% of this month's budget used. Consider reducing load or reviewing active agents." \[**View budget** link]
-* **100%+**: Red banner — "⚠️ Monthly budget exceeded. Immediate action required."
+Stacked column chart over time; the bucket is picked automatically by range. Switch the view:
 
-***
+| Mode | Segments |
+|---|---|
+| **Outcome** | Succeeded · Client-side Errors · Server-side Errors |
+| **Error group** | Rate limited · Access denied · Bad request · Provider / gateway error · No response |
 
-## Cost Tab — View Cost Breakdown
+Hover a column to see the timestamp, the requests per segment and the total.
 
-Switch to the **Cost tab** for detailed cost analysis:
+### Token breakdown
 
-**KPI cards:**
+A proportion bar plus a **Type · Tokens · % tokens · Cost share (est.)** table with 3 token types:
 
-| Card                   | When shown                                   |
-| ---------------------- | -------------------------------------------- |
-| **Total Cost**         | Always visible                               |
-| **Budget Used**        | Only when Root has set a budget limit        |
-| **Monthly Projection** | Always visible (after ≥ 3 days in the month) |
+- **Input (uncached)** — input tokens that did not hit the cache
+- **Cache read** — tokens read from cache; a separate line, **not** part of Input
+- **Output** — generated tokens
 
-**Cost breakdown:**
+The last row is the total and matches the **Tokens Consumed** card. The footer shows how many tokens went through a **Token Plan** and notes the gap between % tokens and % cost.
 
-* **Cost by Agent**: Table + chart; click an agent row → filters the entire dashboard to that agent
-* **Cost by Provider**: Doughnut chart — OpenAI / Anthropic / VNG AIP with % contribution
-* **Cost by Model**: Table + chart — Model Name, Provider, Total Cost, % of Total; sortable by cost descending
-* **Monthly Cost Trend**: Bar/line chart — daily cost for the current month; hover tooltip shows date, total cost, and request count
+### Errors by group
 
-***
+The table splits failed requests into non-overlapping groups by HTTP status; Σ groups = Failed requests = Total Requests − Succeeded.
+
+| Group | HTTP status | Handled by | Meaning | What to do |
+|---|---|---|---|---|
+| **Rate limited** | 429 | Your side | A rate limit was exceeded — the GreenNode Platform limit or the limit attached to the key | Spread requests or lower concurrency; ask support to raise the Platform limit |
+| **Access denied** | 401 · 403 · 404 | Your side | API key invalid, expired, disabled or without access to the model; includes requests blocked by your guardrail | Check the API key and its model access |
+| **Bad request** | 400 · 422 · 404 | Your side | Request is invalid: context length exceeded, wrong parameter, unknown model | Fix the request payload |
+| **Provider / gateway error** | 500 · 501 · 502 · 503 · 504 | MaaS side | The upstream provider or gateway returned a server error | Retry with backoff — MaaS is monitoring |
+| **No response** | 499 | MaaS side | Connection closed before any response | Retry; raise the client timeout |
+
+Table columns: **Group · HTTP status · Side · Requests · % of requests · % of failed · Meaning • what to do**.
+
+- Click a row to expand it: the per-status breakdown (e.g. **Bad request** → 400 / 404 / 413 / 422) or the failing models (**Error requests by model**) with the requests per model.
+- When requests were blocked by your own guardrail policy, the table adds a **GUARDRAIL_BLOCKED** row (400 · 403, Your side). Those requests are also counted in **Access denied**.
+- The total row shows **Failed requests (Σ 5 groups)**, the totals per side (Your side / MaaS side) and the number of succeeded requests.
+
+![Errors by group](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-errors-by-group.png)
+
+### Usage by Agent
+
+Usage and cost per agent, sorted by **Total cost** descending by default; click a column header to change the sort.
+
+| Column | Description |
+|---|---|
+| **Agent** | Agent name. The **No agent (direct API)** row = requests made directly or from your own app, not through an AgentBase agent |
+| **Requests** | Requests in the range |
+| **Tokens** | Total tokens consumed |
+| **Errors client / server** | Client-side errors (orange) / Server-side errors (red) |
+| **MaaS cost** | Cost of model calls (VND) |
+| **Runtime cost** | Agent compute cost (VND); shows **—** for the **No agent** row or when Runtime is excluded |
+| **Total cost** | MaaS cost + Runtime cost |
+| **Last request** | Timestamp of the agent's most recent request |
+
+The **No agent** row sits at the bottom (italic, muted) and is included in the **Total** row. An agent that only incurred Runtime cost in the range still appears with **Requests = 0** and **Tokens = 0**.
+
+### Usage by API Key
+
+A table parallel to Agents, with the same structure minus the Runtime column, because Runtime is not attached to an API key:
+
+**API Key** (with an **Active** / **Disabled** badge) · **Requests** · **Tokens** · **Errors client / server** · **MaaS cost** · **Last request**
+
+![Usage by Agent and Usage by API Key](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-usage-by-agent-apikey.png)
+
+---
+
+## Cost Tab — Spend and Budget
+
+![Usage & Cost — Cost tab](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-cost-tab.png)
+
+### 3 KPI cards
+
+| Card | Description |
+|---|---|
+| **Total cost** | MaaS cost + Runtime cost in the selected range and filters; the subline shows **MaaS X + Runtime Y** |
+| **Budget used** | % of the current billing cycle's cost against the monthly budget — **not** driven by the range or filters |
+| **Top cost driver** | The most expensive model, its % of Total cost and the matching VND amount |
+
+{% hint style="info" %}
+**Runtime** belongs to an agent, not to a provider, model or API key. It is counted only while **Provider**, **Model** and **API key** are all **All**. When you filter any of the three, the card shows `Runtime —` and Total cost = MaaS cost; every breakdown table still sums to the same Total. Filtering an **Agent** keeps that agent's Runtime.
+{% endhint %}
+
+### Budget used states
+
+| State | What it shows |
+|---|---|
+| No budget set | **Not set** + a **Set budget** button |
+| Below 80% | Green; states the 80% alert threshold and the 100% lock threshold |
+| 80–99% | Orange; states "Services lock at 100%", the VND left and the estimated time to reach 100% |
+| 100% and above | Red; states "Budget reached — services locked": every MaaS request is blocked and agent runtimes are shut down, plus an **Increase budget** button |
+
+### Budget banner
+
+| Usage level | Banner |
+|---|---|
+| Below 80% | Not shown |
+| 80–99% | Yellow banner, **Usage tab only** (the Cost tab already has the Budget used card) |
+| 100% and above | Red banner on **both tabs** because the account is locked |
+
+The banner uses the real percentage and amount from the budget, with a **View Budget & Alert** link.
+
+### Cost over time
+
+Stacked column chart by provider, with Runtime as a separate series. Switch **Day** / **Hour** to change the resolution; Σ every bucket = Total cost.
+
+### Cost by provider
+
+A proportion bar plus a **Provider · Tokens · Cost (VND) · % of total** table. A **Runtime (compute)** row is added so Σ = Total cost.
+
+### Cost by agent
+
+**Agent · (MaaS/Runtime mini bar) · MaaS · Runtime · Total (VND) · %**, sorted by Total descending. A **No agent (direct API)** row is included with Runtime = **—**. Cost that cannot be attributed to any agent shows as an **Unattributed** row instead of leaving a gap.
+
+### Cost by API key
+
+**API key · (mini bar) · Tokens · MaaS cost (VND) · %**. When no API key, Provider or Model is filtered, the table adds a **Runtime (compute) — not attributed to an API key** row so Σ = Total cost; with a filter that row is hidden and Total = MaaS cost.
+
+### Cost per model
+
+**Model · Provider · Tokens · Cost (VND) · % of total · Cost / 1M tokens**, sorted by cost descending.
+
+- **Cost / 1M tokens** = MaaS cost ÷ (tokens ÷ 1,000,000), Runtime excluded — use it to compare models
+- **% of total** is computed against Total cost, not against Σ model; Runtime is a separate row
+
+![Cost breakdown by provider, agent and API key](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-cost-breakdown.png)
+
+### Reconciling Σ = Total
+
+Every breakdown table carries a reconciliation chip:
+
+| Chip | Meaning |
+|---|---|
+| **✓ Σ = Total cost** | The table sums exactly to Total cost |
+| **⚠ gap X VND** | The table is off by X VND — recheck the filters or contact support |
+
+Every amount is an integer VND; sums are computed on raw values and rounded only for display, so a displayed Σ may differ by **±1 VND** without being an error.
+
+---
 
 ## Role-based Visibility
 
-| Role       | Data visible                                                                            |
-| ---------- | --------------------------------------------------------------------------------------- |
-| **Root**   | Full org data (all agents, providers, models, MaaS/Runtime) + access to Budget & Alerts |
-| **Admin**  | Full org data — no access to Budget & Alerts                                            |
-| **Viewer** | Full org data — no access to Budget & Alerts                                            |
-| **Member** | Only data for agents they created; **Others** (MaaS) option is not shown                |
+| Role | Data visible |
+|---|---|
+| **Root** | Full org data (all agents, providers, models, MaaS/Runtime) + access to **Budget & Alerts** |
+| **Admin** | Full org data; no access to **Budget & Alerts** |
+| **Viewer** | Full org data; no access to **Budget & Alerts** |
+| **Member** | Only agents and API keys you created; the **No agent** row counts only requests made without an agent using your keys; the **Budget used** card reads "Not applicable to your role" |
 
-***
+---
 
 ## Result
 
-| I want to...                          | Go to                                        |
-| ------------------------------------- | -------------------------------------------- |
+Once a range and filters are set, the **Usage** and **Cost** tabs share the same scope: KPIs, charts and every breakdown table sum to the same Total cost, so you can reconcile what the page shows against your invoice or against **Budget & Alerts**.
+
+| I want to... | Go to |
+|---|---|
 | Set a budget limit and receive alerts | [Configure Budget & Alerts](budget-alert.md) |
-| Usage & Budget overview               | [Usage & Budget](./)                         |
+| Usage & Budget overview | [Usage & Budget](README.md) |
