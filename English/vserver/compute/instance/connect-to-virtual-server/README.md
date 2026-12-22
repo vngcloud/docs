@@ -4,7 +4,7 @@ Users have many ways to connect to the virtual server such as the Console functi
 
 ### **Connect using GreenNode Portal console** <a href="#connecttovirtualserver-connectusingvngcloudportalconsole" id="connecttovirtualserver-connectusingvngcloudportalconsole"></a>
 
-This method requires you to have the server's password. By default, the GreenNode system automatically generates a password for the virtual server when you create a new one. This information will be emailed when the virtual server is created and is in Active state. You can also use the username and password you entered earlier in the server creation process.
+This method requires you to have the server's password. By default, the GreenNode system automatically generates a password for the virtual server when you create a new one. When the virtual server is created and is in Active state, the notification email contains the username and an OTP to view the initial password on the GreenNode Portal, see [View the initial password with an OTP](../view-initial-password-with-otp.md). You can also use the username and password you entered earlier in the server creation process.
 
 Some cases need to use this connection method to solve, such as:
 
@@ -30,7 +30,7 @@ Remote Desktop Protocol (RDP) requires user and password information for simple 
 Before connecting to a Windows server, you need to ensure the following requirements:
 
 * Windows server is in Running state, otherwise, you need to restart the server
-* You need the password to connect to the Instance, if you did not provide the password information when creating the server, you can use the account information and the automatically generated password sent in the email
+* You need the password to connect to the Instance, if you did not provide the password information when creating the server, you can use the username from the email and the automatically generated password viewed on the Portal with the OTP, see [View the initial password with an OTP](../view-initial-password-with-otp.md)
 * The virtual server must have a working network connection
 * The Security Group setting needs to be defined as allowing traffic on port tcp/3490 for the RDP protocol
 
