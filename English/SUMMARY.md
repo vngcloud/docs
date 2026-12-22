@@ -30,6 +30,7 @@
       * [Flavor](vserver/compute/instance/flavor.md)
       * [Instance Lifecycle](vserver/compute/instance/instance-lifecycle.md)
       * [Create an instance by using the wizard](vserver/compute/instance/create-an-instance-by-using-the-wizard.md)
+      * [Enable Windows license for an existing instance](vserver/compute/instance/enable-windows-license.md)
       * [Resize Instance](vserver/compute/instance/resize-instance.md)
       * [Restart Instance](vserver/compute/instance/restart-vm.md)
       * [Migrate Instance](vserver/compute/instance/vng-clouds-virtual-server-migration-service.md)
