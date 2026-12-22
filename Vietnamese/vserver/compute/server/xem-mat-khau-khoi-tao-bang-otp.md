@@ -4,6 +4,10 @@
 
 Như vậy, để xem được mật khẩu cần có cùng lúc: quyền truy cập Portal **và** email của tài khoản chính (root).
 
+{% hint style="info" %}
+Ảnh minh hoạ trong trang này dùng giao diện tiếng Anh của Portal. Tên nút, tên mục bằng tiếng Việt và tiếng Anh được ghi cùng nhau, ví dụ **Mật khẩu khởi tạo** (**Initial Password**).
+{% endhint %}
+
 ### **Phạm vi áp dụng**
 
 | Máy chủ ảo | Cách nhận mật khẩu khởi tạo |
@@ -24,22 +28,22 @@ Email chứa mã OTP luôn được gửi tới **email của tài khoản chín
 
 ### **Cách thực hiện**
 
-1.  Mở email có tiêu đề **[GreenNode] [Server Login Information] Thông tin đăng nhập máy chủ**, ghi lại **Tên đăng nhập** và **Mã xác minh để xem mật khẩu (OTP)**.
+1.  Mở email có tiêu đề **[GreenNode] [Server Login Information] Thông tin đăng nhập máy chủ**, ghi lại **Tên đăng nhập** (**Username**) và **Mã xác minh để xem mật khẩu (OTP)** (**Verification code to view the password (OTP)**). Email có cả phần tiếng Việt và phần tiếng Anh (**English below**).
 
     <figure><img src="../../../../.gitbook/assets/vserver-otp-01-email.png" alt=""><figcaption><p>Email thông báo tạo máy chủ chứa tên đăng nhập và mã OTP</p></figcaption></figure>
 2.  Truy cập trang Cloud Server tại [https://hcm-3.console.greennode.ai/vserver/v-server/cloud-server](https://hcm-3.console.greennode.ai/vserver/v-server/cloud-server), bấm vào tên máy chủ để mở trang chi tiết.
 
     <figure><img src="../../../../.gitbook/assets/vserver-otp-02-server-list.png" alt=""><figcaption><p>Chọn máy chủ trong danh sách Cloud Server</p></figcaption></figure>
-3.  Trong mục **Thông tin tổng quan**, dòng **Mật khẩu khởi tạo** hiển thị mật khẩu đang được ẩn (`••••••••`) và thời hạn xem (**Hiển thị đến** ngày giờ). Bấm biểu tượng **con mắt** bên cạnh.
+3.  Trong mục **Thông tin tổng quan** (**General information**), dòng **Mật khẩu khởi tạo** (**Initial Password**) hiển thị mật khẩu đang được ẩn (`••••••••`) và thời hạn xem (**Hiển thị đến** / **Visible until** ngày giờ). Bấm biểu tượng **con mắt** bên cạnh.
 
     <figure><img src="../../../../.gitbook/assets/vserver-otp-03-detail-row.png" alt=""><figcaption><p>Dòng Mật khẩu khởi tạo trên trang chi tiết máy chủ</p></figcaption></figure>
-4.  Cửa sổ **Xem mật khẩu khởi tạo** hiện ra. Nhập mã OTP 6 chữ số trong email vào ô **Mã OTP** (có thể dán), sau đó bấm **Xác minh**. Nút **Xác minh** chỉ bấm được khi đã nhập mã.
+4.  Cửa sổ **Xem mật khẩu khởi tạo** (**View initial password**) hiện ra. Nhập mã OTP 6 chữ số trong email vào ô **Mã OTP** (**OTP code**, có thể dán), sau đó bấm **Xác minh** (**Verify**). Nút **Xác minh** chỉ bấm được khi đã nhập mã.
 
     <figure><img src="../../../../.gitbook/assets/vserver-otp-04-popup-input.png" alt=""><figcaption><p>Nhập mã OTP và bấm Xác minh</p></figcaption></figure>
-5.  Xác minh thành công, cửa sổ hiển thị **Tên đăng nhập** và **Mật khẩu**. Bấm biểu tượng sao chép bên cạnh mật khẩu và **lưu mật khẩu lại ngay** ở nơi an toàn, sau đó bấm **Đóng**.
+5.  Xác minh thành công, cửa sổ hiển thị **Tên đăng nhập** (**Username**) và **Mật khẩu** (**Password**). Bấm biểu tượng sao chép bên cạnh mật khẩu và **lưu mật khẩu lại ngay** ở nơi an toàn, sau đó bấm **Đóng** (**Close**).
 
     <figure><img src="../../../../.gitbook/assets/vserver-otp-05-popup-result.png" alt=""><figcaption><p>Tên đăng nhập và mật khẩu sau khi xác minh (mật khẩu được che trong ảnh minh hoạ)</p></figcaption></figure>
-6.  Sau khi đóng cửa sổ, dòng **Mật khẩu khởi tạo** vẫn giữ mật khẩu kèm cảnh báo cho tới khi bạn tải lại hoặc rời khỏi trang. Bấm biểu tượng con mắt để ẩn/hiện mật khẩu.
+6.  Sau khi đóng cửa sổ, dòng **Mật khẩu khởi tạo** (**Initial Password**) vẫn giữ mật khẩu kèm cảnh báo cho tới khi bạn tải lại hoặc rời khỏi trang. Bấm biểu tượng con mắt để ẩn/hiện mật khẩu.
 
     <figure><img src="../../../../.gitbook/assets/vserver-otp-06-detail-revealed.png" alt=""><figcaption><p>Mật khẩu được giữ trên trang cho tới khi tải lại hoặc rời trang (mật khẩu được che trong ảnh minh hoạ)</p></figcaption></figure>
 7.  Khi bạn tải lại trang (F5) hoặc mở lại trang chi tiết, dòng **Mật khẩu khởi tạo** không còn hiển thị.
@@ -70,10 +74,10 @@ Dùng tên đăng nhập và mật khẩu vừa lấy để kết nối vào má
 
 | Thông báo | Nguyên nhân | Cách xử lý |
 | --- | --- | --- |
-| Mã OTP phải gồm đúng 6 chữ số. | Mã nhập thiếu, thừa hoặc có ký tự khác số | Nhập đúng 6 chữ số trong email |
-| Mã không đúng, còn {n} lần thử | Mã không khớp. Ô nhập được xoá trống để bạn nhập lại | Kiểm tra lại email của **đúng máy chủ** (mỗi máy chủ có mã riêng) rồi nhập lại |
-| Nhập sai quá nhiều lần, thử lại sau {thời gian} | Nhập sai quá số lần cho phép | Chờ tới thời điểm được hiển thị rồi nhập lại |
-| Mật khẩu không còn khả dụng (đã xem hoặc hết hạn) | Mật khẩu đã được xem, hoặc đã hết thời hạn xem | Không thể xem lại, xem phần Câu hỏi thường gặp |
+| Mã OTP phải gồm đúng 6 chữ số. (The OTP code must be exactly 6 digits.) | Mã nhập thiếu, thừa hoặc có ký tự khác số | Nhập đúng 6 chữ số trong email |
+| Mã không đúng, còn {n} lần thử (Incorrect code, {n} attempt(s) left) | Mã không khớp. Ô nhập được xoá trống để bạn nhập lại | Kiểm tra lại email của **đúng máy chủ** (mỗi máy chủ có mã riêng) rồi nhập lại |
+| Nhập sai quá nhiều lần, thử lại sau {thời gian} (Too many incorrect attempts, try again after {time}) | Nhập sai quá số lần cho phép | Chờ tới thời điểm được hiển thị rồi nhập lại |
+| Mật khẩu không còn khả dụng (đã xem hoặc hết hạn) (The password is no longer available (already viewed or expired)) | Mật khẩu đã được xem, hoặc đã hết thời hạn xem | Không thể xem lại, xem phần Câu hỏi thường gặp |
 
 <figure><img src="../../../../.gitbook/assets/vserver-otp-08-wrong-code.png" alt=""><figcaption><p>Thông báo khi nhập sai mã OTP</p></figcaption></figure>
 
