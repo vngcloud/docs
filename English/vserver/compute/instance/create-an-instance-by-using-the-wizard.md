@@ -70,6 +70,6 @@ You can select the server group info for request an affinity or anti-affinity po
 
 ### **Result** <a href="#createaninstancebyusingthewizard-result" id="createaninstancebyusingthewizard-result"></a>
 
-After the instance is created, go to the Instance page to check the state of the instance. When the state of the instance changes to **Running**, the instance can be accessed. You will receive an email with credential.
+After the instance is created, go to the Instance page to check the state of the instance. When the state of the instance changes to **Running**, the instance can be accessed. You will receive an email with the username and an OTP to view the initial password, see [View the initial password with an OTP](view-initial-password-with-otp.md).
 
 <br>
