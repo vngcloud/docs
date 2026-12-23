@@ -47,6 +47,7 @@ You can view information about the 4 private service endpoints through the vServ
 To be able to initialize a **Cluster** and **Deploy** a **Workload** , you need:
 
 * There is at least 1 **VPC** and 1 **Subnet in ACTIVE** state . If you do not have a VPC or Subnet yet, please create a VPC and Subnet according to the instructions here [.](https://docs-vngcloud-vn.translate.goog/vng-cloud-document/v/vn/vserver/compute-hcm03-1a/network/virtual-private-cloud-vpc)
+* The VPC has a **Platform Service Subnet** (a default subnet, provided as a VPC feature). Private Clusters, both Single-AZ and Multi-AZ, require it.
 * There is at least 1 **SSH key in ACTIVE** state . If you do not have any SSH key, please create an SSH key according to the instructions here [.](https://docs-vngcloud-vn.translate.goog/vng-cloud-document/v/vn/vserver/compute-hcm03-1a/security/ssh-key-bo-khoa)
 * Installed and configured **kubectl** on your device. Please refer here [if](https://kubernetes.io/vi/docs/tasks/tools/install-kubectl/) you are not sure how to install and use kuberctl. In addition, you should not use a kubectl version that is too old, we recommend that you use a kubectl version that is no more than one version different from the cluster version.
 
@@ -67,6 +68,12 @@ To initialize a Cluster, follow the steps below:
 **Step 4:** At the Cluster initialization screen, we have set up information for the Cluster and a **Default Node Group** for you. You can keep these default values ​​or adjust the desired parameters for the Cluster and Node Group at Cluster Configuration, Default Node Group Configuration, Plugin.
 
 <figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252Fk4TCpipxdEvY9kVAQ8gd%252Fimage.png%3Falt%3Dmedia%26token%3D1c7c2cd2-174a-49de-af92-677017044547&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=776c0c18&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+
+{% hint style="warning" %}
+**Note on selecting the VPC and Subnet:** the VPC must have a **Platform Service Subnet** before you can select Subnets for a Private Cluster. If it does not, an error appears under the **Subnet** field. In that case, select **Create one for the VPC** to create a Platform Service Subnet, or choose another VPC.
+{% endhint %}
+
+<figure><img src="../../.gitbook/assets/vks-create-cluster-platform-service-subnet-required.png" alt="Missing Platform Service Subnet error on the Subnet field"><figcaption></figcaption></figure>
 
 **Step 5:** Select **Create Kubernetes cluster.** Please wait a few minutes for us to initialize your Cluster, the Cluster's status is now **Creating** .
 

@@ -42,7 +42,11 @@ Example of **invalid** subnet configuration:
 | sub-1A      | HCM-1A | 10.60.0.0/24 | ❌ Same AZ             |
 | sub-2A      | HCM-1A | 10.60.3.0/24 | ❌ Same AZ             |
 
-### 3. Other prerequisites
+### 3. VPC must have a Platform Service Subnet
+
+The VPC needs a **Platform Service Subnet** (a default subnet, provided as a VPC feature). This requirement applies to all Multi-AZ Clusters and Private Clusters.
+
+### 4. Other prerequisites
 
 * At least 1 **VPC** and 1 **Subnet** in **ACTIVE** state. If you do not have a VPC or Subnet yet, please create one following the guide [here.](https://github.com/vngcloud/docs/blob/main/English/vserver/compute-hcm03-1a/network/virtual-private-cloud-vpc/README.md)
 * At least 1 **SSH key** in **ACTIVE** state. If you do not have an SSH key, please create one following the guide [here.](https://github.com/vngcloud/docs/blob/main/English/vserver/compute-hcm03-1a/security/ssh-key-bo-khoa.md)
@@ -106,6 +110,12 @@ When selecting **Cilium VPC Native Routing** combined with **Multi-AZ**, the **P
 * Subnets must belong to **at least 2 different AZs**
 * If 2 subnets from the same AZ are selected, the system will display an error: _"Subnets must belong to at least 2 different Availability Zones"_
 {% endhint %}
+
+{% hint style="warning" %}
+**Platform Service Subnet:** the VPC must have this subnet before you can select Subnets for a Multi-AZ Cluster. If it does not, an error appears under the **Subnet** field. In that case, select **Create one for the VPC** to create a Platform Service Subnet, or choose another VPC.
+{% endhint %}
+
+<figure><img src="../../.gitbook/assets/vks-create-cluster-platform-service-subnet-required.png" alt="Missing Platform Service Subnet error on the Subnet field"><figcaption></figcaption></figure>
 
 **Step 6:** Configure the **Default Node Group Configuration**:
 

@@ -1,5 +1,19 @@
 # Release notes
 
+## Dec 23, 2026
+
+VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
+
+**Updates:**
+
+* **Kubernetes 1.34.13 support in all regions**, with these highlights (GA):
+  * **Dynamic Resource Allocation (DRA):** allocate GPUs and specialized devices by their attributes (requires a DRA driver).
+  * **Pod Replacement Policy for Jobs:** optionally create a replacement Pod only after the old Pod has fully stopped.
+  * **Ordered Namespace deletion:** Pods are removed before other resources.
+  * See [Upgrade Kubernetes Version](../upgrade-kubernetes-version/).
+* **No new Kubernetes 1.31.13 clusters:** this version is now hidden when creating a new cluster. Existing v1.31.13 clusters keep running normally.
+* **Platform Service Subnet requirement:** to create a [Private Cluster](../getting-started/create-a-private-cluster.md) or a [Multi-AZ Cluster](../getting-started/create-a-multi-az-cluster.md), the VPC must have a Platform Service Subnet. Single-AZ Public Clusters are unaffected.
+
 ## Dec 14, 2026
 
 VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:

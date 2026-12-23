@@ -42,7 +42,11 @@ Ví dụ cấu hình subnets **không** hợp lệ:
 | sub-1A      | HCM-1A | 10.60.0.0/24 | ❌ Cùng AZ          |
 | sub-2A      | HCM-1A | 10.60.3.0/24 | ❌ Cùng AZ          |
 
-### 3. Các điều kiện khác
+### 3. VPC phải có Platform Service Subnet
+
+VPC cần có **Platform Service Subnet** (subnet mặc định, là tính năng phía VPC). Yêu cầu này áp dụng cho mọi Multi-AZ Cluster và Private Cluster.
+
+### 4. Các điều kiện khác
 
 * Có ít nhất 1 **VPC** và 1 **Subnet** đang ở trạng thái **ACTIVE**. Nếu bạn chưa có VPC, Subnet nào, vui lòng khởi tạo VPC, Subnet theo hướng dẫn tại [đây.](../../vserver/compute/network/virtual-private-cloud-vpc/)
 * Có ít nhất 1 **SSH key** đang ở trạng thái **ACTIVE**. Nếu bạn chưa có SSH key, vui lòng khởi tạo theo hướng dẫn tại [đây.](../../vserver/compute/security/ssh-key-bo-khoa.md)
@@ -106,6 +110,12 @@ Khi chọn **Cilium VPC Native Routing** kết hợp với **Multi-AZ**, trườ
 * Các subnets phải thuộc **ít nhất 2 AZ khác nhau**
 * Nếu chọn 2 subnet cùng AZ, hệ thống sẽ hiển thị lỗi: _"Các subnet phải thuộc ít nhất 2 Availability Zone khác nhau"_
 {% endhint %}
+
+{% hint style="warning" %}
+**Platform Service Subnet:** VPC phải có subnet này thì bạn mới chọn được Subnet cho Multi-AZ Cluster. Nếu VPC chưa có, hệ thống báo lỗi ngay dưới trường **Subnet**. Khi đó, chọn **Create one for the VPC** để tạo Platform Service Subnet cho VPC, hoặc chọn một VPC khác.
+{% endhint %}
+
+<figure><img src="../../.gitbook/assets/vks-create-cluster-platform-service-subnet-required.png" alt="Lỗi VPC chưa có Platform Service Subnet tại trường Subnet"><figcaption></figcaption></figure>
 
 **Bước 6:** Cấu hình **Default Node Group Configuration**:
 

@@ -59,6 +59,7 @@ Bạn có thể xem thông tin 4 private service endpoint thông qua portal vSer
 Để có thể khởi tạo một **Cluster** và **Deploy** một **Workload**, bạn cần:
 
 * Có ít nhất 1 **VPC** và 1 **Subnet** đang ở trạng thái **ACTIVE**. Nếu bạn chưa có VPC, Subnet nào, vui lòng khởi tạo VPC, Subnet theo hướng dẫn tại [đây.](../../vserver/compute/network/virtual-private-cloud-vpc/)
+* VPC đã có **Platform Service Subnet** (subnet mặc định, là tính năng phía VPC). Private Cluster, cả Single-AZ và Multi-AZ, bắt buộc phải có subnet này.
 * Có ít nhất 1 **SSH** key đang ở trạng thái **ACTIVE**. Nếu bạn chưa có SSH key nào, vui lòng khởi tạo SSH key theo hướng dẫn tại [đây.](../../vserver/compute/security/ssh-key-bo-khoa.md)
 * Đã cài đặt và cấu hình **kubectl** trên thiết bị của bạn. vui lòng tham khảo tại [đây](https://kubernetes.io/vi/docs/tasks/tools/install-kubectl/) nếu bạn chưa rõ cách cài đặt và sử dụng kuberctl. Ngoài ra, bạn không nên sử dụng phiên bản kubectl quá cũ, chúng tôi khuyến cáo bạn nên sử dụng phiên bản kubectl sai lệch không quá một phiên bản với version của cluster.
 
@@ -77,6 +78,12 @@ Bạn có thể xem thông tin 4 private service endpoint thông qua portal vSer
 **Bước 3:** Chờ đợi tới khi chúng tôi khởi tạo thành công tài khoản VKS của bạn. Sau khi Activate thành công, bạn hãy chọn **Create a Cluster**
 
 **Bước 4:** Tại màn hình khởi tạo Cluster, chúng tôi đã thiết lập thông tin cho Cluster và một **Default Node Group** cho bạn, bạn có thể giữ các giá trị mặc định này hoặc điều chỉnh các thông số mong muốn cho Cluster và Node Group của bạn tại Cluster Configuration, Default Node Group Configuration, Plugin.
+
+{% hint style="warning" %}
+**Lưu ý khi chọn VPC và Subnet:** VPC phải có **Platform Service Subnet** thì bạn mới chọn được Subnet cho Private Cluster. Nếu VPC chưa có, hệ thống báo lỗi ngay dưới trường **Subnet**. Khi đó, chọn **Create one for the VPC** để tạo Platform Service Subnet cho VPC, hoặc chọn một VPC khác.
+{% endhint %}
+
+<figure><img src="../../.gitbook/assets/vks-create-cluster-platform-service-subnet-required.png" alt="Lỗi VPC chưa có Platform Service Subnet tại trường Subnet"><figcaption></figcaption></figure>
 
 **Bước 5:** Chọn **Create Kubernetes cluster.** Hãy chờ vài phút để chúng tôi khởi tạo Cluster của bạn, trạng thái của Cluster lúc này là **Creating**.
 
