@@ -2,17 +2,28 @@
 
 ## Dec 23, 2026
 
-VKS (VNG Kubernetes Engine) has just released a new update with the following improvements:
+VKS update: Kubernetes 1.34.13 support and changes to cluster creation.
 
-**Updates:**
+**1. Kubernetes 1.34.13 support in all regions**
 
-* **Kubernetes 1.34.13 support in all regions**, with these highlights (GA):
-  * **Dynamic Resource Allocation (DRA):** allocate GPUs and specialized devices by their attributes (requires a DRA driver).
-  * **Pod Replacement Policy for Jobs:** optionally create a replacement Pod only after the old Pod has fully stopped.
-  * **Ordered Namespace deletion:** Pods are removed before other resources.
-  * See [Upgrade Kubernetes Version](../upgrade-kubernetes-version/).
-* **No new Kubernetes 1.31.13 clusters:** this version is now hidden when creating a new cluster. Existing v1.31.13 clusters keep running normally.
-* **Platform Service Subnet requirement:** to create a [Private Cluster](../getting-started/create-a-private-cluster.md) or a [Multi-AZ Cluster](../getting-started/create-a-multi-az-cluster.md), the VPC must have a Platform Service Subnet. Single-AZ Public Clusters are unaffected.
+Highlights:
+
+* **Dynamic Resource Allocation (DRA)** (GA): allocate GPUs and specialized devices by their attributes (requires the matching DRA driver).
+* **In-place Pod Resize** (Beta, enabled by default): increase CPU and memory for a running Pod without recreating it, as long as the node has enough resources. You can combine it with Vertical Pod Autoscaler (VPA) for automatic adjustment (requires a VPA version that supports the `InPlaceOrRecreate` mode).
+* **Pod-level Resource Requests/Limits** (Beta, enabled by default): declare CPU and memory for the whole Pod instead of each container; containers in the Pod share these resources.
+* **Pod Replacement Policy for Jobs** (GA): optionally create a replacement Pod only after the old Pod has fully stopped.
+
+See [Upgrade Kubernetes Version](../upgrade-kubernetes-version/).
+
+**2. No new Kubernetes 1.31.13 clusters**
+
+You can no longer select version 1.31.13 when creating a cluster. Existing 1.31.13 clusters keep running normally.
+
+**3. Platform Service Subnet required for Private Clusters and Multi-AZ Clusters**
+
+* The VPC must have a Platform Service Subnet before you create the cluster; otherwise the cluster creation request is rejected.
+* Applies to [Private Clusters](../getting-started/create-a-private-cluster.md) (Single-AZ and Multi-AZ) and [Multi-AZ](../getting-started/create-a-multi-az-cluster.md) Public Clusters.
+* Single-AZ Public Clusters and previously created clusters are not affected.
 
 ## Dec 14, 2026
 

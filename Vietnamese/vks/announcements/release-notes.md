@@ -2,17 +2,28 @@
 
 ## Dec 23, 2026
 
-VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
+VKS cập nhật: hỗ trợ Kubernetes 1.34.13 và thay đổi khi tạo cluster.
 
-**Nâng cấp mới:**
+**1. Hỗ trợ Kubernetes 1.34.13 trên tất cả các region**
 
-* **Hỗ trợ Kubernetes 1.34.13 trên tất cả các region**, với các tính năng nổi bật (GA):
-  * **Dynamic Resource Allocation (DRA):** cấp phát GPU và thiết bị chuyên dụng theo thuộc tính (cần cài DRA driver).
-  * **Pod Replacement Policy cho Job:** tùy chọn chỉ tạo Pod thay thế khi Pod cũ đã dừng hẳn.
-  * **Xóa Namespace theo thứ tự:** Pod được xóa trước các tài nguyên khác.
-  * Hướng dẫn tại [Nâng cấp phiên bản Kubernetes](../upgrade-kubernetes-version/).
-* **Ngừng tạo mới cụm Kubernetes 1.31.13:** phiên bản này được ẩn khi tạo mới cluster. Các cluster đang chạy v1.31.13 vẫn hoạt động bình thường.
-* **Yêu cầu Platform Service Subnet:** khi tạo [Private Cluster](../getting-started/khoi-tao-mot-private-cluster.md) hoặc [Multi-AZ Cluster](../getting-started/khoi-tao-mot-multi-az-cluster.md), VPC phải có Platform Service Subnet. Public Cluster Single-AZ không thay đổi.
+Các tính năng nổi bật:
+
+* **Dynamic Resource Allocation (DRA)** (GA): cấp phát GPU và thiết bị chuyên dụng theo thuộc tính (cần cài DRA driver tương ứng).
+* **In-place Pod Resize** (Beta, bật mặc định): tăng CPU, memory cho Pod đang chạy mà không cần tạo lại Pod, nếu node còn đủ tài nguyên. Có thể kết hợp Vertical Pod Autoscaler (VPA) để điều chỉnh tự động (cần cài VPA có hỗ trợ chế độ `InPlaceOrRecreate`).
+* **Pod-level Resource Requests/Limits** (Beta, bật mặc định): khai báo CPU, memory cho cả Pod thay vì từng container; các container trong Pod dùng chung phần tài nguyên này.
+* **Pod Replacement Policy cho Job** (GA): tùy chọn chỉ tạo Pod thay thế khi Pod cũ đã dừng hẳn.
+
+Xem hướng dẫn: [Nâng cấp phiên bản Kubernetes](../upgrade-kubernetes-version/).
+
+**2. Ngừng tạo mới cluster Kubernetes 1.31.13**
+
+Bạn không còn chọn được phiên bản 1.31.13 khi tạo cluster. Các cluster đang chạy 1.31.13 vẫn hoạt động bình thường.
+
+**3. Yêu cầu Platform Service Subnet khi tạo Private Cluster hoặc Multi-AZ Cluster**
+
+* VPC phải có Platform Service Subnet trước khi tạo cluster; nếu chưa có, yêu cầu tạo cluster sẽ bị từ chối.
+* Áp dụng cho [Private Cluster](../getting-started/khoi-tao-mot-private-cluster.md) (Single-AZ và Multi-AZ) và Public Cluster [Multi-AZ](../getting-started/khoi-tao-mot-multi-az-cluster.md).
+* Public Cluster Single-AZ và các cluster đã tạo trước đó không bị ảnh hưởng.
 
 ## Dec 14, 2026
 
