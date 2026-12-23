@@ -1,5 +1,19 @@
 # Release notes
 
+## Dec 23, 2026
+
+VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
+
+**Nâng cấp mới:**
+
+* **Hỗ trợ Kubernetes 1.34.13 trên tất cả các region**, với các tính năng nổi bật (GA):
+  * **Dynamic Resource Allocation (DRA):** cấp phát GPU và thiết bị chuyên dụng theo thuộc tính (cần cài DRA driver).
+  * **Pod Replacement Policy cho Job:** tùy chọn chỉ tạo Pod thay thế khi Pod cũ đã dừng hẳn.
+  * **Xóa Namespace theo thứ tự:** Pod được xóa trước các tài nguyên khác.
+  * Hướng dẫn tại [Nâng cấp phiên bản Kubernetes](../upgrade-kubernetes-version/).
+* **Ngừng tạo mới cụm Kubernetes 1.31.13:** phiên bản này được ẩn khi tạo mới cluster. Các cluster đang chạy v1.31.13 vẫn hoạt động bình thường.
+* **Yêu cầu Platform Service Subnet:** khi tạo [Private Cluster](../getting-started/khoi-tao-mot-private-cluster.md) hoặc [Multi-AZ Cluster](../getting-started/khoi-tao-mot-multi-az-cluster.md), VPC phải có Platform Service Subnet. Public Cluster Single-AZ không thay đổi.
+
 ## Dec 14, 2026
 
 VKS (VNG Kubernetes Engine) vừa ra mắt bản cập nhật mới với các cải tiến sau:
