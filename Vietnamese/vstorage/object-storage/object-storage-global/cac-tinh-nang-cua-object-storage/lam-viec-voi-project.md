@@ -49,9 +49,9 @@ Thực hiện tạo project theo các bước bên dưới:
 9. Chọn **Period** và chọn/bỏ chọn **Auto-renew** theo nhu cầu của bạn.
 10. Thực hiện các bước **Thanh toán** giỏ hàng và **Project** của bạn sẽ được khởi tạo.
 
-<figure><img src="../../../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-vi-create-project-01.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-vi-create-project-02.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -71,7 +71,7 @@ Bạn có thể xem và sử dụng các thuộc tính cho project bao gồm th�
 * **History**: Cung cấp thông tin lịch sử tác động tới project bao gồm loại hành động, trạng thái hành động, thời gian hành động xảy ra và mô tả chi tiết hành động nếu có.
 * **Connection Information**: Cung cấp các câu lệnh và tệp tin cấu hình để kết nối project với S3.
 
-<figure><img src="../../../../.gitbook/assets/image (994).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-vi-project-info-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -90,7 +90,7 @@ Bạn đã khởi tạo project với lượng quota ban đầu phù hợp với
 
 Sau khi bạn thực hiện thành công 6 bước trên, giá trị tổng **quota** mới sau khi thay đổi sẽ được cập nhật trên thông tin chung của project mà bạn chọn.\\
 
-<figure><img src="../../../../.gitbook/assets/image (995).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-vi-resize-project-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -107,6 +107,8 @@ Bạn đã khởi tạo project với chu kỳ lưu trữ ngắn hạn. Hiện t
 5. Chọn **Tiếp tục thanh toán** và thực hiện thanh toán sau khi chọn phương thức thanh toán phù hợp.
 
 Sau khi bạn thực hiện thành công 5 bước trên, chu kỳ lưu trữ mới sau khi gia hạn project sẽ được cập nhật trên thông tin chung của project mà bạn chọn.
+
+<figure><img src="../../../../.gitbook/assets/global-vi-renew-project-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -148,6 +150,8 @@ Sau khi bạn thực hiện thành công các bước trên, chu kỳ lưu trữ
 
 Sau khi bạn thực hiện thành công các bước trên, chu kỳ lưu trữ mới sau khi gia hạn project sẽ được cập nhật trên thông tin chung của project mà bạn chọn.
 
+<figure><img src="../../../../.gitbook/assets/global-vi-auto-renew-project-01.png" alt=""><figcaption></figcaption></figure>
+
 </details>
 
 <details>
@@ -180,6 +184,8 @@ Sau khi bạn bạn thực hiện xóa project thì project bị xóa sẽ biế
 Khi bạn thực hiện xóa project trước thời hạn lưu trữ ban đầu, chúng tôi sẽ thực hiện bồi hoàn cho bạn cũng như khi bạn khôi phục project, chúng tôi cũng sẽ tính phí khôi phục. Chi tiết cách vStorage tính phí bồi hoàn và khôi phục project, hãy xem Cách tính phí.
 
 Do hành động xóa project tiềm ẩn nhiều rủi ro nên chúng tôi khuyến cáo bạn hãy xem xét cẩn thận cũng như tạo một phiên bản dự phòng của project trước khi thực hiện xóa.
+
+<figure><img src="../../../../.gitbook/assets/global-vi-delete-project-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -228,9 +234,9 @@ Tính năng Tự động tăng dung lượng lưu trữ (Auto-scale Quota) trên
 * Nếu việc tăng dung lượng **thất bại**, người dùng sẽ nhận được thông báo qua email. Sau hai lần thực hiện auto-scale thất bại liên tiếp, hệ thống của chúng tôi sẽ ngừng gửi thông báo qua email cho bạn. Bạn cần chủ động truy cập vào vStorage để thực hiện resize project thủ công theo hướng dẫn bên trên.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/Screenshot from 2026-05-04 14-29-43.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-vi-auto-scale-project-01.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/Screenshot from 2026-05-04 14-29-47.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-vi-auto-scale-project-02.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -256,9 +262,9 @@ Tính năng Cảnh báo dung lượng lưu trữ (Usage alert) trên vStorage ch
 * **Hệ thống vStorage** sẽ thực hiện kiểm tra project có/ không đủ điều kiện được cảnh báo dung lượng theo chu kỳ mỗi **2 lần/ngày** để tự động cảnh báo dung lượng dựa trên ngưỡng đã thiết lập. Email cảnh báo sẽ được gởi tối đa 3 lần liên tiếp.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/Screenshot from 2026-05-04 14-29-54.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-vi-usage-alert-project-01.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/Screenshot from 2026-05-04 14-30-00.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-vi-usage-alert-project-02.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
