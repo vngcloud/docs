@@ -1,0 +1,5 @@
+# Hạn mức tài nguyên
+
+Bảng sau đây liệt kê các hạn mức áp dụng cho tài nguyên vStorage tại Region Global.
+
+<table data-full-width="true"><thead><tr><th>Item</th><th>Limit</th><th>Mô tả</th></tr></thead><tbody><tr><td>Project/ Root User Account</td><td>TBA</td><td>Số lượng project tối đa trên một Root User Account</td></tr><tr><td>Bucket/ Project</td><td>TBA</td><td>Số lượng bucket tối đa trên một project</td></tr><tr><td>Lifecycle rule/ Bucket</td><td>TBA</td><td>Số lượng lifecycle rule tối đa trên một bucket</td></tr><tr><td>Temporary credentials: thời gian hiệu lực</td><td>15 phút đến 12 giờ</td><td>Xem <a href="quan-ly-truy-cap/temporary-credentials.md">Temporary credentials</a></td></tr><tr><td>Temporary credentials/ Project</td><td>TBA</td><td>Số lượng temporary credentials còn hiệu lực tối đa trên một project</td></tr><tr><td>Pre-signed URL: thời gian hiệu lực</td><td>7 ngày</td><td>Thời gian hiệu lực tối đa của pre-signed URL tải lên được tạo qua vStorage API</td></tr><tr><td>Bandwidth, tần suất request</td><td>TBA</td><td></td></tr></tbody></table>

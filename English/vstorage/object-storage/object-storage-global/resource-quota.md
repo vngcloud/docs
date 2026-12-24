@@ -1,0 +1,5 @@
+# Resource quota
+
+The table below lists the limits that apply to vStorage resources in the Global Region.
+
+<table data-full-width="true"><thead><tr><th>Item</th><th>Limit</th><th>Description</th></tr></thead><tbody><tr><td>Project/ Root User Account</td><td>TBA</td><td>Maximum number of projects per Root User Account</td></tr><tr><td>Bucket/ Project</td><td>TBA</td><td>Maximum number of buckets per project</td></tr><tr><td>Lifecycle rule/ Bucket</td><td>TBA</td><td>Maximum number of lifecycle rules per bucket</td></tr><tr><td>Temporary credentials: validity</td><td>15 minutes to 12 hours</td><td>See <a href="access-management/temporary-credentials.md">Temporary credentials</a></td></tr><tr><td>Temporary credentials/ Project</td><td>TBA</td><td>Maximum number of unexpired temporary credentials per project</td></tr><tr><td>Pre-signed URL: validity</td><td>7 days</td><td>Maximum validity of a pre-signed upload URL created through vStorage API</td></tr><tr><td>Bandwidth, request rate</td><td>TBA</td><td></td></tr></tbody></table>
