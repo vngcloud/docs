@@ -8,7 +8,7 @@ Before you can switch the container to public mode, you need to set up Access Co
 
 1\. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/).\
 2\. Select the **project** and choose the **container** you want to make public.\
-3\. Click icon ![](https://docs.vngcloud.vn/download/thumbnails/67994103/image2023-3-6\_10-20-30.png?version=1\&modificationDate=1700710828000\&api=v2)on the **container** or select icon ![](https://docs.vngcloud.vn/download/thumbnails/67994103/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1700710828000\&api=v2)at the container you want to make public and choose ![](https://docs.vngcloud.vn/download/thumbnails/67994103/image2023-11-23\_10-51-14.png?version=1\&modificationDate=1700711475000\&api=v2).\
+3\. Click icon ![](https://docs.greennode.ai/download/thumbnails/67994103/image2023-3-6\_10-20-30.png?version=1\&modificationDate=1700710828000\&api=v2)on the **container** or select icon ![](https://docs.greennode.ai/download/thumbnails/67994103/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1700710828000\&api=v2)at the container you want to make public and choose ![](https://docs.greennode.ai/download/thumbnails/67994103/image2023-11-23\_10-51-14.png?version=1\&modificationDate=1700711475000\&api=v2).\
 4\. The **Make public screen** appears. Click on **Make public.**
 
 After completing these steps, the Public container feature is enabled. Public access is granted to the container and objects through Access Control Lists (ACLs). This setup allows anyone to access all objects within the container with the specified access rights through ACLs. For more information on the Set ACLs feature, see Container Access Control Lists (ACLs).
@@ -17,4 +17,4 @@ After completing these steps, the Public container feature is enabled. Public ac
 
 In addition to the traditional management interface portal, we also provide APIs that allows you to integrate vStorage with your user-facing applications and tools using for data storage.
 
-To make container public via the vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
+To make container public via the vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).

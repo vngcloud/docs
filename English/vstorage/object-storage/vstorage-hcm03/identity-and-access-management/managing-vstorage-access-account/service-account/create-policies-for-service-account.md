@@ -24,8 +24,8 @@ To create a policy for accessing vStorage resources, follow these steps:
    3. You can also choose **Any** to allow access to all projects, containers, or objects in your SSO account.
    4. Choose **Request conditions**: Enter special conditions for the policy if any.
 
-After completing the above 8 steps, the policy for vStorage has been created. Next, assign it to the Service Account as instructed in [Attach Policies with Service Account](https://docs.vngcloud.vn/display/VSEN/Attach+Policies+with+Service+Account).
+After completing the above 8 steps, the policy for vStorage has been created. Next, assign it to the Service Account as instructed in [Attach Policies with Service Account](https://docs.greennode.ai/display/VSEN/Attach+Policies+with+Service+Account).
 
-In addition to the specific policy creation steps provided above, we also offer you a set of default policies with diverse permissions. You can use this policy set and directly link them to your Service Account. For more information on the list of default policies, please refer to [Features, vStorage Resources, and Access Permissions](https://docs.vngcloud.vn/display/VSEN/Features%2C+vStorage+Resources%2C+and+Access+Permissions).
+In addition to the specific policy creation steps provided above, we also offer you a set of default policies with diverse permissions. You can use this policy set and directly link them to your Service Account. For more information on the list of default policies, please refer to [Features, vStorage Resources, and Access Permissions](https://docs.greennode.ai/display/VSEN/Features%2C+vStorage+Resources%2C+and+Access+Permissions).
 
 \\

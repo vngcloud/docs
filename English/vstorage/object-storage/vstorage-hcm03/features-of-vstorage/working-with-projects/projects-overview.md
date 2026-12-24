@@ -8,4 +8,4 @@ Currently, we support regions in geographical areas: Hanoi, Ho Chi Minh City. Yo
 
 In terms of deployment, projects, containers, and objects are resources of vStorage, and we also provide APIs for you to manage them. For example, you can create a project, container, and upload objects using the API. You can also use the administration interface we provide or 3rd-party software to perform these operations.
 
-This section describes how to work with projects. For information on working with projects, see [Working with projects](https://docs.vngcloud.vn/display/VSEN/Working+with+projects).
+This section describes how to work with projects. For information on working with projects, see [Working with projects](https://docs.greennode.ai/display/VSEN/Working+with+projects).

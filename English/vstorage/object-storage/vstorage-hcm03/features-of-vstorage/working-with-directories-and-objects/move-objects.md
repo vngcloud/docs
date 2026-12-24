@@ -10,7 +10,7 @@ To move objects, follow the instructions below:
 
 2\. Choose the **project**, **container**, and then select the **objects** you want to move.
 
-3\. Click ![](https://docs.vngcloud.vn/download/thumbnails/67994222/image2023-3-6\_10-53-48.png?version=1\&modificationDate=1701066430000\&api=v2)or select the icon ![](https://docs.vngcloud.vn/download/thumbnails/67994222/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1701066430000\&api=v2) at the object you want to move and choose ![](https://docs.vngcloud.vn/download/thumbnails/67994222/image2023-11-27\_13-56-2.png?version=1\&modificationDate=1701068165000\&api=v2).
+3\. Click ![](https://docs.greennode.ai/download/thumbnails/67994222/image2023-3-6\_10-53-48.png?version=1\&modificationDate=1701066430000\&api=v2)or select the icon ![](https://docs.greennode.ai/download/thumbnails/67994222/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1701066430000\&api=v2) at the object you want to move and choose ![](https://docs.greennode.ai/download/thumbnails/67994222/image2023-11-27\_13-56-2.png?version=1\&modificationDate=1701068165000\&api=v2).
 
 4\. Select the destination **container** and **directory** (if applicable) where you want to move the object. We also support creating a new directory if the desired directory does not already exist.
 
@@ -22,7 +22,7 @@ You can move objects between containers within a project. Currently, we do not s
 
 In addition to the traditional management interface, we also provide an API that allows you to integrate with your user-facing applications and tools with vStorage for data storage.
 
-To move objects via vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
+To move objects via vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).
 
 ***
 
@@ -30,6 +30,6 @@ To move objects via vStorage API, please refer to the [API developers](https://d
 
 vStorage is also compatible with user-side tools using the S3 protocol. You can easily use familiar tools such as Rclone, s3cmd, Cyberduck, and more.
 
-To move objects via 3rd party software, please refer to the [3rd Party Softwares](https://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+To move objects via 3rd party software, please refer to the [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).
 
 \

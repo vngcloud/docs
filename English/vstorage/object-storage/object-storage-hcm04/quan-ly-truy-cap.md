@@ -2,7 +2,7 @@
 
 On region HCM04, you can use 4 types of accounts to access vStorage. Details of these 4 types include:
 
-* **Root User Account:** Is the first account [created](https://register.vngcloud.vn/signup) to access GreenNode with full access to all resource services on GreenNode.
+* **Root User Account:** Is the first account [created](https://register.greennode.ai/signup) to access GreenNode with full access to all resource services on GreenNode.
 * **IAM User Account, Service Account:** Is an account created from the single Root user account with access rights depending on the access policy set from the Root user account.
 
 <figure><img src="../../../.gitbook/assets/image (2) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>

@@ -19,7 +19,7 @@ Bạn có thể lựa chọn hình thức phù hợp để tối ưu chi phí l�
 
 ## Bảng giá
 
-Bảng giá dưới đây áp dụng cho toàn bộ các region Object Storage (HCM03, HAN02, HCM04).
+Bảng giá dưới đây áp dụng cho toàn bộ các region Object Storage (HCM03, HAN02, HCM04, Global). Region Global không có gói Gold High Perf.
 
 |                                 | Gold         | Gold (PAYG)        | Gold High Perf | Gold High Perf (PAYG) | Instant Archive | Instant Archive (PAYG) |
 | ------------------------------- | ------------ | ------------------ | -------------- | --------------------- | --------------- | ---------------------- |

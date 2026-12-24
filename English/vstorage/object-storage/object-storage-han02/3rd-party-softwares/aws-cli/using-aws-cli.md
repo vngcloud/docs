@@ -119,6 +119,6 @@ aws s3api put-bucket-policy \
   --endpoint-url https://han02.vstorage.vngcloud.vn
 ```
 
-> You need to create the appropriate `bucket-policy.json` file first. See [here](https://docs.vngcloud.vn/vng-cloud-document/vn/vstorage/object-storage/object-storage-han02/cac-tinh-nang-cua-object-storage/lam-viec-voi-bucket/lam-viec-voi-bucket-thong-qua-vstorage-portal/su-dung-tinh-nang-bucket-policy) for more details.
+> You need to create the appropriate `bucket-policy.json` file first. See [here](https://docs.greennode.ai/vn/vstorage/object-storage/object-storage-han02/cac-tinh-nang-cua-object-storage/lam-viec-voi-bucket/lam-viec-voi-bucket-thong-qua-vstorage-portal/su-dung-tinh-nang-bucket-policy) for more details.
 
 For details of other features, please refer to [https://docs.aws.amazon.com/cli/latest/userguide/cli-usage-commandstructure.html](https://docs.aws.amazon.com/cli/latest/userguide/cli-usage-commandstructure.html)

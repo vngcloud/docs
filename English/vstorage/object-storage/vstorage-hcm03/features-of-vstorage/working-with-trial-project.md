@@ -10,7 +10,7 @@ After we confirm your account has been trial enabled, to create a trial project,
 
 2\. Select the **region** you want to store data in.
 
-Choose a region near you to minimize latency and costs and address regulatory requirements. Objects stored in a region will never leave that region unless you move them to another region. For a list of vStorage regions, see [Resource Quota](https://docs.vngcloud.vn/display/VSEN/Resource+Quota).
+Choose a region near you to minimize latency and costs and address regulatory requirements. Objects stored in a region will never leave that region unless you move them to another region. For a list of vStorage regions, see [Resource Quota](https://docs.greennode.ai/display/VSEN/Resource+Quota).
 
 3\. Select **Create a project**.
 
@@ -42,7 +42,7 @@ To convert a trial project into a regular project, please contact your Sales or 
 
 1\. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/).
 
-2\. Select the icon ![](https://docs.vngcloud.vn/download/thumbnails/69468762/image2023-3-6\_10-2-51.png?version=1\&modificationDate=1703659954000\&api=v2) at the **trial project** you want to convert to a regular project. Select **Buy now**.
+2\. Select the icon ![](https://docs.greennode.ai/download/thumbnails/69468762/image2023-3-6\_10-2-51.png?version=1\&modificationDate=1703659954000\&api=v2) at the **trial project** you want to convert to a regular project. Select **Buy now**.
 
 3\. The **Buy resource screen** is displayed. Select the **Storage Period** desired to purchase. We offer storage periods including: 1 month, 3 months, 6 months, 12 months, 24 months, 36 months. When you select Renewal period, the system will automatically calculate the validity period of the new storage period and the total amount you need to pay to convert the trial project to a regular project.
 
@@ -52,6 +52,6 @@ To convert a trial project into a regular project, please contact your Sales or 
 
 6\. Select **Continue to Checkout** and make your payment after selecting the appropriate payment method.
 
-For a list of vStorage's payment types, see [Charging Fee](https://docs.vngcloud.vn/display/VSEN/Charging+Fee).
+For a list of vStorage's payment types, see [Charging Fee](https://docs.greennode.ai/display/VSEN/Charging+Fee).
 
 After you successfully complete the above 6 steps, your trial project will be converted into a regular project and this information will be updated on the general information of the project you choose.

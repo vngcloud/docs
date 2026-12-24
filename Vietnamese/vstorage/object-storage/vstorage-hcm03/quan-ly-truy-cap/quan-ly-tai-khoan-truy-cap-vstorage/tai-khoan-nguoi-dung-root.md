@@ -8,7 +8,7 @@ Tài khoản người dùng Root (Root User Account) là tài khoản mà ngư�
 
 #### Khởi tạo tài khoản người dùng Root (Root User Account) <a href="#taikhoannguoidungroot-khoitaotaikhoannguoidungroot-rootuseraccount" id="taikhoannguoidungroot-khoitaotaikhoannguoidungroot-rootuseraccount"></a>
 
-Để khởi tạo tài khoản người dùng Root, bạn vui lòng đăng ký tài khoản tại trang đăng ký [https://register.vngcloud.vn/signup](https://register.vngcloud.vn/signup).&#x20;
+Để khởi tạo tài khoản người dùng Root, bạn vui lòng đăng ký tài khoản tại trang đăng ký [https://register.greennode.ai/signup](https://register.greennode.ai/signup).&#x20;
 
 Sau khi khởi tạo tài khoản người dùng Root, bạn thu thập thông tin sau để truy cập và làm việc với tài nguyên sử dụng tài khoản người dùng Root:&#x20;
 

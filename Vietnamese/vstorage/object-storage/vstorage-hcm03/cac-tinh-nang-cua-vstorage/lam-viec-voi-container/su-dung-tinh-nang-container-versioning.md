@@ -10,7 +10,7 @@ Version là một thuật ngữ được sử dụng để chỉ một phiên b�
 
 2\. Chọn **project** và chọn **container** bạn muốn tạo version.
 
-3\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648511/image2023-3-6\_10-15-7.png?version=1\&modificationDate=1678072508000\&api=v2) hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648511/image2023-2-6\_10-19-45.png?version=1\&modificationDate=1675653587000\&api=v2)tại **container** và chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648511/image2023-3-6\_10-16-20.png?version=1\&modificationDate=1678072581000\&api=v2)tại container bạn muốn thực hiện sử dụng tính năng versioning.
+3\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648511/image2023-3-6\_10-15-7.png?version=1\&modificationDate=1678072508000\&api=v2) hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648511/image2023-2-6\_10-19-45.png?version=1\&modificationDate=1675653587000\&api=v2)tại **container** và chọn ![](https://docs.greennode.ai/download/thumbnails/49648511/image2023-3-6\_10-16-20.png?version=1\&modificationDate=1678072581000\&api=v2)tại container bạn muốn thực hiện sử dụng tính năng versioning.
 
 4\. Màn hình **Bật versioning** được hiển thị. Nhập **Tên phiên bản containers.**&#x20;
 

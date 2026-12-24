@@ -12,9 +12,9 @@ Sau khi tạo container và tải lên tệp tin vào container đó, bạn có 
 
 3\. Tại ô **Tìm kiếm container**, bạn hãy nhập chuỗi ký tự có thể chứa trong tên container mà bạn mong muốn tìm kiếm.&#x20;
 
-4\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/64553915/image2023-9-15\_9-48-50.png?version=1\&modificationDate=1694746131000\&api=v2) hoặc nhấn **Enter**.
+4\. Chọn ![](https://docs.greennode.ai/download/thumbnails/64553915/image2023-9-15\_9-48-50.png?version=1\&modificationDate=1694746131000\&api=v2) hoặc nhấn **Enter**.
 
-Ví dụ: nếu bạn muốn tìm kiếm container có tên **Container\_my\_app** thì bạn chỉ cần nhập một phần chuỗi ký tự này (có thể là **app, my\_app, app**,...) hoặc toàn bộ chuỗi ký tự tên container (**Container\_my\_app**) sau đó chọn ![](https://docs.vngcloud.vn/download/thumbnails/64553915/image2023-9-15\_9-49-5.png?version=1\&modificationDate=1694746146000\&api=v2)hoặc nhấn **Enter**.
+Ví dụ: nếu bạn muốn tìm kiếm container có tên **Container\_my\_app** thì bạn chỉ cần nhập một phần chuỗi ký tự này (có thể là **app, my\_app, app**,...) hoặc toàn bộ chuỗi ký tự tên container (**Container\_my\_app**) sau đó chọn ![](https://docs.greennode.ai/download/thumbnails/64553915/image2023-9-15\_9-49-5.png?version=1\&modificationDate=1694746146000\&api=v2)hoặc nhấn **Enter**.
 
 </details>
 

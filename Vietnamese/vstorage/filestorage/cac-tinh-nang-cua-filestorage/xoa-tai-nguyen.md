@@ -6,7 +6,7 @@ Bạn đã khởi tạo một file storage với dung lượng lưu trữ phù h
 
 **Bước 1:** Đăng nhập vào [https://efs.console.greennode.ai/overview](https://efs.console.greennode.ai/overview)
 
-**Bước 2:** Chọn biểu tượng ![](https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FkcyUBgpsSXeMN2pcVWWi%252Fimage.png%3Falt%3Dmedia%26token%3D94a5949b-5b8c-4780-9b32-9fa7175fab46\&width=21\&dpr=4\&quality=100\&sign=cb000b7a\&sv=1)tại file storage bạn muốn thực hiện xóa. Chọn **Delete**.
+**Bước 2:** Chọn biểu tượng ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FkcyUBgpsSXeMN2pcVWWi%2Fimage.png?alt=media\&token=94a5949b-5b8c-4780-9b32-9fa7175fab46)tại file storage bạn muốn thực hiện xóa. Chọn **Delete**.
 
 {% hint style="info" %}
 **Chú ý:**

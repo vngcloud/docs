@@ -11,25 +11,25 @@ After creating a container and uploading files to that container, you can search
    1. Search by Name match by prefix:
       1. Choose Search by **Name match by prefix.**
       2. Enter the character string that is the prefix you want to search for.
-      3. Press **Enter** or click the icon ![](http://docs.vngcloud.vn/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
+      3. Press **Enter** or click the icon ![](https://docs.greennode.ai/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
    2. Search by Name match phrase:
       1. Choose Search by **Name match phrase**.
       2. Enter the character string that is part of the name you want to search for.
-      3. Press **Enter** or click the icon ![](http://docs.vngcloud.vn/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
+      3. Press **Enter** or click the icon ![](https://docs.greennode.ai/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
    3. Search by Name match all:
       1. Choose Search by **Name match all**.
       2. Enter the character string that is the full name you want to search for.
-      3. Press Enter or click the icon ![](http://docs.vngcloud.vn/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
+      3. Press Enter or click the icon ![](https://docs.greennode.ai/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
    4. Search by Tags:
       1. Choose Search by **Tags**.
       2. Enter the character string related to tags you want to search for.
       3. Press **Enter** or click the icon
-      4. ![](http://docs.vngcloud.vn/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
+      4. ![](https://docs.greennode.ai/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
 
 Example: If you want to search for objects with the common prefix **file** in the object name:\
 \- Choose Search by **Name match by prefix**.\
 \- Enter the prefix **file**.\
-\- Press **Enter** or click the icon![](http://docs.vngcloud.vn/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
+\- Press **Enter** or click the icon![](https://docs.greennode.ai/download/thumbnails/67994205/image2023-9-15\_15-53-6.png?version=1\&modificationDate=1701055987000\&api=v2)
 
 You can learn more about how we search for results using each method in the table below:
 
@@ -52,12 +52,12 @@ You can learn more about how we search for results using each method in the tabl
 
 ***
 
-| <p>In addition to the traditional management interface, we also provide an API that allows you to integrate with your user-facing applications and tools with vStorage for data storage.</p><p>To search for objects/directories via the vStorage API, please refer to the <a href="http://docs.vngcloud.vn/display/VSEN/API+developers">API developers</a>.</p> |
+| <p>In addition to the traditional management interface, we also provide an API that allows you to integrate with your user-facing applications and tools with vStorage for data storage.</p><p>To search for objects/directories via the vStorage API, please refer to the <a href="https://docs.greennode.ai/display/VSEN/API+developers">API developers</a>.</p> |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 ***
 
-| <p>vStorage is also compatible with user-facing tools that use the S3 protocol. You can easily use familiar tools such as Rclone, s3cmd, Cyberduck, and more.</p><p>To search for objects/directories via the 3rd party software, please refer to the <a href="http://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares">3rd Party Softwares</a>.</p> |
+| <p>vStorage is also compatible with user-facing tools that use the S3 protocol. You can easily use familiar tools such as Rclone, s3cmd, Cyberduck, and more.</p><p>To search for objects/directories via the 3rd party software, please refer to the <a href="https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares">3rd Party Softwares</a>.</p> |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 \\

@@ -12,7 +12,7 @@ Tag là một nhãn (label) gắn liền với một object với mục đích n
 
 2\. Chọn **project, container** sau đó chọn các **object** bạn muốn thực hiện thiết lập tag.&#x20;
 
-3\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648536/image2023-3-6\_10-57-38.png?version=1\&modificationDate=1678075059000\&api=v2)hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648536/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1676341468000\&api=v2)tại **object** bạn muốn thực hiện thiết lập tag và chọn![](https://docs.vngcloud.vn/download/thumbnails/49648536/image2023-3-6\_10-58-34.png?version=1\&modificationDate=1678075115000\&api=v2)**.**
+3\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648536/image2023-3-6\_10-57-38.png?version=1\&modificationDate=1678075059000\&api=v2)hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648536/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1676341468000\&api=v2)tại **object** bạn muốn thực hiện thiết lập tag và chọn![](https://docs.greennode.ai/download/thumbnails/49648536/image2023-3-6\_10-58-34.png?version=1\&modificationDate=1678075115000\&api=v2)**.**
 
 Màn hình **Thiết lập Tags** được hiển thị.
 
