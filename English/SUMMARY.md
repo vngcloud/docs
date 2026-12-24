@@ -355,6 +355,7 @@
           * [\[Rclone\] Mount vStorage on Window server](vstorage/object-storage/object-storage-global/use-case/migrate-data/rclone-mount-vstorage-on-window-server.md)
           * [\[Rclone\] Mount vStorage as Local Drive on Linux](vstorage/object-storage/object-storage-global/use-case/migrate-data/rclone-mount-vstorage-as-local-drive-on-linux.md)
           * [\[Rclone\] Sync data from AWS S3 to vStorage](vstorage/object-storage/object-storage-global/use-case/migrate-data/rclone-sync-data-from-aws-s3-to-vstorage.md)
+          * [\[Rclone\] Migration Runbook – AWS S3 to vStorage](vstorage/object-storage/object-storage-global/use-case/migrate-data/rclone-migration-runbook-aws-s3-to-vstorage.md)
     * [Object storage (HAN02)](vstorage/object-storage/object-storage-han02/README.md)
       * [Getting Started with Object storage](vstorage/object-storage/object-storage-han02/getting-started-with-object-storage/README.md)
         * [Step 1: Create a project](vstorage/object-storage/object-storage-han02/getting-started-with-object-storage/step-1-create-a-project.md)

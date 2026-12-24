@@ -67,6 +67,18 @@ Sau khi tạo bucket và tải lên object vào bucket đó. Bạn có thể xem
 
 <figure><img src="../../../../../../.gitbook/assets/image (999).png" alt=""><figcaption></figcaption></figure>
 
+**Lưu ý**:
+
+Hiện tại, tại **vStorage – region Global**, API `CopyObject` **chưa được hỗ trợ** trong các trường hợp sau:
+
+* Bucket có bật **Server-Side Encryption (SSE-S3)**
+* Object được upload với **encryption enabled**
+
+Khi thực hiện copy trong các trường hợp trên, request có thể trả về lỗi **501 - Not Implemented.**
+
+**Khuyến nghị:**\
+Vui lòng download object về client và thực hiện upload lại (PUT Object) thay vì sử dụng `CopyObject`.
+
 ***
 
 ## Xóa bucket

@@ -12,23 +12,46 @@ To give an application short-lived access to a single prefix, use [Temporary cre
 
 ## Create an S3 key <a href="#create-s3-key" id="create-s3-key"></a>
 
-1. Log in to [vIAM - S3 keys](https://iam.console.greennode.ai/vstorage-credentials/s3). You can also open it from vStorage Portal: select **Region Global**, open the details of your project, select **Identity and Access Management**, then follow the link in the S3 keys section.
-2. Create an S3 key for your project in the Global Region.
-3. Assign permissions to the S3 key. When you use your own policy, select the product **vstorage-global**.
-4. Save the Access Key and Secret Key.
+To create an S3 key, follow the steps below:
+
+1. Log in to [https://iam.console.greennode.ai/](https://iam.console.greennode.ai/) with your Root User Account.
+2. Select **vStorage credentials**.
+3. Select **Create a S3 key**.
+4. Enter the **Name** of the S3 key you want to create.
+5. For **Region**, select **Global**.
+6. Select the **vStorage project** you want to create the S3 key for.
+7. Select **Create**.
+8. Select **Copy** or **Download** to save the Access Key/Secret Key you have just created.
 
 {% hint style="info" %}
 **Attention:**
 
 * Save the **Access Key/Secret Key pair** right after creating it. You will not be able to get the Secret Key later.
-* An S3 key can only perform the actions allowed by the policies attached to it.
+* A new S3 key has **Restriction by IAM = NO** by default. It has full access to the resources of the project you selected when creating it, and vIAM does not check its permissions.
+* To limit what an S3 key can do, follow [Assign permissions to an S3 key](#attach-s3-key) below.
 {% endhint %}
+
+***
+
+## Assign permissions to an S3 key <a href="#attach-s3-key" id="attach-s3-key"></a>
+
+When you set **Restriction by IAM = YES**, vIAM manages the S3 key and checks its permissions, and the key has no access to any resource by default. To use it, attach it to a Service Account so that it inherits the permissions of that Service Account.
+
+First, create a Service Account and attach policies of the product **vstorage-global** to it, as described in [Working with Service Account](working-with-service-account.md). Then follow the steps below:
+
+1. Log in to [https://iam.console.greennode.ai/](https://iam.console.greennode.ai/) with your Root User Account.
+2. Select **vStorage credentials**. In the **S3** section, turn on **Restriction by IAM** for the S3 key you want to restrict.
+3. Select **Service Account**.
+4. Select the **Service Account** you want to attach the S3 key to.
+5. Select **Security credential**.
+6. In the **vStorage credential** section, select **Attach**.
+7. Select the **S3 keys** you want to attach to this Service Account. You can attach multiple S3 keys to one Service Account, but an S3 key can only be attached to one Service Account.
 
 ***
 
 ## Permissions of an S3 key <a href="#s3-key-permissions" id="s3-key-permissions"></a>
 
-Each permission of the product **vstorage-global** corresponds to one or more S3 actions. The most common ones are:
+The table below applies to S3 keys with **Restriction by IAM = YES**. Each permission of the product **vstorage-global** corresponds to one or more S3 actions. The most common ones are:
 
 | Permission on vIAM | S3 actions granted |
 | --- | --- |
@@ -80,7 +103,9 @@ To integrate the S3 Browser tool with vStorage, you can follow the instructions 
 
 ## Delete S3 keys <a href="#xoa-s3-keys" id="xoa-s3-keys"></a>
 
-1. Log in to [vIAM - S3 keys](https://iam.console.greennode.ai/vstorage-credentials/s3).
-2. Select the **S3 key** you want to delete, then select **Delete**.
+1. Log in to [https://iam.console.greennode.ai/](https://iam.console.greennode.ai/) with your Root User Account.
+2. Select **vStorage credentials**.
+3. From the list of S3 keys, select one or more **S3 keys** you want to delete.
+4. Select **Delete**.
 
 Once an S3 key is deleted, you can no longer use it to access vStorage and it cannot be recovered.

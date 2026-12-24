@@ -91,7 +91,7 @@ Nhập các thông tin:&#x20;
 
 * **AWS Access Key ID:** bạn có thể khởi tạo trên vIAM, xem tại [Làm việc với S3 Keys](../../quan-ly-truy-cap/lam-viec-voi-s3-keys.md).
 * **AWS Secret Access Key:** bạn có thể khởi tạo trên vIAM, xem tại [Làm việc với S3 Keys](../../quan-ly-truy-cap/lam-viec-voi-s3-keys.md).
-* **Default region name:** `Global`
+* **Default region name:** `vn-south-1`
 * **Default output format:** `json`
 
 <figure><img src="../../../../../.gitbook/assets/image (1103) (1).png" alt=""><figcaption></figcaption></figure>

@@ -46,7 +46,13 @@ Nếu doanh nghiệp bạn có nhiều thành viên cần được cấp quyền
       1. **Allow permissions**: cho phép truy cập theo action đã chọn.
       2. **Deny permissions**: từ chối truy cập theo action đã chọn.
    2. Chọn <mark style="background-color:blue;">**All vstorage-global actions**</mark> nếu muốn tạo policy có quyền thực hiện tất cả các hành động trên vStorage. Hoặc bạn có thể chọn một số hành động cụ thể mà bạn muốn phân quyền cho IAM User Account.
-8. Chọn **Resources**: chọn **All resources.**
+8. Chọn **Resources**:
+   1. Chọn **All resources** nếu muốn quyền truy cập đã chọn bên trên được phép truy cập vào mọi tài nguyên trên tài khoản của bạn.
+   2. Chọn **Specify resources** nếu muốn chỉ định project, bucket, object cụ thể. Bạn có thể nhập thông tin cho mỗi loại tài nguyên bằng 1 trong những cách sau:
+      1. **Nhập \*** nếu bạn muốn chọn tất cả tài nguyên.
+      2. **Nhập cụ thể ID của project, tên của bucket, tên của object** nếu bạn muốn chỉ định chính xác project, bucket, object đó.
+      3. **Nhập tiền tố (prefix)** nếu bạn muốn chỉ định một tập project, bucket, object bắt đầu bằng tiền tố đã khai báo.
+   3. Chọn **Any** để cho phép truy cập tới mọi project, bucket, object trong tài khoản của bạn.
 9.  Chọn **Request conditions:** nhập điều kiện đặc biệt cho policy nếu có.
 
     <figure><img src="../../../../.gitbook/assets/Screenshot-4.png" alt=""><figcaption></figcaption></figure>
@@ -68,7 +74,7 @@ Sau khi bạn đã khởi tạo IAM User Account và Policy mong muốn, tiếp 
 
 ## Phân quyền làm việc với bucket/ object <a href="#bucket-object-permissions" id="bucket-object-permissions"></a>
 
-Tại Region Global, quyền trên bucket và object cũng được cấp thông qua **IAM Policy**: tại policy của product **vstorage-global** ở phần trên, hãy chọn các action trên bucket và object mà bạn muốn cho phép. Bucket Policy không chấp nhận principal là IAM User Account hoặc Service Account; xem thêm tại [Hạn chế](han-che.md).
+Tại Region Global, quyền trên bucket và object cũng được cấp thông qua **IAM Policy**: tại policy của product **vstorage-global** ở phần trên, hãy chọn các action trên bucket và object mà bạn muốn cho phép, và chỉ định bucket, object tại phần **Resources**. Bucket Policy không chấp nhận principal là IAM User Account hoặc Service Account; xem thêm tại [Hạn chế](han-che.md).
 
 ## Thực hiện truy cập vào vStorage thông qua IAM User Account
 

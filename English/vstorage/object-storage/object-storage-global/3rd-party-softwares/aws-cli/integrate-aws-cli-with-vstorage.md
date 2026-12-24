@@ -93,7 +93,7 @@ Enter information:
 
 * **AWS Access Key ID:** You can create it on vIAM, see [Working with S3 Keys](../../access-management/working-with-s3-keys.md).
 * **AWS Secret Access Key:** You can create it on vIAM, see [Working with S3 Keys](../../access-management/working-with-s3-keys.md).
-* **Default region name:** `Global`
+* **Default region name:** `vn-south-1`
 * **Default output format:** `json`
 
 <figure><img src="../../../../../.gitbook/assets/image (593).png" alt=""><figcaption></figcaption></figure>

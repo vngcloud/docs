@@ -46,7 +46,13 @@ To initialize a policy used to access vStorage resources, follow the steps below
       1. **Allow permissions** : allow access according to the selected action.
       2. **Deny permissions** : deny access according to the selected action.
    2. Select <mark style="background-color:blue;">**All vstorage-global actions**</mark> if you want to create a policy that has the right to perform all actions on vStorage. Or you can select some specific actions that you want to authorize for the Service Account.
-8. Select **Resources** : select **All resources.**
+8. Select **Resources**:
+   1. Select **All resources** to apply the selected permissions to all resources in your account.
+   2. Select **Specify resources** to choose specific projects, buckets and objects. For each type of resource, you can:
+      1. **Enter \*** to select all resources.
+      2. **Enter the project ID, bucket name or object name** to select exactly that project, bucket or object.
+      3. **Enter a prefix** to select the projects, buckets or objects that start with that prefix.
+   3. Select **Any** to allow access to all projects, buckets and objects in your account.
 9.  Select **Request conditions:** enter special conditions for the policy if any.
 
     <figure><img src="../../../../.gitbook/assets/Screenshot-4.png" alt=""><figcaption></figcaption></figure>
@@ -68,7 +74,9 @@ Once you have created the desired Service Account and Policy, you will need to l
 
 ## Assign permissions to work with buckets/objects <a href="#bucket-object-permissions" id="bucket-object-permissions"></a>
 
-In the Global Region, permissions on buckets and objects are also granted through **IAM Policy**: in the policy of the product **vstorage-global** described above, select the bucket and object actions you want to allow. Bucket Policy does not accept IAM User Accounts or Service Accounts as principals; see [Limitation](limitation.md).
+In the Global Region, permissions on buckets and objects are also granted through **IAM Policy**: in the policy of the product **vstorage-global** described above, select the bucket and object actions you want to allow, and specify the buckets and objects under **Resources**. Bucket Policy does not accept IAM User Accounts or Service Accounts as principals; see [Limitation](limitation.md).
+
+To use the S3 API or 3rd party software with the permissions of a Service Account, attach an S3 key to it as described in [Assign permissions to an S3 key](working-with-s3-keys.md#attach-s3-key).
 
 ***
 

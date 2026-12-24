@@ -62,7 +62,7 @@ curl -X PUT '<pre-signed-url>' -H 'Content-Type: image/png' --data-binary @photo
 * Type: AWS Signature
 * Access Key: created on vIAM, see [Working with S3 Keys](access-management/working-with-s3-keys.md).
 * Secret Key: created on vIAM, see [Working with S3 Keys](access-management/working-with-s3-keys.md).
-* Region: Global
+* Region: `vn-south-1`
 * Endpoint: [https://s3.vn-south-1.greennode.ai](https://s3.vn-south-1.greennode.ai/)
 
 For example:

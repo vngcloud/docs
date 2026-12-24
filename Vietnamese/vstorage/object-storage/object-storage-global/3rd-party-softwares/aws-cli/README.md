@@ -21,7 +21,7 @@ Tài liệu chính thức: [AWS CLI](https://aws.amazon.com/cli/).
 * Có project vStorage tại **Global**.
 * S3 endpoint:\
   `https://s3.vn-south-1.greennode.ai`
-* S3 Access Key và Secret Key của project ([tham khảo mục tạo S3 key](../../bat-dau-voi-object-storage/buoc-2-khoi-tao-s3-key.md)).
+* S3 Access Key và Secret Key của project ([tham khảo mục tạo S3 key](../../bat-dau-voi-object-storage/buoc-4-khoi-tao-s3-key.md)).
 * Cài đặt AWS CLI trên máy ([tham khảo hướng dẫn cài đặt aws-cli](./#tong-quan)).
 
 ***
