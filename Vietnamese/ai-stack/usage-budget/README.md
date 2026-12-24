@@ -10,7 +10,7 @@
 
 | Trang | Mô tả | Quyền truy cập |
 |---|---|---|
-| **Usage & Cost** | Dashboard xem request, lỗi, token và chi phí theo agent, API key, provider, model — kèm bộ lọc và range thời gian dùng chung cho cả 2 tab | Root, Admin, Viewer (full org data); Member (data của mình) |
+| **Usage & Cost** | Dashboard xem request, lỗi, token và chi phí theo agent, API key, provider, model — kèm bộ lọc và range thời gian dùng chung cho cả 2 tab | Root, Admin, Viewer, Member |
 | **Budget & Alerts** | Đặt hạn mức ngân sách tháng (VND) và cấu hình cảnh báo tự động khi chi phí tiếp cận giới hạn | Chỉ Root |
 
 ---

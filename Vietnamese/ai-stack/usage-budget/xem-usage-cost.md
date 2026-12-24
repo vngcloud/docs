@@ -6,8 +6,7 @@
 
 ## Điều kiện cần
 
-- Đã đăng nhập với role **Root**, **Admin** hoặc **Viewer** để xem toàn bộ data của org
-- Hoặc role **Member** để xem data của agent và API key do mình tạo
+- Đã đăng nhập với role **Root**, **Admin**, **Viewer** hoặc **Member**
 
 ---
 
@@ -224,7 +223,6 @@ Mọi số tiền là VND số nguyên, cộng trên số gốc và chỉ làm t
 | **Root** | Toàn bộ data của org (mọi agent, provider, model, MaaS/Runtime) + truy cập **Budget & Alerts** |
 | **Admin** | Toàn bộ data của org; không truy cập **Budget & Alerts** |
 | **Viewer** | Toàn bộ data của org; không truy cập **Budget & Alerts** |
-| **Member** | Chỉ agent và API key do mình tạo; dòng **No agent** chỉ đếm request không qua agent bằng key của mình; thẻ **Budget used** ghi "Not applicable to your role" |
 
 ---
 
