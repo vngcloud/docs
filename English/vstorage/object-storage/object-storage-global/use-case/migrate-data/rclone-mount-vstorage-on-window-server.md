@@ -16,7 +16,7 @@ type = s3
 provider = Other
 access_key_id = <<Get it from vIAM>>
 secret_access_key = <<Get it from vIAM>>
-endpoint = https://VSTORAGE_GLOBAL_ENDPOINT
+endpoint = https://s3.vn-south-1.greennode.ai
 ```
 
 ## 3. Perform mount <a href="#id-3.-thuc-hien-mount" id="id-3.-thuc-hien-mount"></a>

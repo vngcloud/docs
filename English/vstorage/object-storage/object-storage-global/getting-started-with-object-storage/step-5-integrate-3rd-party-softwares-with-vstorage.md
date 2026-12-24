@@ -13,7 +13,7 @@ To integrate the S3 Browser tool with vStorage, you can follow the instructions 
 
 * **Display name:** Display name of the account. Example: Demo\_Global
 * **Account type**: Select **S3 Compatible Storage.**
-* **REST Endpoint**: Path to vstorage, for Region Global the path is VSTORAGE_GLOBAL_ENDPOINT
+* **REST Endpoint**: Path to vstorage, for Region Global the path is s3.vn-south-1.greennode.ai
 * **Access Key ID & Secret Access Key:** This is the S3 key pair you generated in step 2 earlier.
 
 4. Select the **Use Secure transfer (SSL/TLS)** option because vStorage only supports encrypted transmission channels (HTTPS, port 443) to ensure data security, vStorage currently does not support unencrypted transmission channels (HTTP, port 80).

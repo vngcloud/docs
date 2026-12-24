@@ -6,7 +6,7 @@ AWS CLI is a command-line tool for working with S3-compatible object storage.
 
 Use it with **vStorage (Global)** by pointing commands to this S3 endpoint:
 
-`https://VSTORAGE_GLOBAL_ENDPOINT`
+`https://s3.vn-south-1.greennode.ai`
 
 Use AWS CLI when you need to:
 
@@ -19,7 +19,7 @@ Official AWS CLI docs: [AWS CLI](https://aws.amazon.com/cli).
 ### What you need before starting
 
 * A vStorage project in **Global**.
-* The S3 endpoint (for `--endpoint-url`): `https://VSTORAGE_GLOBAL_ENDPOINT`
+* The S3 endpoint (for `--endpoint-url`): `https://s3.vn-south-1.greennode.ai`
 * An S3 Access Key + Secret Key for that project. See [Create a S3 key](../../getting-started-with-object-storage/step-4-create-a-s3-key.md).
 * AWS CLI installed on your machine. See [install aws-cli](integrate-aws-cli-with-vstorage.md).
 
@@ -29,7 +29,7 @@ Run a simple `list buckets` command after configuration:
 
 ```bash
 aws s3 ls \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT \
+  --endpoint-url https://s3.vn-south-1.greennode.ai \
   --profile global-prod
 ```
 

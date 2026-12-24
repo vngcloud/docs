@@ -17,11 +17,7 @@ Some screenshots in this section were taken in other vStorage regions. The Globa
 
 ## **Region information** <a href="#farm" id="farm"></a>
 
-<table data-full-width="true"><thead><tr><th>Region</th><th>Region ID</th><th>vStorage endpoint</th><th>Description</th></tr></thead><tbody><tr><td>Global</td><td>8b1e9c9b-7123-54a5-ua8f-2d67d71c9000</td><td>https://VSTORAGE_GLOBAL_ENDPOINT</td><td>Multi-zone region with one single endpoint for all zones.</td></tr></tbody></table>
-
-{% hint style="info" %}
-`VSTORAGE_GLOBAL_ENDPOINT` in this documentation stands for the S3 endpoint of the Global Region. Replace it with the `host_base` value shown in the **Connection information** tab of your project on vStorage Portal.
-{% endhint %}
+<table data-full-width="true"><thead><tr><th>Region</th><th>Region ID</th><th>vStorage endpoint</th><th>Description</th></tr></thead><tbody><tr><td>Global</td><td>8b1e9c9b-7123-54a5-ua8f-2d67d71c9000</td><td>https://s3.vn-south-1.greennode.ai</td><td>Multi-zone region with one single endpoint for all zones.</td></tr></tbody></table>
 
 ***
 

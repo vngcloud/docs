@@ -20,7 +20,7 @@ type = s3
 provider = Other
 access_key_id = <<Lấy thông tin từ vIAM>>
 secret_access_key = <<Lấy thông tin từ vIAM>>
-endpoint = https://VSTORAGE_GLOBAL_ENDPOINT
+endpoint = https://s3.vn-south-1.greennode.ai
 ```
 
 ## 3. Thực hiện mount

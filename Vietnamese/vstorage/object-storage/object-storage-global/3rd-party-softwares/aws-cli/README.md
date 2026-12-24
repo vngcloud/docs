@@ -4,7 +4,7 @@
 
 **AWS CLI** là công cụ dòng lệnh dùng để làm việc với object storage tương thích S3.
 
-Bạn có thể sử dụng AWS CLI với **vStorage (Global)** bằng cách trỏ endpoint về: https://VSTORAGE_GLOBAL_ENDPOINT
+Bạn có thể sử dụng AWS CLI với **vStorage (Global)** bằng cách trỏ endpoint về: https://s3.vn-south-1.greennode.ai
 
 Sử dụng AWS CLI khi bạn cần:
 
@@ -20,7 +20,7 @@ Tài liệu chính thức: [AWS CLI](https://aws.amazon.com/cli/).
 
 * Có project vStorage tại **Global**.
 * S3 endpoint:\
-  `https://VSTORAGE_GLOBAL_ENDPOINT`
+  `https://s3.vn-south-1.greennode.ai`
 * S3 Access Key và Secret Key của project ([tham khảo mục tạo S3 key](../../bat-dau-voi-object-storage/buoc-2-khoi-tao-s3-key.md)).
 * Cài đặt AWS CLI trên máy ([tham khảo hướng dẫn cài đặt aws-cli](./#tong-quan)).
 
@@ -32,7 +32,7 @@ Sau khi cấu hình xong, chạy lệnh sau để kiểm tra:
 
 ```
 aws s3 ls \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT \
+  --endpoint-url https://s3.vn-south-1.greennode.ai \
   --profile global-prod
 ```
 

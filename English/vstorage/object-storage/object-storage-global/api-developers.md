@@ -25,12 +25,12 @@ Follow the steps below to work with vStorage via Service Account
 
 ## vStorage API - Differences in the Global Region <a href="#global-api" id="global-api"></a>
 
-In the examples below, replace `VSTORAGE_GLOBAL_API_HOST` with the vStorage API host of the Global Region.
+The vStorage API host of the Global Region is `api.vstorage.greennode.ai`.
 
 ### List zones <a href="#zones" id="zones"></a>
 
 ```bash
-curl 'https://VSTORAGE_GLOBAL_API_HOST/api/v1/zones' \
+curl 'https://api.vstorage.greennode.ai/api/v1/zones' \
   -H 'Authorization: Bearer <access_token>'
 ```
 
@@ -47,7 +47,7 @@ Use `POST /api/v1/users/sts_credentials`. See [Temporary credentials](access-man
 `contentType` is required when you call `POST /api/v1/projects/{project_id}/buckets/{bucket}/objects/{object}/upload_tempurls`. It is part of the signature, so the upload request must send exactly the same `Content-Type` header:
 
 ```bash
-curl -X POST 'https://VSTORAGE_GLOBAL_API_HOST/api/v1/projects/<project-id>/buckets/<bucket-name>/objects/photo.png/upload_tempurls' \
+curl -X POST 'https://api.vstorage.greennode.ai/api/v1/projects/<project-id>/buckets/<bucket-name>/objects/photo.png/upload_tempurls' \
   -H 'Authorization: Bearer <access_token>' \
   -H 'Content-Type: application/json' \
   -d '{"timeExpire": 3600, "contentType": "image/png"}'
@@ -63,7 +63,7 @@ curl -X PUT '<pre-signed-url>' -H 'Content-Type: image/png' --data-binary @photo
 * Access Key: created on vIAM, see [Working with S3 Keys](access-management/working-with-s3-keys.md).
 * Secret Key: created on vIAM, see [Working with S3 Keys](access-management/working-with-s3-keys.md).
 * Region: Global
-* Endpoint: [https://VSTORAGE_GLOBAL_ENDPOINT](https://VSTORAGE_GLOBAL_ENDPOINT/)
+* Endpoint: [https://s3.vn-south-1.greennode.ai](https://s3.vn-south-1.greennode.ai/)
 
 For example:
 
@@ -82,11 +82,11 @@ These APIs allow you to manage buckets.
 *   **Create Bucket** : Create a new bucket.
 
     * Path: `PUT /<bucket-name>`
-    * For example: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket`
+    * For example: `PUT https://s3.vn-south-1.greennode.ai/demobucket`
     * Or Curl via command:
 
     ```
-    curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket' \
+    curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket' \
     --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
     --header 'X-Amz-Date: 20240829T041014Z' \
     --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -94,44 +94,44 @@ These APIs allow you to manage buckets.
 *   **List Buckets** : List all buckets belonging to the user.
 
     * Path: `GET /`
-    * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/`
+    * For example: `GET https://s3.vn-south-1.greennode.ai/`
     * Or Curl via command:
 
     ```
-    curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/' \
+    curl --location 'https://s3.vn-south-1.greennode.ai/' \
     --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
     --header 'X-Amz-Date: 20240829T041050Z' \
     --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
     ```
 * **Delete Bucket** : Delete a bucket (only if the bucket is empty).
   * Path: `DELETE /<bucket-name>`
-  * For example: `DELETE https://VSTORAGE_GLOBAL_ENDPOINT/demobucket`
+  * For example: `DELETE https://s3.vn-south-1.greennode.ai/demobucket`
   *   Or Curl via command:
 
       ```
-      curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket' \
+      curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041239Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **GET Bucket (List Objects)** : List objects in a bucket.
   * Path: `GET /<bucket-name>`
-  * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket`
+  * For example: `GET https://s3.vn-south-1.greennode.ai/demobucket`
   *   Or Curl via command:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041313Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **HEAD Bucket** : Check for existence and access to bucket.
   * Path: `HEAD /<bucket-name>`
-  * For example: `HEAD https://VSTORAGE_GLOBAL_ENDPOINT/demobucket`
+  * For example: `HEAD https://s3.vn-south-1.greennode.ai/demobucket`
   *   Or Curl via command:
 
       ```
-      curl --location --head 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket' \
+      curl --location --head 'https://s3.vn-south-1.greennode.ai/demobucket' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041336Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -143,22 +143,22 @@ Manage access rights for buckets and objects.
 
 * **GET Bucket ACL** : Get the bucket's access control list (ACL).
   * Path: `GET /<bucket-name>?acl`
-  * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?acl`
+  * For example: `GET https://s3.vn-south-1.greennode.ai/demobucket?acl`
   *   Or Curl via command:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?acl=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket?acl=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041447Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **PUT Bucket ACL** : Set ACL for bucket.
   * Path: `PUT /<bucket-name>?acl`
-  * For example: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?acl`
+  * For example: `PUT https://s3.vn-south-1.greennode.ai/demobucket?acl`
   *   Or Curl via command:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?acl=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket?acl=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T043655Z' \
@@ -188,22 +188,22 @@ Manage access rights for buckets and objects.
       ```
 * **GET Object ACL** : Get the ACL of an object.
   * Path: `GET /<bucket-name>/<object-key>?acl`
-  * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/videoplayback.mp4?acl`
+  * For example: `GET https://s3.vn-south-1.greennode.ai/demobucket/videoplayback.mp4?acl`
   *   Or Curl via command:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/videoplayback.mp4?acl=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket/videoplayback.mp4?acl=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041603Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **PUT Bucket Make Public:** Set up a Public Bucket
   * Path: `GET /<bucket-name>/?publicAccessBlock`
-  * For example: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/?publicAccessBlock`
+  * For example: `PUT https://s3.vn-south-1.greennode.ai/demobucket01/?publicAccessBlock`
   *   Or Curl via command:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/?publicAccessBlock=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket01/?publicAccessBlock=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T063152Z' \
@@ -217,11 +217,11 @@ Manage access rights for buckets and objects.
       ```
 * **GET Bucket Make Public:** Get public or private bucket information.
   * Path: `GET /<bucket-name>/?publicAccessBlock`
-  * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/?publicAccessBlock`
+  * For example: `GET https://s3.vn-south-1.greennode.ai/demobucket01/?publicAccessBlock`
   *   Or Curl via command:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/?publicAccessBlock=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket01/?publicAccessBlock=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T063914Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -233,11 +233,11 @@ Manage versions of objects in buckets.
 
 * **PUT Bucket Versioning** : Enable or disable versioning for the bucket.
   * Path: `PUT /<bucket-name>?versioning`
-  * For example: `PUThttps://VSTORAGE_GLOBAL_ENDPOINT/demobucket?versioning`
+  * For example: `PUT https://s3.vn-south-1.greennode.ai/demobucket?versioning`
   *   Or Curl via command:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?versioning=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket?versioning=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T041647Z' \
@@ -248,22 +248,22 @@ Manage versions of objects in buckets.
       ```
 * **GET Bucket Versioning** : Check the bucket versioning status.
   * Path: `GET /<bucket-name>?versioning`
-  * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?versioning`
+  * For example: `GET https://s3.vn-south-1.greennode.ai/demobucket?versioning`
   *   Or Curl via command:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?versioning=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket?versioning=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041708Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **GET Object Versions** : List versions of objects in the bucket.
   * Path: `GET /<bucket-name>?versions`
-  * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/?versions`
+  * For example: `GET https://s3.vn-south-1.greennode.ai/demobucket/?versions`
   *   Or Curl via command:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/?versions=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket/?versions=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041846Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -275,11 +275,11 @@ Lifecycle management for buckets and objects:
 
 * **PUT Bucket Lifecycle** : Initializes lifecycle expiration for a bucket.
   * Path: `PUT /<bucket-name>?lifecycle`
-  * For example: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle`
+  * For example: `PUT https://s3.vn-south-1.greennode.ai/demobucket?lifecycle`
   *   Or Curl via command:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket?lifecycle=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T042040Z' \
@@ -299,22 +299,22 @@ Lifecycle management for buckets and objects:
       ```
 * **GET Bucket Lifecycle** : Get bucket lifecycle rule information.
   * Path: `GET /<bucket-name>?lifecycle`
-  * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle`
+  * For example: `GET https://s3.vn-south-1.greennode.ai/demobucket?lifecycle`
   *   Or Curl via command:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket?lifecycle=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042134Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **DELETE Bucket Lifecycle** : Deletes the lifecycle rules set for the bucket.
   * Path: `DELETE /<bucket-name>?lifecycle`
-  * For example: `DELETE https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle`
+  * For example: `DELETE https://s3.vn-south-1.greennode.ai/demobucket?lifecycle`
   *   Or Curl via command:
 
       ```
-      curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle=null' \
+      curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket?lifecycle=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042209Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -326,11 +326,11 @@ Manage access and use S3 as a static website hosting service.
 
 * **PUT Bucket Website** : Set up the bucket as a static website.
   * Path: `PUT /<bucket-name>?cors`
-  * For example: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors`
+  * For example: `PUT https://s3.vn-south-1.greennode.ai/demobucket?cors`
   *   Or Curl via command:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket?cors=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T042330Z' \
@@ -351,22 +351,22 @@ Manage access and use S3 as a static website hosting service.
       ```
 * **GET Bucket Website** : Get the bucket's website configuration.
   * Path: `GET /<bucket-name>?cors`
-  * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors`
+  * For example: `GET https://s3.vn-south-1.greennode.ai/demobucket?cors`
   *   Or Curl via command:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket?cors=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042406Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **DELETE Bucket Website** : Deletes the bucket's website configuration.
   * Path: `DELETE /<bucket-name>?website`
-  * For example: `DELETE https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors`
+  * For example: `DELETE https://s3.vn-south-1.greennode.ai/demobucket?cors`
   *   Or Curl via command:
 
       ```
-      curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors=null' \
+      curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket?cors=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042453Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -386,11 +386,11 @@ Set Object Locked via API.
 
 * **Update Object Locked Configuration:** Used to upload objects into a bucket.
   * Path: `PUT /<bucket-name>?object-lock`
-  * For example: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demoobjectlocked?object-lock`
+  * For example: `PUT https://s3.vn-south-1.greennode.ai/demoobjectlocked?object-lock`
   *   Or Curl via command:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demoobjectlocked?object-lock=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demoobjectlocked?object-lock=null' \
       --header 'Content-MD5: frQ6AD8WUb/ZlO+2+AKIlw==' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T085503Z' \
@@ -414,11 +414,11 @@ These are the basic APIs for manipulating objects (files) in S3.
 
 * **PUT Object** : Used to upload objects into a bucket.
   * Path: `PUT /<bucket-name>/<object-key>`
-  * For example: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt`
+  * For example: `PUT https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt`
   *   Or Curl via command:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt' \
       --header 'Content-MD5: h6xLdLBQrPaV94Ve6q8WPQ==' \
       --header 'Content-Type: text/plain' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
@@ -428,22 +428,22 @@ These are the basic APIs for manipulating objects (files) in S3.
       ```
 * **GET Object** : Get an object from S3.
   * Path: `GET /<bucket-name>/<object-key>`
-  * For example: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt`
+  * For example: `GET https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt`
   *   Or Curl via command:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042558Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **DELETE Object** : Delete an object from S3.
   * Path: `DELETE /<bucket-name>/<object-key>`
-  * For example: `DELETE https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt`
+  * For example: `DELETE https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt`
   *   Or Curl via command:
 
       ```
-      curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt' \
+      curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt' \
       --header 'x-amz-bypass-governance-retention: true' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042811Z' \
@@ -455,7 +455,7 @@ These are the basic APIs for manipulating objects (files) in S3.
 * To delete a version object, you need to add the versionId param to this API. For example, to delete the test.txt object with version-id = "z3-o0S5HEC6-XsjEjuHoRwoE-F6X1IF", you can curl the following command:
 
 ```
-curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/test.txt?versionId=z3-o0S5HEC6-XsjEjuHoRwoE-F6X1IF' \
+curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket/test.txt?versionId=z3-o0S5HEC6-XsjEjuHoRwoE-F6X1IF' \
 --header 'x-amz-bypass-governance-retention: true' \
 --header 'versionId: z3-o0S5HEC6-XsjEjuHoRwoE-F6X1IF' \
 --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
@@ -465,22 +465,22 @@ curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/te
 
 * **HEAD Object** : Query object metadata without downloading content.
   * Path: `HEAD /<bucket-name>/<object-key>`
-  * For example: `HEAD https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt`
+  * For example: `HEAD https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt`
   *   Or Curl via command:
 
       ```
-      curl --location --head 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt' \
+      curl --location --head 'https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042639Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **COPY Object** : Copy an object from one S3 location to another.
   * Request: `PUT /<destination-bucket>/<destination-object-key>` with the `x-amz-copy-source` header.
-  * For example: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/demoobject.txt`
+  * For example: `PUT https://s3.vn-south-1.greennode.ai/demobucket01/demoobject.txt`
   * Or Curl via command:
 
 ```
-curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/demoobject.txt' \
+curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket01/demoobject.txt' \
 --header 'x-amz-copy-source: /demobucket/demoobject.txt' \
 --header 'x-amz-object-lock-legal-hold: OFF' \
 --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \

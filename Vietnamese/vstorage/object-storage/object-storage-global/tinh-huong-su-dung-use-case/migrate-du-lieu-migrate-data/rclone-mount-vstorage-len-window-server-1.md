@@ -23,7 +23,7 @@ region = ap-southeast-1
 ```
 rclone config
 provider = Other
-endpoint = https://VSTORAGE_GLOBAL_ENDPOINT
+endpoint = https://s3.vn-south-1.greennode.ai
 force_path_style = true
 ```
 

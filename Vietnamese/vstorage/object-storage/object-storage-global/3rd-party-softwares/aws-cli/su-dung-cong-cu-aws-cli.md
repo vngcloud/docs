@@ -8,7 +8,7 @@
 aws s3api create-bucket \
   --bucket demoawscli-bucket \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 #### 2. Tải lên tệp tin
@@ -18,7 +18,7 @@ Ví dụ 1:
 ```bash
 aws s3 cp ./local-file.txt s3://demoawscli-bucket/file.txt \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 Ví dụ 2:
@@ -33,7 +33,7 @@ aws s3api put-object \
   --content-encoding "gzip" \
   --acl public-read \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 #### 3. Tải xuống object
@@ -41,7 +41,7 @@ aws s3api put-object \
 ```bash
 aws s3 cp s3://demoawscli-bucket/file.txt ./downloaded.txt \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 #### 4. Liệt kê object trong bucket
@@ -50,7 +50,7 @@ aws s3 cp s3://demoawscli-bucket/file.txt ./downloaded.txt \
 aws s3 ls s3://demoawscli-bucket/ \
   --recursive \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 #### 5. Xoá object
@@ -58,7 +58,7 @@ aws s3 ls s3://demoawscli-bucket/ \
 ```bash
 aws s3 rm s3://demoawscli-bucket/file.txt \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 ## **Một số use case nâng cao**
@@ -69,7 +69,7 @@ aws s3 rm s3://demoawscli-bucket/file.txt \
 aws s3 cp ./my-folder/ s3://demoawscli-bucket/my-folder/ \
   --recursive \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 #### Đồng bộ thư mục từ local tới object storage:
@@ -77,7 +77,7 @@ aws s3 cp ./my-folder/ s3://demoawscli-bucket/my-folder/ \
 ```bash
 aws s3 sync ./local-folder/ s3://demoawscli-bucket/backup/ \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 #### Lấy thông tin metadata của object
@@ -87,7 +87,7 @@ aws s3api head-object \
   --bucket demoawscli-bucket \
   --key my-folder/randomfile_1.txt \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 #### Tạo URL truy cập tạm thời (presigned URL)
@@ -96,7 +96,7 @@ aws s3api head-object \
 aws s3 presign s3://demoawscli-bucket/my-folder/randomfile_1.txt \
   --expires-in 3600 \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 #### Bật versioning cho bucket
@@ -106,7 +106,7 @@ aws s3api put-bucket-versioning \
   --bucket demoawscli-bucket \
   --versioning-configuration Status=Enabled \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 #### Gán bucket policy
@@ -116,7 +116,7 @@ aws s3api put-bucket-policy \
   --bucket demoawscli-bucket \
   --policy file://bucket-policy.json \
   --profile global-prod \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT
+  --endpoint-url https://s3.vn-south-1.greennode.ai
 ```
 
 > Bạn cần tạo file `bucket-policy.json` phù hợp trước. Chi tiết tham khảo thêm tại [đây](../../cac-tinh-nang-cua-object-storage/lam-viec-voi-bucket/lam-viec-voi-bucket-thong-qua-vstorage-portal/su-dung-tinh-nang-bucket-policy.md).

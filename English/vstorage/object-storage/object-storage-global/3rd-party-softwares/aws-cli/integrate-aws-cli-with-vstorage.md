@@ -102,7 +102,7 @@ Enter information:
 
 ```bash
 # 1. Get a list of all buckets in the project
-aws s3 ls --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT --profile global-prod
+aws s3 ls --endpoint-url https://s3.vn-south-1.greennode.ai --profile global-prod
 ```
 
 For more details, please refer to [https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).

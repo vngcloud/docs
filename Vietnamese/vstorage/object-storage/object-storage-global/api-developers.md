@@ -25,12 +25,12 @@ Thực hiện theo các bước bên dưới làm việc với vStorage thông q
 
 ## vStorage API - Các điểm khác biệt tại Region Global <a href="#global-api" id="global-api"></a>
 
-Trong các ví dụ bên dưới, hãy thay `VSTORAGE_GLOBAL_API_HOST` bằng host vStorage API của Region Global.
+Host vStorage API của Region Global là `api.vstorage.greennode.ai`.
 
 ### Lấy danh sách zone <a href="#zones" id="zones"></a>
 
 ```bash
-curl 'https://VSTORAGE_GLOBAL_API_HOST/api/v1/zones' \
+curl 'https://api.vstorage.greennode.ai/api/v1/zones' \
   -H 'Authorization: Bearer <access_token>'
 ```
 
@@ -47,7 +47,7 @@ Sử dụng `POST /api/v1/users/sts_credentials`. Xem tại [Temporary credentia
 `contentType` là tham số bắt buộc khi gọi `POST /api/v1/projects/{project_id}/buckets/{bucket}/objects/{object}/upload_tempurls`. Giá trị này nằm trong chữ ký, vì vậy request tải lên phải gửi header `Content-Type` giống hệt:
 
 ```bash
-curl -X POST 'https://VSTORAGE_GLOBAL_API_HOST/api/v1/projects/<project-id>/buckets/<bucket-name>/objects/photo.png/upload_tempurls' \
+curl -X POST 'https://api.vstorage.greennode.ai/api/v1/projects/<project-id>/buckets/<bucket-name>/objects/photo.png/upload_tempurls' \
   -H 'Authorization: Bearer <access_token>' \
   -H 'Content-Type: application/json' \
   -d '{"timeExpire": 3600, "contentType": "image/png"}'
@@ -63,7 +63,7 @@ curl -X PUT '<pre-signed-url>' -H 'Content-Type: image/png' --data-binary @photo
 * Access Key: khởi tạo trên vIAM, xem tại [Làm việc với S3 Keys](quan-ly-truy-cap/lam-viec-voi-s3-keys.md).
 * Secret Key: khởi tạo trên vIAM, xem tại [Làm việc với S3 Keys](quan-ly-truy-cap/lam-viec-voi-s3-keys.md).
 * Region: Global
-* Endpoint: https://VSTORAGE_GLOBAL_ENDPOINT
+* Endpoint: https://s3.vn-south-1.greennode.ai
 
 Ví dụ:
 
@@ -82,11 +82,11 @@ Những API này cho phép bạn quản lý các bucket
 *   **Create Bucket**: Tạo một bucket mới.
 
     * Đường dẫn: `PUT /<bucket-name>`
-    * Ví dụ: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket`
+    * Ví dụ: `PUT https://s3.vn-south-1.greennode.ai/demobucket`
     * Hoặc Curl qua lệnh:
 
     ```
-    curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket' \
+    curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket' \
     --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
     --header 'X-Amz-Date: 20240829T041014Z' \
     --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -94,44 +94,44 @@ Những API này cho phép bạn quản lý các bucket
 *   **List Buckets**: Liệt kê tất cả các bucket thuộc về người dùng.
 
     * Đường dẫn: `GET /`
-    * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/`
+    * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/`
     * Hoặc Curl qua lệnh:
 
     ```
-    curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/' \
+    curl --location 'https://s3.vn-south-1.greennode.ai/' \
     --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
     --header 'X-Amz-Date: 20240829T041050Z' \
     --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
     ```
 * **Delete Bucket**: Xóa một bucket (chỉ khi bucket rỗng).
   * Đường dẫn: `DELETE /<bucket-name>`
-  * Ví dụ: `DELETE https://VSTORAGE_GLOBAL_ENDPOINT/demobucket`
+  * Ví dụ: `DELETE https://s3.vn-south-1.greennode.ai/demobucket`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket' \
+      curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041239Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **GET Bucket (List Objects)**: Liệt kê các đối tượng trong một bucket.
   * Đường dẫn: `GET /<bucket-name>`
-  * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket`
+  * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/demobucket`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041313Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **HEAD Bucket**: Kiểm tra sự tồn tại và quyền truy cập vào bucket.
   * Đường dẫn: `HEAD /<bucket-name>`
-  * Ví dụ: `HEAD https://VSTORAGE_GLOBAL_ENDPOINT/demobucket`
+  * Ví dụ: `HEAD https://s3.vn-south-1.greennode.ai/demobucket`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --head 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket' \
+      curl --location --head 'https://s3.vn-south-1.greennode.ai/demobucket' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041336Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -143,22 +143,22 @@ Quản lý quyền truy cập cho các bucket và đối tượng.
 
 * **GET Bucket ACL**: Lấy danh sách quyền kiểm soát truy cập (ACL) của bucket.
   * Đường dẫn: `GET /<bucket-name>?acl`
-  * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?acl`
+  * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/demobucket?acl`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?acl=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket?acl=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041447Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **PUT Bucket ACL**: Thiết lập ACL cho bucket.
   * Đường dẫn: `PUT /<bucket-name>?acl`
-  * Ví dụ: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?acl`
+  * Ví dụ: `PUT https://s3.vn-south-1.greennode.ai/demobucket?acl`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?acl=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket?acl=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T043655Z' \
@@ -188,22 +188,22 @@ Quản lý quyền truy cập cho các bucket và đối tượng.
       ```
 * **GET Object ACL**: Lấy ACL của một đối tượng.
   * Đường dẫn: `GET /<bucket-name>/<object-key>?acl`
-  * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/videoplayback.mp4?acl`
+  * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/demobucket/videoplayback.mp4?acl`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/videoplayback.mp4?acl=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket/videoplayback.mp4?acl=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041603Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **PUT Bucket Make Public:** Thiết lập Bucket Public
   * Đường dẫn: `GET /<bucket-name>/?publicAccessBlock`
-  * Ví dụ: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/?publicAccessBlock`
+  * Ví dụ: `PUT https://s3.vn-south-1.greennode.ai/demobucket01/?publicAccessBlock`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/?publicAccessBlock=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket01/?publicAccessBlock=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T063152Z' \
@@ -217,11 +217,11 @@ Quản lý quyền truy cập cho các bucket và đối tượng.
       ```
 * **GET Bucket Make Public:** Lấy thông tin bucket public hay private.
   * Đường dẫn: `GET /<bucket-name>/?publicAccessBlock`
-  * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/?publicAccessBlock`
+  * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/demobucket01/?publicAccessBlock`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/?publicAccessBlock=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket01/?publicAccessBlock=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T063914Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -233,11 +233,11 @@ Quản lý phiên bản của đối tượng trong bucket.
 
 * **PUT Bucket Versioning**: Bật hoặc tắt tính năng quản lý phiên bản cho bucket.
   * Đường dẫn: `PUT /<bucket-name>?versioning`
-  * Ví dụ: `PUThttps://VSTORAGE_GLOBAL_ENDPOINT/demobucket?versioning`
+  * Ví dụ: `PUT https://s3.vn-south-1.greennode.ai/demobucket?versioning`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?versioning=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket?versioning=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T041647Z' \
@@ -248,22 +248,22 @@ Quản lý phiên bản của đối tượng trong bucket.
       ```
 * **GET Bucket Versioning**: Kiểm tra trạng thái quản lý phiên bản của bucket.
   * Đường dẫn: `GET /<bucket-name>?versioning`
-  * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?versioning`
+  * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/demobucket?versioning`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?versioning=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket?versioning=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041708Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **GET Object Versions**: Liệt kê các phiên bản của các đối tượng trong bucket.
   * Đường dẫn: `GET /<bucket-name>?versions`
-  * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/?versions`
+  * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/demobucket/?versions`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/?versions=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket/?versions=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T041846Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -275,11 +275,11 @@ Quản lý vòng đời cho bucket và đối tượng:
 
 * **PUT Bucket Lifecycle**: Khởi tạo lifecycle expiration cho một bucket.
   * Đường dẫn: `PUT /<bucket-name>?lifecycle`
-  * Ví dụ: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle`
+  * Ví dụ: `PUT https://s3.vn-south-1.greennode.ai/demobucket?lifecycle`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket?lifecycle=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T042040Z' \
@@ -299,22 +299,22 @@ Quản lý vòng đời cho bucket và đối tượng:
       ```
 * **GET Bucket Lifecycle**: Lấy thông tin quy tắc vòng đời của bucket.
   * Đường dẫn: `GET /<bucket-name>?lifecycle`
-  * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle`
+  * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/demobucket?lifecycle`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket?lifecycle=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042134Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **DELETE Bucket Lifecycle**: Xóa các quy tắc vòng đời đã thiết lập cho bucket.
   * Đường dẫn: `DELETE /<bucket-name>?lifecycle`
-  * Ví dụ: `DELETE https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle`
+  * Ví dụ: `DELETE https://s3.vn-south-1.greennode.ai/demobucket?lifecycle`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?lifecycle=null' \
+      curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket?lifecycle=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042209Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -326,11 +326,11 @@ Quản lý truy cập và sử dụng S3 như một dịch vụ lưu trữ trang
 
 * **PUT Bucket Website**: Thiết lập bucket như một trang web tĩnh.
   * Đường dẫn: `PUT /<bucket-name>?cors`
-  * Ví dụ: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors`
+  * Ví dụ: `PUT https://s3.vn-south-1.greennode.ai/demobucket?cors`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket?cors=null' \
       --header 'Content-Type: application/xml' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T042330Z' \
@@ -351,22 +351,22 @@ Quản lý truy cập và sử dụng S3 như một dịch vụ lưu trữ trang
       ```
 * **GET Bucket Website**: Lấy cấu hình trang web của bucket.
   * Đường dẫn: `GET /<bucket-name>?cors`
-  * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors`
+  * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/demobucket?cors`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors=null' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket?cors=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042406Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **DELETE Bucket Website**: Xóa cấu hình trang web của bucket.
   * Đường dẫn: `DELETE /<bucket-name>?website`
-  * Ví dụ: `DELETE https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors`
+  * Ví dụ: `DELETE https://s3.vn-south-1.greennode.ai/demobucket?cors`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket?cors=null' \
+      curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket?cors=null' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042453Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
@@ -386,11 +386,11 @@ Thiết lập Object Locked thông qua API.
 
 * **Update Object Locked Configuration:** Được sử dụng để tải lên các đối tượng vào một bucket.
   * Đường dẫn: `PUT /<bucket-name>?object-lock`
-  * Ví dụ: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demoobjectlocked?object-lock`
+  * Ví dụ: `PUT https://s3.vn-south-1.greennode.ai/demoobjectlocked?object-lock`
   *   Hoặc Curl tạo qua lệnh:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demoobjectlocked?object-lock=null' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demoobjectlocked?object-lock=null' \
       --header 'Content-MD5: frQ6AD8WUb/ZlO+2+AKIlw==' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
       --header 'X-Amz-Date: 20240829T085503Z' \
@@ -414,11 +414,11 @@ Thiết lập Object Locked thông qua API.
 
 * **PUT Object**: Được sử dụng để tải lên các đối tượng vào một bucket.
   * Đường dẫn: `PUT /<bucket-name>/<object-key>`
-  * Ví dụ: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt`
+  * Ví dụ: `PUT https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt' \
+      curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt' \
       --header 'Content-MD5: h6xLdLBQrPaV94Ve6q8WPQ==' \
       --header 'Content-Type: text/plain' \
       --header 'X-Amz-Content-Sha256: beaead3198f7da1e70d03ab969765e0821b24fc913697e929e726aeaebf0eba3' \
@@ -428,22 +428,22 @@ Thiết lập Object Locked thông qua API.
       ```
 * **GET Object**: Lấy một đối tượng từ S3.
   * Đường dẫn: `GET /<bucket-name>/<object-key>`
-  * Ví dụ: `GET https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt`
+  * Ví dụ: `GET https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt' \
+      curl --location 'https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042558Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **DELETE Object**: Xóa một đối tượng khỏi S3.
   * Đường dẫn: `DELETE /<bucket-name>/<object-key>`
-  * Ví dụ: `DELETE https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt`
+  * Ví dụ: `DELETE https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt' \
+      curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt' \
       --header 'x-amz-bypass-governance-retention: true' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042811Z' \
@@ -455,7 +455,7 @@ Thiết lập Object Locked thông qua API.
 * Để xóa một object version, bạn cần thêm param versionId vào API này. Ví dụ, để xóa object test.txt có version-id = "z3-o0S5HEC6-XsjEjuHoRwoE-F6X1IF", bạn có thể curl theo lệnh:
 
 ```
-curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/test.txt?versionId=z3-o0S5HEC6-XsjEjuHoRwoE-F6X1IF' \
+curl --location --request DELETE 'https://s3.vn-south-1.greennode.ai/demobucket/test.txt?versionId=z3-o0S5HEC6-XsjEjuHoRwoE-F6X1IF' \
 --header 'x-amz-bypass-governance-retention: true' \
 --header 'versionId: z3-o0S5HEC6-XsjEjuHoRwoE-F6X1IF' \
 --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
@@ -465,22 +465,22 @@ curl --location --request DELETE 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/te
 
 * **HEAD Object**: Truy vấn metadata của đối tượng mà không cần tải về nội dung.
   * Đường dẫn: `HEAD /<bucket-name>/<object-key>`
-  * Ví dụ: `HEAD https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt`
+  * Ví dụ: `HEAD https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt`
   *   Hoặc Curl qua lệnh:
 
       ```
-      curl --location --head 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket/demoobject.txt' \
+      curl --location --head 'https://s3.vn-south-1.greennode.ai/demobucket/demoobject.txt' \
       --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \
       --header 'X-Amz-Date: 20240829T042639Z' \
       --header 'Authorization: AWS4-HMAC-SHA256 Credential=<ACCESS_KEY>/20240829/<REGION>/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=<SIGNATURE>'
       ```
 * **COPY Object**: Sao chép một đối tượng từ một vị trí S3 này sang một vị trí khác.
   * Request: `PUT /<destination-bucket>/<destination-object-key>` với header `x-amz-copy-source`.
-  * Ví dụ: `PUT https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/demoobject.txt`
+  * Ví dụ: `PUT https://s3.vn-south-1.greennode.ai/demobucket01/demoobject.txt`
   * Hoặc Curl qua lệnh:
 
 ```
-curl --location --request PUT 'https://VSTORAGE_GLOBAL_ENDPOINT/demobucket01/demoobject.txt' \
+curl --location --request PUT 'https://s3.vn-south-1.greennode.ai/demobucket01/demoobject.txt' \
 --header 'x-amz-copy-source: /demobucket/demoobject.txt' \
 --header 'x-amz-object-lock-legal-hold: OFF' \
 --header 'X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' \

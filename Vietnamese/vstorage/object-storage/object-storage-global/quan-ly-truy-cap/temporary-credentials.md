@@ -42,7 +42,7 @@ Temporary credentials chỉ hiển thị một lần duy nhất. vStorage không
 Lấy access token bằng Service Account theo hướng dẫn tại [Làm việc với Service Account](lam-viec-voi-service-account.md), sau đó gọi API:
 
 ```bash
-curl -X POST 'https://VSTORAGE_GLOBAL_API_HOST/api/v1/users/sts_credentials' \
+curl -X POST 'https://api.vstorage.greennode.ai/api/v1/users/sts_credentials' \
   -H 'Authorization: Bearer <access_token>' \
   -H 'Content-Type: application/json' \
   -d '{
@@ -73,7 +73,7 @@ Trường `data` trong response bao gồm:
   "secretKey": "<secret-key>",
   "sessionToken": "<session-token>",
   "expiration": "<expiration-time>",
-  "endpoint": "https://VSTORAGE_GLOBAL_ENDPOINT"
+  "endpoint": "https://s3.vn-south-1.greennode.ai"
 }
 ```
 
@@ -94,10 +94,10 @@ Sau đó làm việc với object trong prefix được cấp quyền:
 
 ```bash
 aws s3 cp ./file.txt s3://<bucket-name>/workspace-id/file.txt \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT --profile global-temp
+  --endpoint-url https://s3.vn-south-1.greennode.ai --profile global-temp
 
 aws s3 ls s3://<bucket-name>/workspace-id/ \
-  --endpoint-url https://VSTORAGE_GLOBAL_ENDPOINT --profile global-temp
+  --endpoint-url https://s3.vn-south-1.greennode.ai --profile global-temp
 ```
 
 **Rclone:** thêm session token vào `rclone.conf`:
@@ -109,7 +109,7 @@ provider = Other
 access_key_id = <access-key>
 secret_access_key = <secret-key>
 session_token = <session-token>
-endpoint = https://VSTORAGE_GLOBAL_ENDPOINT
+endpoint = https://s3.vn-south-1.greennode.ai
 ```
 
 ***
