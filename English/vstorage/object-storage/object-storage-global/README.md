@@ -1,8 +1,8 @@
 # Object storage (Global)
 
-GreenNode introduces the **Global Region** for vStorage, built on our latest-generation storage platform with a multi-zone architecture. The standout features of this region include:
+GreenNode introduces the **Global Region** for vStorage, built on our latest-generation storage platform. The standout features of this region include:
 
-* **Multi-zone architecture with smart routing**: You use one single endpoint. GeoDNS automatically routes requests to the nearest zone, and data is replicated across zones.
+* **Multi-zone architecture (Coming soon)**: The region currently has one zone, HCM (`vn-south-1`). More zones and a shared endpoint for all zones will be added later.
 * **Superior performance**: The new-generation storage platform handles workloads with many small objects and high concurrency more efficiently.
 * **Enhanced security**: The Global Region supports SSE-S3 and SSE-C encryption, and [temporary credentials](access-management/temporary-credentials.md) limited to one object prefix.
 * **Flexible packages**: We offer a variety of storage packages such as Gold and Instant Archive to suit your workloads.
@@ -17,13 +17,17 @@ Some screenshots in this section were taken in other vStorage regions. The Globa
 
 ## **Region information** <a href="#farm" id="farm"></a>
 
-<table data-full-width="true"><thead><tr><th>Region</th><th>Region ID</th><th>vStorage endpoint</th><th>Description</th></tr></thead><tbody><tr><td>Global</td><td>8b1e9c9b-7123-54a5-ua8f-2d67d71c9000</td><td>https://s3.vn-south-1.greennode.ai</td><td>Multi-zone region with one single endpoint for all zones.</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Region</th><th>Zone ID</th><th>vStorage endpoint</th><th>Description</th></tr></thead><tbody><tr><td>Global</td><td>vn-south-1</td><td>https://s3.vn-south-1.greennode.ai</td><td>Endpoint of the HCM zone.</td></tr></tbody></table>
 
 ***
 
 ## **Zone** <a href="#zone" id="zone"></a>
 
-A zone is a separate storage location within the Global Region. You choose a zone when you [create a project](getting-started-with-object-storage/step-1-create-a-project.md); it becomes the **primary zone** of that project's buckets. You always connect through the same endpoint, whichever zone you choose.
+A zone is a separate storage location within the Global Region. You choose a zone when you [create a project](getting-started-with-object-storage/step-1-create-a-project.md); it becomes the **primary zone** of that project's buckets. Each zone has its own endpoint.
+
+{% hint style="info" %}
+**Coming soon:** The Global Region currently has one zone, HCM (`vn-south-1`). Additional zones and a shared endpoint for all zones are planned.
+{% endhint %}
 
 You can see the zone of each project in the project list, and the **Primary zone** of a bucket on the bucket details page. To get the list of zones through API, see [API Developers](api-developers.md#zones).
 

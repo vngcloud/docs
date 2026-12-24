@@ -1,8 +1,8 @@
 # Object storage (Global)
 
-GreenNode giới thiệu tới bạn **Region Global** cho dịch vụ vStorage, xây dựng trên nền tảng lưu trữ thế hệ mới nhất với kiến trúc đa vùng (multi-zone). Những tính năng nổi bật tại region này bao gồm:
+GreenNode giới thiệu tới bạn **Region Global** cho dịch vụ vStorage, xây dựng trên nền tảng lưu trữ thế hệ mới nhất. Những tính năng nổi bật tại region này bao gồm:
 
-* **Kiến trúc đa vùng, tự động định tuyến**: Bạn chỉ sử dụng một endpoint duy nhất. GeoDNS tự động điều hướng request đến zone gần nhất và dữ liệu được nhân bản giữa các zone.
+* **Kiến trúc đa vùng (multi-zone) (Coming soon)**: Region hiện có một zone là HCM (`vn-south-1`). Các zone khác và endpoint chung cho tất cả các zone sẽ được bổ sung sau.
 * **Hiệu năng vượt trội**: Nền tảng lưu trữ thế hệ mới xử lý tốt hơn các workload có nhiều object nhỏ và lượng truy cập đồng thời cao.
 * **Bảo mật nâng cao**: Region Global hỗ trợ mã hóa SSE-S3, SSE-C và [temporary credentials](quan-ly-truy-cap/temporary-credentials.md) giới hạn trong một object prefix.
 * **Gói lưu trữ linh hoạt**: Chúng tôi cung cấp các gói lưu trữ như Gold, Instant Archive để phù hợp với nhu cầu của bạn.
@@ -17,13 +17,17 @@ Một số hình ảnh trong phần này được chụp tại region khác củ
 
 ## **Thông tin region** <a href="#farm" id="farm"></a>
 
-<table data-full-width="true"><thead><tr><th>Region</th><th>Zone ID</th><th>vStorage endpoint</th><th>Mô tả</th></tr></thead><tbody><tr><td>Global</td><td>vn-south-1</td><td>https://s3.vn-south-1.greennode.ai</td><td>Region đa vùng (multi-zone), endpoint cho zone HCM.</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Region</th><th>Zone ID</th><th>vStorage endpoint</th><th>Mô tả</th></tr></thead><tbody><tr><td>Global</td><td>vn-south-1</td><td>https://s3.vn-south-1.greennode.ai</td><td>Endpoint của zone HCM.</td></tr></tbody></table>
 
 ***
 
 ## **Zone** <a href="#zone" id="zone"></a>
 
-Zone là một vị trí lưu trữ riêng biệt trong Region Global. Bạn chọn zone khi [khởi tạo project](bat-dau-voi-object-storage/buoc-1-khoi-tao-project.md); zone này là **zone chính (primary zone)** của các bucket thuộc project. Dù chọn zone nào, bạn vẫn kết nối qua cùng một endpoint.
+Zone là một vị trí lưu trữ riêng biệt trong Region Global. Bạn chọn zone khi [khởi tạo project](bat-dau-voi-object-storage/buoc-1-khoi-tao-project.md); zone này là **zone chính (primary zone)** của các bucket thuộc project. Mỗi zone có endpoint riêng.
+
+{% hint style="info" %}
+**Coming soon:** Region Global hiện có một zone là HCM (`vn-south-1`). Các zone khác và endpoint chung cho tất cả các zone đang được lên kế hoạch.
+{% endhint %}
 
 Bạn có thể xem zone của từng project tại danh sách project và **Zone chính** của bucket tại trang chi tiết bucket. Để lấy danh sách zone qua API, xem [API developers](api-developers.md#zones).
 
