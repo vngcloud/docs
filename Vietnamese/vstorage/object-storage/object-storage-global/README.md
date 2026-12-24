@@ -3,7 +3,7 @@
 GreenNode giới thiệu tới bạn **Region Global** cho dịch vụ vStorage, xây dựng trên nền tảng lưu trữ thế hệ mới nhất với kiến trúc đa vùng (multi-zone). Những tính năng nổi bật tại region này bao gồm:
 
 * **Kiến trúc đa vùng, tự động định tuyến**: Bạn chỉ sử dụng một endpoint duy nhất. GeoDNS tự động điều hướng request đến zone gần nhất và dữ liệu được nhân bản giữa các zone.
-* **Hiệu năng vượt trội**: Nền tảng Ceph Tentacle (v20) xử lý tốt hơn các workload có nhiều object nhỏ và lượng truy cập đồng thời cao.
+* **Hiệu năng vượt trội**: Nền tảng lưu trữ thế hệ mới xử lý tốt hơn các workload có nhiều object nhỏ và lượng truy cập đồng thời cao.
 * **Bảo mật nâng cao**: Region Global hỗ trợ mã hóa SSE-S3, SSE-C và [temporary credentials](quan-ly-truy-cap/temporary-credentials.md) giới hạn trong một object prefix.
 * **Gói lưu trữ linh hoạt**: Chúng tôi cung cấp các gói lưu trữ như Gold, Instant Archive để phù hợp với nhu cầu của bạn.
 

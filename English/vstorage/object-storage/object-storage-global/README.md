@@ -3,7 +3,7 @@
 GreenNode introduces the **Global Region** for vStorage, built on our latest-generation storage platform with a multi-zone architecture. The standout features of this region include:
 
 * **Multi-zone architecture with smart routing**: You use one single endpoint. GeoDNS automatically routes requests to the nearest zone, and data is replicated across zones.
-* **Superior performance**: The platform is powered by Ceph Tentacle (v20) and handles workloads with many small objects and high concurrency more efficiently.
+* **Superior performance**: The new-generation storage platform handles workloads with many small objects and high concurrency more efficiently.
 * **Enhanced security**: The Global Region supports SSE-S3 and SSE-C encryption, and [temporary credentials](access-management/temporary-credentials.md) limited to one object prefix.
 * **Flexible packages**: We offer a variety of storage packages such as Gold and Instant Archive to suit your workloads.
 
