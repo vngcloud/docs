@@ -22,7 +22,7 @@ Temporary credentials cannot configure the bucket or access anything outside the
 
 ## Create temporary credentials on vStorage Portal <a href="#portal" id="portal"></a>
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select **Region Global**, then select the **project** containing your bucket. You need the **Admin** role on this project.
 3. At the bucket, select the **Action** icon and select **Temporary credentials**.
 4. Enter the following information:

@@ -13,7 +13,7 @@ vStorage cung cấp cho bạn các báo cáo thống kê lưu trữ và họa đ
 
 Để báo cáo tóm tắt các project trên 1 region cụ thể, bạn có thể:
 
-1\. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1\. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 
 2\. Chọn **Region** **Global** để xem báo cáo.
 
@@ -40,7 +40,7 @@ vStorage cung cấp cho bạn các báo cáo thống kê lưu trữ và họa đ
 
 Để báo cáo tóm tắt các project trên 1 region cụ thể, bạn có thể:
 
-1\. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1\. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 
 2\. Chọn **Region** **Global** để xem báo cáo.
 

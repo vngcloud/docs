@@ -84,7 +84,7 @@ Tại Region Global, quyền trên bucket và object cũng được cấp thông
 
 Thực hiện theo các bước bên dưới làm việc với vStorage thông qua Service Account
 
-1. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Chọn thư mục **Integration.**
 3. Chọn biểu tượng **vStorage API**.
 4. Tại mục **Authentication**, bạn cần điền thông tin cần thiết để cấu hình vStorage API của bạn bao gồm:

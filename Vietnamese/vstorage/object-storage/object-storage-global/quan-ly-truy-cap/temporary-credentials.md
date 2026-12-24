@@ -22,7 +22,7 @@ Temporary credentials không thể cấu hình bucket hoặc truy cập dữ li�
 
 ## Khởi tạo temporary credentials trên vStorage Portal <a href="#portal" id="portal"></a>
 
-1. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Chọn **Region Global**, sau đó chọn **project** chứa bucket của bạn. Bạn cần có role **Admin** trên project này.
 3. Tại bucket, chọn biểu tượng **Action** và chọn **Temporary credentials**.
 4. Nhập các thông tin sau:

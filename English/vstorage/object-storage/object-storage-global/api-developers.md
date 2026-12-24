@@ -9,7 +9,7 @@ Object Storage (Global) provides a range of APIs for managing data and interacti
 
 Follow the steps below to work with vStorage via Service Account
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list)
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list)
 2. Select the Integration folder **.**
 3. **Select the vStorage API** icon .
 4. In the **Authentication** section , you need to fill in the necessary information to configure your vStorage API including:

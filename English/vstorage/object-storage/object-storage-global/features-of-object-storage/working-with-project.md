@@ -38,7 +38,7 @@ The following rules apply to project naming in vStorage:
 
 Create a project by following the steps below:
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list). If you don't have an account, register for free [here](https://register.greennode.ai/signup).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list). If you don't have an account, register for free [here](https://register.greennode.ai/signup).
 2. Select **Region Global.**
 3. Select **Create a Project.**
 4. Enter **Project Name**
@@ -61,7 +61,7 @@ You can view and use properties for the project including general project inform
 
 To view the properties for a project, you can:
 
-1. Log in to [https://vstorage.console.greennode.ai/storage](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai/storage](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select **Region: Global**
 3. Select the icon <img src="../../../../.gitbook/assets/image (580).png" alt="" data-size="line">in the **project** you want to see details.
 4. **On the project** details page , you can view and use properties for the project.
@@ -81,7 +81,7 @@ You have initialized the project with an initial quota that matches your storage
 
 To change the quota for a project, you can:
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).Select the checkbox at the project you want to increase or decrease the limit and select the icon <img src="../../../../.gitbook/assets/image (582).png" alt="" data-size="line">or you can also select the icon <img src="../../../../.gitbook/assets/image (583).png" alt="" data-size="line"> then select Resize.
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).Select the checkbox at the project you want to increase or decrease the limit and select the icon <img src="../../../../.gitbook/assets/image (582).png" alt="" data-size="line">or you can also select the icon <img src="../../../../.gitbook/assets/image (583).png" alt="" data-size="line"> then select Resize.
 2. **The Resize project** screen is displayed **.** Select the storage **quota you want to increase, the storage quota** you can increase or decrease to the maximum or minimum **quota** provided by the hosting package. You cannot adjust the storage **quota** to be smaller or larger than this value.
 3. Select **Resize project.**
 4. Select **Checkout** after reviewing your shopping cart and payment method.
@@ -99,7 +99,7 @@ You have started your project with a short retention period. Now your business n
 
 To renew a project, you can:
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select the checkbox at **the project** you want to increase or decrease the limit and select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F1HTMWIvPjqwnOkYKUU7v%2Fimage.png?alt=media\&token=e30c9175-97b4-4ab3-8645-57e51c206768)or you can also select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FrxitUMM9JIncMgn4JDAK%2Fimage.png?alt=media\&token=7baaf770-23ce-478c-816f-bd324ab4ddee)then select **Renew**.
 3. Select the desired storage period to renew. We offer storage periods of **1 month, 3 months, 6 months, 12 months, 24 months, 36 months . When you select a renewal period, the system will automatically calculate the effective time of the new storage period and the total amount you need to pay for project** renewal.
 4. Select **Checkout** after reviewing your shopping cart and payment method.
@@ -140,7 +140,7 @@ After you complete the steps above, the new storage period is shown in the gener
 
 <summary>Set up auto-renewal on previously created projects</summary>
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select the icon <img src="../../../../.gitbook/assets/image (586).png" alt="" data-size="line"> at the **project** you want to set up. Select **Enable Auto-renew**.
 3. The **Enable Auto-renew** screen is displayed. Select the renewal **Period** you want.
 4. Select **OK.**
@@ -153,7 +153,7 @@ After you complete the steps above, the new storage period is shown in the gener
 
 <summary>Remove auto-renewal on a project that was previously set to auto-renewal</summary>
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select the icon <img src="../../../../.gitbook/assets/image (587).png" alt="" data-size="line"> at the **project** you want to change. Select **Disable Auto-renew**.
 3. The **Disable Auto-renew** screen is displayed.
 4. Select **OK.**
@@ -170,7 +170,7 @@ You have created a project with the appropriate hosting package. Now your busine
 
 To delete a project, you can:
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select the icon <img src="../../../../.gitbook/assets/image (588).png" alt="" data-size="line">in the project you want to delete. Select **Delete**.
 3. Enter the string **delete me** and select **Delete.**
 
@@ -188,7 +188,7 @@ The Auto-scale Quota feature in vStorage allows you to set up automatic storage 
 
 To set up automatic growth for a project, you can:
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. In the project that needs to set Auto-scale Quota, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media&#x26;token=e9cdb754-9a75-4868-90bf-67e670048eb5" alt="" data-size="line"> then select **Auto-scale** and continue to select **Configure Auto-scale** or select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media&#x26;token=3164ca6e-fc29-4fd0-b88a-34a960d4cde0" alt="" data-size="line"> then select **Set Auto-scale**.
 3. **At the Auto-scale** configuration screen , set up the necessary parameters for **Auto Scale** . Specifically:
 
@@ -220,7 +220,7 @@ The **Usage alert** feature in vStorage allows you to set up automatic alert bas
 
 To set up automatic alert for a project, you can:
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. In the project that needs to set Usage alert, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media&#x26;token=e9cdb754-9a75-4868-90bf-67e670048eb5" alt="" data-size="line"> then select **Usage alert** and continue to select **Configure Usage alert**.
 3. At the **Usage alert** configuration screen , set up the necessary parameters for **Usage alert**. Specifically:
 
@@ -252,7 +252,7 @@ Once we confirm that we have provided a POC wallet to your account, to use the P
 
 <summary>Create a project using POC wallet balance</summary>
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select **Region Global.**
 3. Select **Create a project.**
 4. **The Create New Project** screen is displayed. In **Project Name** , enter a name that complies with our regulations for your project.
@@ -274,7 +274,7 @@ The default POC resource usage time coincides with the POC wallet expiration tim
 
 After you create a project using POC wallet, you can continue to extend the project using Poc wallet. For details, follow these steps:
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select the icon <img src="../../../../.gitbook/assets/image (590).png" alt="" data-size="line">at **the project** you want to renew. Select **Renew.**
 3. **You can extend the project using POC wallet if you have extended the POC wallet usage period. After you extend the POC wallet usage period, the time you can extend the project is the period from the current end date to the new expiration date of the POC wallet** . To extend the POC wallet usage period, please contact the Sales staff or the staff who directly supports you or open a support ticket on our system. Select **Extend**.
 4. Select **Checkout PoC**.
@@ -299,7 +299,7 @@ Now the **project will be completely remove** from vStorage.
 
 <summary>Stop POC a project</summary>
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select the icon <img src="../../../../.gitbook/assets/image (592).png" alt="" data-size="line">at **the project** you want to stop POC. Select **Stop POC**.
 3. Select **Stop POC**.
 

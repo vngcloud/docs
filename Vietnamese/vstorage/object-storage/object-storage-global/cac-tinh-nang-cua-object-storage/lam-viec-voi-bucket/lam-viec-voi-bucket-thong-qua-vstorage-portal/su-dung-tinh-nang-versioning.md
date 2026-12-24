@@ -4,7 +4,7 @@ Versioning là một tính năng hỗ trợ lưu trữ nhiều phiên bản quá
 
 Để sử dụng tính năng versioning, vui lòng thực hiện theo các bước sau:&#x20;
 
-1\. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1\. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 
 2\. Chọn **project** chứa **bucket** bạn muốn thiết lập versioning.
 

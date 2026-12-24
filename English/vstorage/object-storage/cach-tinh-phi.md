@@ -19,15 +19,15 @@ You can choose the appropriate form to optimize your or your unit's storage cost
 
 ## Storage Pricing
 
-The pricing below applies to all Object Storage regions (HCM03, HAN02, HCM04).
+The pricing below applies to all Object Storage regions (HCM03, HAN02, HCM04, Global). Gold High Perf is not available in the Global Region.
 
 |                                  | Gold        | Gold (PAYG)   | Gold High Perf | Gold High Perf (PAYG) | Instant Archive | Instant Archive (PAYG) |
 | -------------------------------- | ----------- | ------------- | -------------- | --------------------- | --------------- | ---------------------- |
 | **Storage price** (VND/GB/month) | 1,000       | 1,400         | 3,400          | 4,760                 | 530             | 742                    |
 | **Request**                      | Unlimited   | Unlimited     | Unlimited      | Unlimited             | Unlimited       | Unlimited              |
-| **Traffic download (free)**      | Free x10    | Free x10      | —              | —                     | Free x2         | Free x2                |
-| **Traffic upload**               | Free        | Free          | —              | —                     | Free            | Free                   |
-| **Data retrieval time**          | Immediately | Immediately   | —              | —                     | Immediately     | Immediately            |
+| **Traffic download (free)**      | Free x10    | Free x10      | Free x10       | Free x10              | Free x2         | Free x2                |
+| **Traffic upload**               | Free        | Free          | Free           | Free                  | Free            | Free                   |
+| **Data retrieval time**          | Immediately | Immediately   | Immediately    | Immediately           | Immediately     | Immediately            |
 | **Billing method**               | Package     | Pay as you go | Package        | Pay as you go         | Package         | Pay as you go          |
 | **Billing unit**                 | GB          | GB            | GB/30 days     | GB                    | GB              | GB                     |
 | **Minimum package size**         | 30 GB       | 1 GB          | 30 GB          | 1 GB                  | 30 GB           | 1 GB                   |

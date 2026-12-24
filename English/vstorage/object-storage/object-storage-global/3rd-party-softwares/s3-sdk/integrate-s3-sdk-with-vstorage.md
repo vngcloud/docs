@@ -2,7 +2,7 @@
 
 To see instructions for integrating the S3 SDK with vStorage, you can do so via the vStorage Portal by following the instructions below:
 
-1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list) .
 2. Select the Integration folder **.**
 3. **Select the S3 SDK** icon .
 4. In the **Authentication** section , you need to fill in the necessary information to configure your S3 SDK to integrate with vStorage including:

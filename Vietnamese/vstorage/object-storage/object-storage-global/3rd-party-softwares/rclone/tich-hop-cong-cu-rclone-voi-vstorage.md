@@ -2,7 +2,7 @@
 
 Để xem hướng dẫn tích hợp công cụ Rclone với vStorage, bạn có thể thực hiện qua vStorage Portal theo hướng dẫn bên dưới:&#x20;
 
-1. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
+1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Chọn thư mục **Integration.**
 3. Chọn biểu tượng **Rclone**.
 4. Tại mục **Authentication**, bạn cần điền thông tin cần thiết để cấu hình Rclone của bạn nhằm tích hợp với vStorage bao gồm:
