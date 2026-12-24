@@ -17,7 +17,7 @@ Một số hình ảnh trong phần này được chụp tại region khác củ
 
 ## **Thông tin region** <a href="#farm" id="farm"></a>
 
-<table data-full-width="true"><thead><tr><th>Region</th><th>Region ID</th><th>vStorage endpoint</th><th>Mô tả</th></tr></thead><tbody><tr><td>Global</td><td>8b1e9c9b-7123-54a5-ua8f-2d67d71c9000</td><td>https://s3.vn-south-1.greennode.ai</td><td>Region đa vùng (multi-zone), sử dụng một endpoint duy nhất cho tất cả các zone.</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Region</th><th>Zone ID</th><th>vStorage endpoint</th><th>Mô tả</th></tr></thead><tbody><tr><td>Global</td><td>vn-south-1</td><td>https://s3.vn-south-1.greennode.ai</td><td>Region đa vùng (multi-zone), endpoint cho zone HCM.</td></tr></tbody></table>
 
 ***
 
