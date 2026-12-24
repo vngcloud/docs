@@ -15,7 +15,7 @@ Khi bạn tạo một Temporary URL hay Presigned URL được chỉ định cho
 
 1. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
 2. Chọn **project, container** sau đó chọn một hoặc nhiều các **object** bạn muốn thực hiện chia sẻ.
-3. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648532/image2023-3-6_10-50-12.png?version=1\&modificationDate=1678074613000\&api=v2)hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648532/image2023-2-6_10-20-54.png?version=1\&modificationDate=1678074600000\&api=v2)tại **object** bạn muốn thực hiện chia sẻ và chọn![](https://docs.vngcloud.vn/download/thumbnails/49648532/image2023-3-6_10-50-38.png?version=1\&modificationDate=1678074639000\&api=v2)**.**
+3. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648532/image2023-3-6_10-50-12.png?version=1\&modificationDate=1678074613000\&api=v2)hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648532/image2023-2-6_10-20-54.png?version=1\&modificationDate=1678074600000\&api=v2)tại **object** bạn muốn thực hiện chia sẻ và chọn![](https://docs.greennode.ai/download/thumbnails/49648532/image2023-3-6_10-50-38.png?version=1\&modificationDate=1678074639000\&api=v2)**.**
 4. Chọn **Protocol** là:
 5. **OpenStack Swift** nếu bạn muốn tạo đường dẫn **Temporary URL.**
 6. **S3** nếu bạn muốn tạo đường dẫn **Presigned URL.**
@@ -31,7 +31,7 @@ Khi bạn tạo một Temporary URL hay Presigned URL được chỉ định cho
 
 8\. Chọn **Tạo đường dẫn**.
 
-9\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648532/image2023-3-6_10-51-24.png?version=1\&modificationDate=1678074685000\&api=v2) để sao chép từng đường dẫn cho từng object. Mỗi object được chúng tôi tạo ra một URL riêng biệt.
+9\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648532/image2023-3-6_10-51-24.png?version=1\&modificationDate=1678074685000\&api=v2) để sao chép từng đường dẫn cho từng object. Mỗi object được chúng tôi tạo ra một URL riêng biệt.
 
 Nếu bạn chia sẻ object thông qua Temporary URL hoặc Presigned URL ở cơ chế View, bạn sẽ nhận được 1 đường dẫn (URL). Bạn sao chép đường dẫn này và dán vào bất kỳ trình duyệt nào mà bạn sử dụng. Khi bạn dán đường dẫn và chọn mở đường dẫn:
 

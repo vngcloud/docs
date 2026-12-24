@@ -23,7 +23,7 @@ To view detailed information about a container, you can:
 
 In addition to the traditional management interface portal, we also provide APIs that allows you to integrate vStorage with your user-facing applications and tools using for data storage.
 
-To view container properties via the vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
+To view container properties via the vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).
 
 ***
 
@@ -31,4 +31,4 @@ To view container properties via the vStorage API, please refer to the [API deve
 
 vStorage is also compatible with user-side tools using the S3 protocol. You can easily use familiar tools such as Rclone, s3cmd, Cyberduck, and more. Check out 3rd party softwares to learn how to integrate and use these tools.
 
-To view container properties via 3rd party software, please refer to the [3rd Party Softwares](https://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+To view container properties via 3rd party software, please refer to the [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).

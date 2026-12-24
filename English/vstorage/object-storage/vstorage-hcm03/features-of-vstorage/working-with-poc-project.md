@@ -38,7 +38,7 @@ Quota is the maximum storage package size you can create. For each hosting packa
 
 After you complete the 10 steps described above, your project has been created through the POC wallet payment method. This project is prefixed with \[POC]. By default, this project will have a start date that is the project creation time and an end date that is the expiration time of the POC wallet you are provided.
 
-The default POC resource usage time coincides with the POC wallet end time. We only support you to use POC wallets to pay for POC resources. For POC resources, the price calculation for using POC resources is similar to that of regular resources. For more details, please refer to [Charging Fee](https://docs.vngcloud.vn/display/VSEN/Charging+Fee).
+The default POC resource usage time coincides with the POC wallet end time. We only support you to use POC wallets to pay for POC resources. For POC resources, the price calculation for using POC resources is similar to that of regular resources. For more details, please refer to [Charging Fee](https://docs.greennode.ai/display/VSEN/Charging+Fee).
 
 ***
 
@@ -48,7 +48,7 @@ After you create a project using POC wallet, you can now continue to increase or
 
 1\. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/).
 
-2\. Select the icon ![](https://docs.vngcloud.vn/download/thumbnails/69468765/image2023-3-6\_10-2-51.png?version=1\&modificationDate=1703661880000\&api=v2) at the **project** you want to make quota changes to. Select **Resize**.
+2\. Select the icon ![](https://docs.greennode.ai/download/thumbnails/69468765/image2023-3-6\_10-2-51.png?version=1\&modificationDate=1703661880000\&api=v2) at the **project** you want to make quota changes to. Select **Resize**.
 
 3\. The **Resize project** screen is displayed. Select the desired storage **quota** to increase, the storage **quota** you can increase or decrease to a maximum or minimum amount equal to the storage **quota** provided by the hosting plan. You cannot adjust the storage **quota** below or beyond this value.
 
@@ -58,7 +58,7 @@ After you create a project using POC wallet, you can now continue to increase or
 
 After you complete the 5 steps described above, your project's limit has been increased or decreased via the POC wallet payment method.
 
-The process and pricing method are similar to when increasing or decreasing the normal project limit. For more details, please refer to [Charging Fee](https://docs.vngcloud.vn/display/VSEN/Charging+Fee).
+The process and pricing method are similar to when increasing or decreasing the normal project limit. For more details, please refer to [Charging Fee](https://docs.greennode.ai/display/VSEN/Charging+Fee).
 
 ***
 
@@ -68,7 +68,7 @@ After you create a project using POC wallet, you can now continue to extend the 
 
 1\. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/).
 
-2\. Select the icon ![](https://docs.vngcloud.vn/download/thumbnails/69468765/image2023-3-6\_10-6-56.png?version=1\&modificationDate=1703661880000\&api=v2) at the **project** you want to perform the renewal on. Select **Renew**.
+2\. Select the icon ![](https://docs.greennode.ai/download/thumbnails/69468765/image2023-3-6\_10-6-56.png?version=1\&modificationDate=1703661880000\&api=v2) at the **project** you want to perform the renewal on. Select **Renew**.
 
 3\. **You can extend the project using POC wallet if you have extended the POC wallet usage period. After you extend the POC wallet usage period, the time you can extend the project is the period from the current expiration date to the new expiration date of the POC wallet.** To increase POC wallet usage time, please contact your Sales or support staff directly or open a support ticket on our system. Select **Renew.**
 
@@ -76,13 +76,13 @@ After you create a project using POC wallet, you can now continue to extend the 
 
 After you complete the 4 steps described above, your project has been renewed through the POC wallet payment method.
 
-The process and pricing method are similar to when renewing a regular project. For more details, please refer to [Charging Fee](https://docs.vngcloud.vn/display/VSEN/Charging+Fee).
+The process and pricing method are similar to when renewing a regular project. For more details, please refer to [Charging Fee](https://docs.greennode.ai/display/VSEN/Charging+Fee).
 
 ***
 
 &#x20;Delete project using POC wallet balances
 
-After you create a project using POC wallet, now if you do not need to use this project, you can delete them according to the instructions at [Delete a project](https://docs.vngcloud.vn/display/VSEN/Delete+a+project)
+After you create a project using POC wallet, now if you do not need to use this project, you can delete them according to the instructions at [Delete a project](https://docs.greennode.ai/display/VSEN/Delete+a+project)
 
 Now the deleted **project** will be in the **Trash**, you can:
 
@@ -99,7 +99,7 @@ You can restore the project after deleting according to the instructions above b
 
 2\. Select the **Trash** menu.
 
-3\. Select the icon ![](https://docs.vngcloud.vn/download/thumbnails/69468765/image2023-2-2\_16-30-26.png?version=1\&modificationDate=1703661881000\&api=v2) on the **project** you want to perform the restore on.
+3\. Select the icon ![](https://docs.greennode.ai/download/thumbnails/69468765/image2023-2-2\_16-30-26.png?version=1\&modificationDate=1703661881000\&api=v2) on the **project** you want to perform the restore on.
 
 4\. **You can extend the project using POC wallet with the extension period from the date of deleting the project to the end date of using POC wallet**. To increase POC wallet usage time, please contact your Sales or support staff directly or open a support ticket on our system. Select Restore.
 
@@ -107,7 +107,7 @@ You can restore the project after deleting according to the instructions above b
 
 After you complete the 5 steps described above, your project has been restored via the POC wallet payment method.
 
-The process and pricing method are similar to when restoring a regular project. For more details, please refer to [Charging Fee](https://docs.vngcloud.vn/display/VSEN/Charging+Fee).
+The process and pricing method are similar to when restoring a regular project. For more details, please refer to [Charging Fee](https://docs.greennode.ai/display/VSEN/Charging+Fee).
 
 ***
 
@@ -115,14 +115,14 @@ The process and pricing method are similar to when restoring a regular project. 
 
 1\. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/).
 
-2\. Select the icon ![](https://docs.vngcloud.vn/download/thumbnails/69468765/image2023-3-6\_10-2-51.png?version=1\&modificationDate=1703661880000\&api=v2) at the project you want to perform a POC stop. Select **Stop POC**.
+2\. Select the icon ![](https://docs.greennode.ai/download/thumbnails/69468765/image2023-3-6\_10-2-51.png?version=1\&modificationDate=1703661880000\&api=v2) at the project you want to perform a POC stop. Select **Stop POC**.
 
 3\. Select **Stop POC**.
 
 After you successfully stop the POC, your project will be converted to a prepaid resource and moved to the Trash.
 
-* If you really don't need to use this project anymore, you can completely delete the project from our system according to the instructions a [Delete a project](https://docs.vngcloud.vn/display/VSEN/Delete+a+project).
-* **If you want to restore this recently deleted project to continue using it, follow the** [**Restore a project**](https://docs.vngcloud.vn/display/VSEN/Restore+a+project)**. When restoring a project that has just been POC stopped, you need to select a new renewal period and make your real money payment (credit wallet balance, Momo wallet, Zalopay wallet,...).**
+* If you really don't need to use this project anymore, you can completely delete the project from our system according to the instructions a [Delete a project](https://docs.greennode.ai/display/VSEN/Delete+a+project).
+* **If you want to restore this recently deleted project to continue using it, follow the** [**Restore a project**](https://docs.greennode.ai/display/VSEN/Restore+a+project)**. When restoring a project that has just been POC stopped, you need to select a new renewal period and make your real money payment (credit wallet balance, Momo wallet, Zalopay wallet,...).**
 * You also cannot enable POC usage after you have performed Stop POC. If you have any problems at this time, please contact your Sales or support staff directly or open a support ticket on our system.
 
 ***

@@ -51,7 +51,7 @@ vStorage cũng tương thích với các công cụ phía bạn sử dụng S3 p
 
 1. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
 2. Chọn **project, container** sau đó chọn một hoặc nhiều các **directory** bạn muốn thực hiện chia sẻ.
-3. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648478/image2023-3-6\_10-50-12.png?version=1\&modificationDate=1699348122000\&api=v2)hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648478/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1678075522000\&api=v2)tại **directory** bạn muốn thực hiện chia sẻ và chọn![](https://docs.vngcloud.vn/download/thumbnails/49648478/image2023-3-6\_10-50-38.png?version=1\&modificationDate=1699348122000\&api=v2)
+3. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648478/image2023-3-6\_10-50-12.png?version=1\&modificationDate=1699348122000\&api=v2)hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648478/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1678075522000\&api=v2)tại **directory** bạn muốn thực hiện chia sẻ và chọn![](https://docs.greennode.ai/download/thumbnails/49648478/image2023-3-6\_10-50-38.png?version=1\&modificationDate=1699348122000\&api=v2)
 4. Chọn **Mode**:&#x20;
 5. Nếu **Protocol** là **OpenStack Swift** thì bạn có thể chọn **Mode** là **Download** hoặc **View**.
 
@@ -59,7 +59,7 @@ vStorage cũng tương thích với các công cụ phía bạn sử dụng S3 p
 
 8\. Chọn **Tạo đường dẫn** .
 
-9\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648478/image2023-3-6\_10-51-24.png?version=1\&modificationDate=1699348123000\&api=v2) để sao chép từng đường dẫn cho từng directory. Mỗi directory được chúng tôi tạo ra một URL riêng biệt.
+9\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648478/image2023-3-6\_10-51-24.png?version=1\&modificationDate=1699348123000\&api=v2) để sao chép từng đường dẫn cho từng directory. Mỗi directory được chúng tôi tạo ra một URL riêng biệt.
 
 Sau khi bạn chia sẻ directory thông qua Temporary URL ở cơ chế View, bạn sẽ nhận được 1 đường dẫn (URL). Bạn sao chép đường dẫn này và dán vào bất kỳ trình duyệt nào mà bạn sử dụng. Lúc này hệ thống vStorage không hỗ trợ bạn xem trực tiếp directory, bạn cần thêm tên object thuộc directory này để xem object đó.
 
@@ -101,7 +101,7 @@ vStorage cũng tương thích với các công cụ phía bạn sử dụng S3 p
 
 2\. Chọn **project** và chọn **container**, **directory** bạn muốn thực hiện xóa.
 
-3\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648478/image2023-3-6\_11-7-16.png?version=1\&modificationDate=1678075637000\&api=v2)hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648478/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1678075522000\&api=v2)tại directory bạn muốn thực hiện xóa và chọn![](https://docs.vngcloud.vn/download/thumbnails/49648478/image2023-3-6\_11-7-37.png?version=1\&modificationDate=1678075658000\&api=v2).
+3\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648478/image2023-3-6\_11-7-16.png?version=1\&modificationDate=1678075637000\&api=v2)hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648478/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1678075522000\&api=v2)tại directory bạn muốn thực hiện xóa và chọn![](https://docs.greennode.ai/download/thumbnails/49648478/image2023-3-6\_11-7-37.png?version=1\&modificationDate=1678075658000\&api=v2).
 
 Sau khi chọn Xóa, hệ thống sẽ tự động chuyển ra màn hình chính, nếu bạn thấy directory vừa thực hiện biến mất khỏi danh sách thì bạn đã xoá thành công. Directory và các directory thuộc directory lúc này đã được xóa vĩnh viễn khỏi hệ thống.
 
@@ -111,13 +111,13 @@ Sau khi chọn Xóa, hệ thống sẽ tự động chuyển ra màn hình chín
 
 Ngoài cổng giao diện quản lý truyền thống, chúng tôi cũng cung cấp API cho phép bạn tích hợp với các ứng dụng, công cụ phía bạn của bạn với vStorage để lưu trữ dữ liệu.
 
-Để xóa directory qua vStorage API, hãy xem [API Developers](https://docs.vngcloud.vn/display/VV/API+Developers).
+Để xóa directory qua vStorage API, hãy xem [API Developers](https://docs.greennode.ai/display/VV/API+Developers).
 
 3. **Sử dụng 3rd party softwares**
 
-vStorage cũng tương thích với các công cụ phía bạn sử dụng S3 protocol. Bạn có thể dễ dàng sử dụng các công cụ đã quen thuộc như Rclone, s3cmd, Cyberduck,...Hãy xem [3rd party softwares](https://docs.vngcloud.vn/display/VV/3rd+party+softwares) và học cách tích hợp, sử dụng các công cụ này.&#x20;
+vStorage cũng tương thích với các công cụ phía bạn sử dụng S3 protocol. Bạn có thể dễ dàng sử dụng các công cụ đã quen thuộc như Rclone, s3cmd, Cyberduck,...Hãy xem [3rd party softwares](https://docs.greennode.ai/display/VV/3rd+party+softwares) và học cách tích hợp, sử dụng các công cụ này.&#x20;
 
-Để xóa directory qua 3rd party software, hãy xem [3rd party softwares](https://docs.vngcloud.vn/display/VV/3rd+party+softwares).
+Để xóa directory qua 3rd party software, hãy xem [3rd party softwares](https://docs.greennode.ai/display/VV/3rd+party+softwares).
 {% endtab %}
 {% endtabs %}
 

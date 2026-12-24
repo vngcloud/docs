@@ -9,8 +9,6 @@
 
 <figure><img src="https://contabo.com/blog/wp-content/uploads/2022/12/image-7.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="https://docs.vngcloud.vn/download/attachments/59805342/image2023-7-14_14-15-57.png?version=1&#x26;modificationDate=1689318958000&#x26;api=v2" alt=""><figcaption></figcaption></figure>
-
 **Tải lên tệp tin vào một bucket**
 
 1. Tại màn hình chính của **Cyberduck**, chọn **bucket** mà bạn muốn tải tệp tin lên.

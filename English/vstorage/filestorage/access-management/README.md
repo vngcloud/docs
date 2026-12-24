@@ -4,14 +4,14 @@
 
 On the File Storage system, you can use 2 types of accounts to access File Storage. Details of these 2 types include:
 
-* **Root user account: Is the** [first initial](https://register.vngcloud.vn/signup) account to access GreenNode with full access to all resource services on GreenNode.
+* **Root user account: Is the** [first initial](https://register.greennode.ai/signup) account to access GreenNode with full access to all resource services on GreenNode.
 * **IAM user account:** Is an account created through the IAM system and used to operate through the File Storage Portal.
 
 ### Root user account <a href="#root-user-account" id="root-user-account"></a>
 
 #### **Create Root User Account**
 
-To create a Root user account, please register an account at the registration page [https://register.vngcloud.vn/signup](https://register.vngcloud.vn/signup) .
+To create a Root user account, please register an account at the registration page [https://register.greennode.ai/signup](https://register.greennode.ai/signup) .
 
 After you create a Root user account, you collect the following information to access and work with resources using the Root user account:
 
@@ -22,7 +22,7 @@ After you create a Root user account, you collect the following information to a
 
 #### **Cancel Root User Account**
 
-To cancel your Root account, you need to contact us by creating a ticket to request account cancellation. For more details, see [Account Cancellation Instructions](https://docs.vngcloud.vn/vng-cloud-document/v/vn/huong-dan-su-dung-tai-khoan/huong-dan-huy-tai-khoan) .
+To cancel your Root account, you need to contact us by creating a ticket to request account cancellation. For more details, see [Account Cancellation Instructions](https://docs.greennode.ai/vn/huong-dan-su-dung-tai-khoan/huong-dan-huy-tai-khoan) .
 
 ### IAM user account <a href="#root-user-account-1" id="root-user-account-1"></a>
 
@@ -89,7 +89,7 @@ Once you have created the desired IAM User Account and Policy, you will need to 
 
 Follow the steps below to log in to File Storage with the Root user account:
 
-1. Access the File storage service login page: [https://signin.vngcloud.vn.](https://signin.vngcloud.vn/ap/auth?clientId=c9e78411-f2a2-41ba-a9e4-3c56263c181a\&responseType=code\&codeChallenge=f09ybYi-GTZYYwuHVRv2f1UPRhjM_wI-0J_aXpbUsv4\&codeChallengeMethod=S256\&appState=55eab53a-30f3-43ae-837b-bf3a469dd9db\&redirectUri=https%3A%2F%2Fdashboard.console.greennode.ai%2F)
+1. Access the File storage service login page: [https://signin.greennode.ai.](https://signin.greennode.ai/ap/auth?clientId=c9e78411-f2a2-41ba-a9e4-3c56263c181a\&responseType=code\&codeChallenge=f09ybYi-GTZYYwuHVRv2f1UPRhjM_wI-0J_aXpbUsv4\&codeChallengeMethod=S256\&appState=55eab53a-30f3-43ae-837b-bf3a469dd9db\&redirectUri=https%3A%2F%2Fdashboard.console.greennode.ai%2F)
 2. The main login page will appear. Select **LOG IN WITH ROOT USER** .
 3. **Enter the email** address and **password** associated with your account and select **Sign In** . If you previously signed in as the root user in this browser, your browser may remember the email address for the Root User Account. If so, you will see the screen shown in the next step. If you previously signed in as an IAM user using an IAM User Account in this browser, your browser may display the IAM user login page instead. To return to the main login page, select **LOG IN AS ROOT USER.**
 4. After successfully logging in, you have full access and perform the features provided by the File storage service on your resources.
@@ -98,7 +98,7 @@ Follow the steps below to log in to File Storage with the Root user account:
 
 Follow the steps below to log in to File storage with an IAM user account:
 
-1. Access the File storage service login page: [https://signin.vngcloud.vn.](https://signin.vngcloud.vn/ap/auth?clientId=c9e78411-f2a2-41ba-a9e4-3c56263c181a\&responseType=code\&codeChallenge=f09ybYi-GTZYYwuHVRv2f1UPRhjM_wI-0J_aXpbUsv4\&codeChallengeMethod=S256\&appState=55eab53a-30f3-43ae-837b-bf3a469dd9db\&redirectUri=https%3A%2F%2Fdashboard.console.greennode.ai%2F)
+1. Access the File storage service login page: [https://signin.greennode.ai.](https://signin.greennode.ai/ap/auth?clientId=c9e78411-f2a2-41ba-a9e4-3c56263c181a\&responseType=code\&codeChallenge=f09ybYi-GTZYYwuHVRv2f1UPRhjM_wI-0J_aXpbUsv4\&codeChallengeMethod=S256\&appState=55eab53a-30f3-43ae-837b-bf3a469dd9db\&redirectUri=https%3A%2F%2Fdashboard.console.greennode.ai%2F)
 2. The main login page will appear. Select **LOG IN WITH IAM USER ACCOUNT** .
 3. Enter the Root user's **email** address when registering for a GreenNode account.
 4. Enter **the username** and **password** of the IAM user account created on the vIAM system.

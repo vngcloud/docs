@@ -2,7 +2,7 @@
 
 In the Global Region, you can use the following types of accounts and credentials to access vStorage:
 
-* **Root User Account:** The first account [created](https://register.vngcloud.vn/signup) on GreenNode, with full access to all resources.
+* **Root User Account:** The first account [created](https://register.greennode.ai/signup) on GreenNode, with full access to all resources.
 * **IAM User Account, Service Account:** Accounts created under a Root User Account. Their access depends on the policies set by the Root User Account.
 * **S3 keys:** A pair of access key and secret key for S3 client tools such as s3cmd and S3 SDK. In the Global Region, S3 keys are created and authorized on vIAM.
 * **Temporary credentials:** A short-lived access key, secret key and session token, limited to one object prefix in a bucket.

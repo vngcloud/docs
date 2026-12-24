@@ -40,4 +40,4 @@ Your data is encrypted with AES-256 and primarily stored in vStorage, ensuring i
 * Cloud-based gateways should only serve CCU demands <20.
 * Additionally, you can enhance user experience by configuring additional SSD to allow the gateway to cache more data.
 
-"To initialize the gateway and try it out, you can find detailed instructions here: [Storage gateway](https://docs.vngcloud.vn/display/VSEN/Storage+gateway)
+"To initialize the gateway and try it out, you can find detailed instructions here: [Storage gateway](https://docs.greennode.ai/display/VSEN/Storage+gateway)

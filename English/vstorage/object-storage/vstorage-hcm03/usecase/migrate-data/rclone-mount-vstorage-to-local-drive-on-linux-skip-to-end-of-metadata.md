@@ -50,10 +50,10 @@ Then, you download and install **the new version** as instructed above.
 
 `region = HCM01`
 
-You can get the above information according to the instructions at [Integrating Rclone tool with vStorage](https://docs.vngcloud.vn/vng-cloud-document/v/vn/vstorage/vstorage-hcm03/3rd-party-softwares/rclone/tich-hop-cong-cu-rclone-voi-vstorage) . In which:
+You can get the above information according to the instructions at [Integrating Rclone tool with vStorage](https://docs.greennode.ai/vn/vstorage/object-storage/vstorage-hcm03/3rd-party-softwares/rclone/tich-hop-cong-cu-rclone-voi-vstorage) . In which:
 
 * User/ Key: Swift user information you created from IAM.
-* Auth: see [what is Farm?](https://docs.vngcloud.vn/vng-cloud-document/v/vn/vstorage/vstorage-hcm03/vstorage-la-gi/farm-la-gi)
+* Auth: see [what is Farm?](https://docs.greennode.ai/vn/vstorage/object-storage/vstorage-la-gi/farm-la-gi)
 * Tenant\_id: project id information, you can get it at vStorage Portal.
 
 Before mounting, you check the connection to vStorage using rclone's lsd command with the syntax:

@@ -6,7 +6,7 @@ GreenNode giới thiệu tới bạn **Region HCM04** mới cho dịch vụ vSto
 * **Bảo mật nâng cao**: Region HCM04 cung cấp các cơ chế mã hóa như SSE-S3, SSE-C đảm bảo an toàn tuyệt đối cho dữ liệu của khách hàng.
 * **Gói cước mới - Instant Archive:** Đặc biệt, tại region HCM04, chúng tôi giới thiệu gói cước mới Instant Archive với chi phí thấp hơn, giúp khách hàng tiết kiệm chi phí lưu trữ dữ liệu dài hạn mà không phát sinh chi phí ẩn và vẫn đáp ứng đầy đủ tiêu chí cho việc lưu trữ backup.
 
-Bắt đầu với vStorage tại Region HCM04 theo hướng dẫn tại [đây](https://docs.vngcloud.vn/vng-cloud-document/v/vn/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage).
+Bắt đầu với vStorage tại Region HCM04 theo hướng dẫn tại [đây](https://docs.greennode.ai/vn/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage).
 
 ***
 

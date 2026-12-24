@@ -14,7 +14,7 @@ CORS (Cross Origin Resource Sharing) là một cơ chế cho phép nhiều tài 
 
 2\. Chọn **project** và chọn **container** bạn muốn thiết lập tính năng CORS.
 
-3\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648515/image2023-3-6_10-29-22.png?version=1\&modificationDate=1678073363000\&api=v2)hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648515/image2023-2-6_10-20-54.png?version=1\&modificationDate=1675655214000\&api=v2)tại **container** bạn muốn thực hiện sử dụng tính năng Thiết lập CORS và chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648515/image2023-3-6_10-30-1.png?version=1\&modificationDate=1678073403000\&api=v2).
+3\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648515/image2023-3-6_10-29-22.png?version=1\&modificationDate=1678073363000\&api=v2)hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648515/image2023-2-6_10-20-54.png?version=1\&modificationDate=1675655214000\&api=v2)tại **container** bạn muốn thực hiện sử dụng tính năng Thiết lập CORS và chọn ![](https://docs.greennode.ai/download/thumbnails/49648515/image2023-3-6_10-30-1.png?version=1\&modificationDate=1678073403000\&api=v2).
 
 4\. Màn hình **Thiết lập CORS** được hiển thị. Chọn Header và Value tương ứng cho Header đó. Chọn **Cập nhật**.
 

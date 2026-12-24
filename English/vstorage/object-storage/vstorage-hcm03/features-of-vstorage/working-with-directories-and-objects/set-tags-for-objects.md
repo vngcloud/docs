@@ -10,7 +10,7 @@ To set up tags for objects, you can follow the instructions below:
 
 2\. Choose the **project**, **container**, and then select the **objects** for which you want to set up tags.
 
-3\. Click ![](https://docs.vngcloud.vn/download/thumbnails/67994245/image2023-3-6\_10-57-38.png?version=1\&modificationDate=1701073082000\&api=v2)or select the icon ![](https://docs.vngcloud.vn/download/thumbnails/67994245/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1701073083000\&api=v2)at the object you want to set tag and choose ![](https://docs.vngcloud.vn/download/attachments/67994245/image2023-3-6\_10-58-34.png?version=1\&modificationDate=1701073083000\&api=v2)
+3\. Click ![](https://docs.greennode.ai/download/thumbnails/67994245/image2023-3-6\_10-57-38.png?version=1\&modificationDate=1701073082000\&api=v2)or select the icon ![](https://docs.greennode.ai/download/thumbnails/67994245/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1701073083000\&api=v2)at the object you want to set tag and choose ![](https://docs.greennode.ai/download/attachments/67994245/image2023-3-6\_10-58-34.png?version=1\&modificationDate=1701073083000\&api=v2)
 
 The set up **Tags** screen will appear.
 
@@ -24,7 +24,7 @@ After completing these four steps, tags have been successfully set up for your o
 
 In addition to the traditional management interface, we also provide an API that allows you to integrate with your user-facing applications and tools using vStorage for data storage.
 
-To set up tags for an object via the vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
+To set up tags for an object via the vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).
 
 ***
 
@@ -32,4 +32,4 @@ To set up tags for an object via the vStorage API, please refer to the [API deve
 
 vStorage is also compatible with user-side tools using the S3 protocol. You can easily use familiar tools like Rclone, s3cmd, Cyberduck, etc.
 
-To set up tags for an object via the 3rd party software, please refer to the [3rd Party Softwares](https://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+To set up tags for an object via the 3rd party software, please refer to the [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).

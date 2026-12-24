@@ -4,7 +4,7 @@ To access your resources on the vStorage storage service, you can use various ch
 
 Follow the steps below to log in to vStorage with the IAM User Account:
 
-1\. Access the vStorage service login page: [https://signin.vngcloud.vn](https://signin.vngcloud.vn/).
+1\. Access the vStorage service login page: [https://signin.greennode.ai](https://signin.greennode.ai/).
 
 2\. The main login page will appear. Choose **LOGIN WITH IAM USER ACCOUNT.**
 
@@ -14,4 +14,4 @@ Follow the steps below to log in to vStorage with the IAM User Account:
 
 5\. Choose **LOGIN WITH IAM USER ACCOUNT**. If you have previously logged in as an IAM user account in this browser, your browser may remember the IAM user account address. If so, you will see the screen displayed in step 3. After successfully logging in with the IAM user account, the main screen of vStorage will show the type of user you are using to log in (Root user account or IAM user account).
 
-6\. After successfully logging in, you have the right to access and perform the features provided by the vStorage service on the resources assigned to you. For details on the features supported by vStorage, please refer to vStorage Features. If your IAM user account has not been granted permission to perform the features of the vStorage service on the resources, please refer to [IAM User Account](https://docs.vngcloud.vn/display/VSEN/IAM+User+Account)
+6\. After successfully logging in, you have the right to access and perform the features provided by the vStorage service on the resources assigned to you. For details on the features supported by vStorage, please refer to vStorage Features. If your IAM user account has not been granted permission to perform the features of the vStorage service on the resources, please refer to [IAM User Account](https://docs.greennode.ai/display/VSEN/IAM+User+Account)

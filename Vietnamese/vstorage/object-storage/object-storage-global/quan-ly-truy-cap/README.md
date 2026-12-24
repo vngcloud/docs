@@ -2,7 +2,7 @@
 
 Trên Region Global, bạn có thể sử dụng các loại tài khoản và thông tin xác thực sau để truy cập vào vStorage:
 
-* **Root User Account:** Là tài khoản [khởi tạo đầu tiên](https://register.vngcloud.vn/signup) trên GreenNode, có đầy đủ quyền trên tất cả tài nguyên.
+* **Root User Account:** Là tài khoản [khởi tạo đầu tiên](https://register.greennode.ai/signup) trên GreenNode, có đầy đủ quyền trên tất cả tài nguyên.
 * **IAM User Account, Service Account:** Là tài khoản được tạo từ Root User Account. Quyền truy cập phụ thuộc vào policy do Root User Account thiết lập.
 * **S3 keys:** Là cặp access key và secret key dùng với các client tool của S3 như s3cmd, S3 SDK. Tại Region Global, S3 key được khởi tạo và phân quyền trên vIAM.
 * **Temporary credentials:** Là bộ access key, secret key và session token có thời hạn ngắn, chỉ dùng được trong một object prefix của bucket.

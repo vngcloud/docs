@@ -12,7 +12,7 @@ Metadata là một loại thông tin mở rộng của tập tin (Object) mà b�
 
 2\. Chọn **project, container** sau đó chọn các **object** bạn muốn thực hiện thiết lập metadata.&#x20;
 
-3\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648701/image2023-3-6\_11-0-2.png?version=1\&modificationDate=1678075203000\&api=v2)hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648701/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1676341851000\&api=v2)tại **object** bạn muốn thực hiện thiết lập metadata và chọn![](https://docs.vngcloud.vn/download/thumbnails/49648701/image2023-3-6\_11-0-24.png?version=1\&modificationDate=1678075225000\&api=v2)**.**
+3\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648701/image2023-3-6\_11-0-2.png?version=1\&modificationDate=1678075203000\&api=v2)hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648701/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1676341851000\&api=v2)tại **object** bạn muốn thực hiện thiết lập metadata và chọn![](https://docs.greennode.ai/download/thumbnails/49648701/image2023-3-6\_11-0-24.png?version=1\&modificationDate=1678075225000\&api=v2)**.**
 
 Màn hình **Thiết lập Metadata** được hiển thị.
 

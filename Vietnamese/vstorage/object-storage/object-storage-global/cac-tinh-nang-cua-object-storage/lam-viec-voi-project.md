@@ -38,7 +38,7 @@ Các quy tắc sau áp dụng cho việc đặt tên project trong vStorage:
 
 Thực hiện tạo project theo các bước bên dưới:
 
-1. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list). Nếu bạn chưa có tài khoản, đăng ký miễn phí tại [đây](https://register.vngcloud.vn/signup).
+1. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list). Nếu bạn chưa có tài khoản, đăng ký miễn phí tại [đây](https://register.greennode.ai/signup).
 2. Chọn **Region Global.**
 3. Chọn **Tạo một Project.**
 4. Nhập **Project Name**
@@ -209,7 +209,7 @@ Tính năng Tự động tăng dung lượng lưu trữ (Auto-scale Quota) trên
 Để thiết lập tăng dung lượng tự động cho một project, bạn có thể:
 
 1. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
-2. Tại project cần thiết lập Auto-scale Quota, chọn biểu tượng <img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252Fxle5SMO5J6MplFpJZC74%252Fimage.png%3Falt%3Dmedia%26token%3De9cdb754-9a75-4868-90bf-67e670048eb5&#x26;width=27&#x26;dpr=4&#x26;quality=100&#x26;sign=1f9a3808&#x26;sv=1" alt="" data-size="line"> sau đó chọn mục **Auto-scale** và tiếp tục chọn **Configure Auto-scale** hoặc chọn biểu tượng <img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252Fs6DACNvZx3OSJhJDO654%252Fimage.png%3Falt%3Dmedia%26token%3D3164ca6e-fc29-4fd0-b88a-34a960d4cde0&#x26;width=29&#x26;dpr=4&#x26;quality=100&#x26;sign=aa473973&#x26;sv=1" alt="" data-size="line"> sau đó chọn **Set Auto-scale**.
+2. Tại project cần thiết lập Auto-scale Quota, chọn biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media&#x26;token=e9cdb754-9a75-4868-90bf-67e670048eb5" alt="" data-size="line"> sau đó chọn mục **Auto-scale** và tiếp tục chọn **Configure Auto-scale** hoặc chọn biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media&#x26;token=3164ca6e-fc29-4fd0-b88a-34a960d4cde0" alt="" data-size="line"> sau đó chọn **Set Auto-scale**.
 3. Tại màn hình cấu hình **Auto-scale**, thực hiện thiết lập các thông số cần thiết cho **Auto Scale**. Cụ thể:
 
 * **Thiết lập Quota Unit:** bạn có thể chọn 1 trong hai loại đơn vị bao gồm **GB** hoặc **Percent**.
@@ -217,7 +217,7 @@ Tính năng Tự động tăng dung lượng lưu trữ (Auto-scale Quota) trên
 * **Thiết lập Mức Tăng Quota**: nhập mức tăng mong muốn theo **GB** hoặc **Percent**.
 
 4. Chọn nhận thông báo qua **email** khi tăng quota thành công nếu muốn.
-5. Bật tính năng **Auto-scale** tại biểu tượng <img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FjlLW0mG9Z7he3tym9yeH%252Fimage.png%3Falt%3Dmedia%26token%3D247a3e39-731f-4fdb-a2f4-08b6bf8bbf2d&#x26;width=64&#x26;dpr=4&#x26;quality=100&#x26;sign=44906aa4&#x26;sv=1" alt="" data-size="line">. Khi biểu tượng này trở thành <img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FVGMWqFlP5OOPvrycdMrg%252Fimage.png%3Falt%3Dmedia%26token%3D94d216a5-2e33-489e-884d-f837683920c6&#x26;width=59&#x26;dpr=4&#x26;quality=100&#x26;sign=38683327&#x26;sv=1" alt="" data-size="line">tức là bạn đã bật **Auto-scale** thành công.
+5. Bật tính năng **Auto-scale** tại biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media&#x26;token=247a3e39-731f-4fdb-a2f4-08b6bf8bbf2d" alt="" data-size="line">. Khi biểu tượng này trở thành <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media&#x26;token=94d216a5-2e33-489e-884d-f837683920c6" alt="" data-size="line">tức là bạn đã bật **Auto-scale** thành công.
 
 {% hint style="info" %}
 **Chú ý:**
@@ -241,13 +241,13 @@ Tính năng Cảnh báo dung lượng lưu trữ (Usage alert) trên vStorage ch
 Để thiết lập tăng dung lượng tự động cho một project, bạn có thể:
 
 1. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
-2. Tại project cần thiết lập Auto-scale Quota, chọn biểu tượng <img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252Fxle5SMO5J6MplFpJZC74%252Fimage.png%3Falt%3Dmedia%26token%3De9cdb754-9a75-4868-90bf-67e670048eb5&#x26;width=27&#x26;dpr=4&#x26;quality=100&#x26;sign=1f9a3808&#x26;sv=1" alt="" data-size="line"> sau đó chọn mục **Cảnh báo dung lượng** và tiếp tục chọn **Cấu hình cảnh báo dung lượng**.
+2. Tại project cần thiết lập Auto-scale Quota, chọn biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media&#x26;token=e9cdb754-9a75-4868-90bf-67e670048eb5" alt="" data-size="line"> sau đó chọn mục **Cảnh báo dung lượng** và tiếp tục chọn **Cấu hình cảnh báo dung lượng**.
 3. Tại màn hình **Cấu hình cảnh báo dung lượng**, thực hiện thiết lập các thông số cần thiết. Cụ thể:
 
 * Thiết lập **Đơn vị quota:** bạn có thể chọn 1 trong hai loại đơn vị bao gồm **GB** hoặc **Phần trăm**.
 * Thiết lập **Ngưỡng quota** hoặc **Hạn mức còn lại:** Nếu bạn chọn **Đơn vị quota** là **Phần trăm**, tại đây bạn sẽ nhập phần trăm ngưỡng sử dụng mà khi đạt tới thì hệ thống sẽ kích hoạt cảnh báo. Nếu bạn chọn **Đơn vị quota** là **GB**, tại đây bạn sẽ nhập lượng quota còn lại mà khi đạt tới hệ thống cũng sẽ kích hoạt cảnh báo.
 
-4. Bật tính năng **Cảnh báo dung lượng** tại biểu tượng <img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FjlLW0mG9Z7he3tym9yeH%252Fimage.png%3Falt%3Dmedia%26token%3D247a3e39-731f-4fdb-a2f4-08b6bf8bbf2d&#x26;width=64&#x26;dpr=4&#x26;quality=100&#x26;sign=44906aa4&#x26;sv=1" alt="" data-size="line">. Khi biểu tượng này trở thành <img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FVGMWqFlP5OOPvrycdMrg%252Fimage.png%3Falt%3Dmedia%26token%3D94d216a5-2e33-489e-884d-f837683920c6&#x26;width=59&#x26;dpr=4&#x26;quality=100&#x26;sign=38683327&#x26;sv=1" alt="" data-size="line">tức là bạn đã bật **Cảnh báo dung lượng** thành công.
+4. Bật tính năng **Cảnh báo dung lượng** tại biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media&#x26;token=247a3e39-731f-4fdb-a2f4-08b6bf8bbf2d" alt="" data-size="line">. Khi biểu tượng này trở thành <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media&#x26;token=94d216a5-2e33-489e-884d-f837683920c6" alt="" data-size="line">tức là bạn đã bật **Cảnh báo dung lượng** thành công.
 5. Ngoài ra, bạn có thể nhấn vào mục **Quản lý người nhận thông báo** để thiết lập thêm danh sách người cùng nhận email cảnh báo.
 
 {% hint style="info" %}

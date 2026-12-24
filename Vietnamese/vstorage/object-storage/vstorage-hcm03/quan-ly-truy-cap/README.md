@@ -12,5 +12,5 @@ GreenNode chịu trách nhiệm bảo vệ cơ sở hạ tầng cơ bản của 
 
 Từ mô hình phân quyền truy cập này, chúng tôi cung cấp các tính năng mà bạn có thể sử dụng để kiểm soát truy cập bao gồm:
 
-* [Quản lý tài khoản truy cập vStorage](https://docs.vngcloud.vn/pages/viewpage.action?pageId=49648911)
-* [Quản lý truy cập tài nguyên vStorage](https://docs.vngcloud.vn/pages/viewpage.action?pageId=49648928)
+* [Quản lý tài khoản truy cập vStorage](https://docs.greennode.ai/pages/viewpage.action?pageId=49648911)
+* [Quản lý truy cập tài nguyên vStorage](https://docs.greennode.ai/pages/viewpage.action?pageId=49648928)

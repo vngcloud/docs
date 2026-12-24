@@ -6,4 +6,4 @@ In a project, you can initialize one or more containers that act as directories 
 
 In terms of deployment, projects, containers, and objects are resources in vStorage, and we also provide APIs for you to manage them. For example, you can create a project, container, and upload objects using the API. You can also use the administration interface we provide or third-party software to perform these operations.
 
-This section describes working with containers. For information on working with containers, please refer to the documentation on [Working with containers](https://docs.vngcloud.vn/display/VSEN/Working+with+containers).
+This section describes working with containers. For information on working with containers, please refer to the documentation on [Working with containers](https://docs.greennode.ai/display/VSEN/Working+with+containers).

@@ -8,7 +8,7 @@ Bạn đã khởi tạo project với chu kỳ lưu trữ ngắn hạn. Hiện t
 
 1\. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
 
-2\. Chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648499/image2023-3-6\_10-6-56.png?version=1\&modificationDate=1678072017000\&api=v2)tại **project** bạn muốn thực hiện gia hạn. Chọn **Gia hạn**.
+2\. Chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648499/image2023-3-6\_10-6-56.png?version=1\&modificationDate=1678072017000\&api=v2)tại **project** bạn muốn thực hiện gia hạn. Chọn **Gia hạn**.
 
 3\. Chọn **Chu kỳ** lưu trữ mong muốn gia hạn. Chúng tôi cung cấp các chu kỳ lưu trữ bao gồm: 1 tháng, 3 tháng, 6 tháng, 12 tháng, 24 tháng, 36 tháng. Khi bạn thực hiện chọn chu kỳ gia hạn, hệ thống sẽ tự động tính toán thời gian có hiệu lực của chu kỳ lưu trữ mới và tổng số tiền bạn cần chi trả cho việc gia hạn **project**.
 

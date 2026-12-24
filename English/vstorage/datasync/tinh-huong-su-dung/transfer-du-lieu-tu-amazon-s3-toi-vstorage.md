@@ -34,7 +34,7 @@ To ensure a successful transfer, make sure the Source and Destination informatio
 
 #### **Create the Transfer Job**
 
-**Step 1:** Log in to [https://datasync.console.greennode.ai/](https://datasync.console.greennode.ai/). If you don't have an account, [register for free](https://register.vngcloud.vn/signup).
+**Step 1:** Log in to [https://datasync.console.greennode.ai/](https://datasync.console.greennode.ai/). If you don't have an account, [register for free](https://register.greennode.ai/signup).
 
 **Step 2:** Click **Create a transfer job** to start creating a data transfer job.
 

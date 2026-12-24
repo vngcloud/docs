@@ -12,7 +12,7 @@ Below is a basic guide for creating Windows server on vServer, if you already ha
 
 Before you can perform Windows server initialization, make sure you initialize VPC, Subnet on the vServer system. Next, follow the steps below to initialize Windows server:
 
-1. Log in to vServer at [https://hcm-03.console.vngcloud.tech/vserver](https://hcm-03.console.vngcloud.tech/vserver/v-server/create-server) .
+1. Log in to vServer at [https://hcm-3.console.greennode.ai/vserver](https://hcm-3.console.greennode.ai/vserver/v-server/create-server) .
 2. Continue to select **Servers** .
 3. Select **Create a Server.**
 4. In the **Basic Configuration** section , enter **the Server name** to describe the name for your Server. The Server name can consist of letters (az, AZ, 0-9, '\_', '-'). The input data length is between 5 and 50. It cannot include leading or trailing spaces and the Server name must be different from the Username.
@@ -23,8 +23,8 @@ Before you can perform Windows server initialization, make sure you initialize V
 9. In **Volume Settings** , enter the configuration for Boot OS Volume (Root) including **Size GB** , **Volume Type SSD** and **IOPS** , then select **Next.**
 10. In addition, you can add **Data Volume** to the Server during the initialization process by selecting **Add Data volume,** then **enter** the configuration for the Data Volume including **Volume name** , **Size GB** , **Volume Type SSD** and **IOPS** , select **Next.**
 11. **Next, select the Network settings** parameter : Here you can select **VPC** to assign Private IP to Server and **Subnet** from the list you created earlier, or you can click [**here**](https://hcm-3.console.greennode.ai/vserver/network/vpc) to create a new VPC and Subnet. Note that after creating VPC and Subnet, it will be displayed on the list page for you to choose during Server initialization:
-    1. Check the Floating IP box to assign Public IP to the Server (Click [**here**](https://docs.vngcloud.vn/vng-cloud-document/vn/vserver/compute-hcm03-1a/network/floating-ip) to see instructions for attaching/ detach Floating IP)
-    2. **Security group** to manage ACL - Access Control List for Server. (Click [**here**](https://docs.vngcloud.vn/vng-cloud-document/vn/vserver/compute-hcm03-1a/security/security-groups) to see instructions for creating and managing Security group)
+    1. Check the Floating IP box to assign Public IP to the Server (Click [**here**](https://docs.greennode.ai/vn/vserver/compute/network/floating-ip) to see instructions for attaching/ detach Floating IP)
+    2. **Security group** to manage ACL - Access Control List for Server. (Click [**here**](https://docs.greennode.ai/vn/vserver/compute/security/security-groups) to see instructions for creating and managing Security group)
 12. **Enter Authentication** information : Empty: the system will automatically generate and attach a password or the user can manually adjust and enable or disable skipping the first password change.
 13. In **Other Settings** , you can choose Server Group or not according to your needs. You can assign Server to previously created Groups (With properties such as same Compute Host or different Compute Host)
 14. Select **Launch Server** and follow the payment steps to complete the server initialization.
@@ -362,7 +362,7 @@ To install and configure Active Directory Domain Service on Windows Server, you 
 * **File Storage Max quota:** in the file storage initialization step, you need to set a maximum quota limit for that file storage. This quota means the limit of storage capacity that the file storage can use, helping to manage resources effectively. **The minimum quota you need to choose is 1 TB and the maximum quota we provide is 50 TB.** If you need to use more than 50 TB for a file storage, please contact us.
 * **Network type** : for SMB file type, network type must be Private. At this point, you need to select **VPC** , **Subnet** that you have created from vServer Portal.
 
-![](https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FbUSJlfAEAZfeJLSFQliY%252Fimage.png%3Falt%3Dmedia%26token%3D1b8f335a-7128-4518-a567-e9677e79d402\&width=768\&dpr=4\&quality=100\&sign=90bff59a\&sv=2)
+![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FbUSJlfAEAZfeJLSFQliY%2Fimage.png?alt=media\&token=1b8f335a-7128-4518-a567-e9677e79d402)
 
 * **Window Authentication:** Configure access rights via **Active Directory Authentication**
   * **Active Directory Authentication:** If your Windows server uses Active Directory to manage users and access, AD Authentication is easy to integrate and centrally manage. You can authenticate via Active Directory domain name, DNS server IP addresses, Username, Password on your Active Directory. For example, for the Active Directory created above, I would enter:
@@ -372,13 +372,13 @@ To install and configure Active Directory Domain Service on Windows Server, you 
     * **Password** : The password you created in the **Install and configure Active Directory Domain Services** step , for example:`123456789aA@`
     * **Confirm Password:** Confirm password, for example:`123456789aA@`
 
-![](https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FsikFL2dXsq67YPmpT4Ih%252Fimage.png%3Falt%3Dmedia%26token%3D6f9becaf-4940-4407-879d-3cc89658cf4b\&width=768\&dpr=4\&quality=100\&sign=d8df520e\&sv=2)
+![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FsikFL2dXsq67YPmpT4Ih%2Fimage.png?alt=media\&token=6f9becaf-4940-4407-879d-3cc89658cf4b)
 
 **Step 5:** Select **Create File Storage.**
 
 **Step 6:** After the system has completed initializing the SMB File Storage, you can get the **File Storage IP Address** information in the File Storage details section and continue to perform the steps below.
 
-![](https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FdOWe797bSuWv7XDlUIX6%252Fimage.png%3Falt%3Dmedia%26token%3Dd00f5b8a-de91-4f0d-b8b0-d3e1617712af\&width=768\&dpr=4\&quality=100\&sign=98567db8\&sv=2)
+![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FdOWe797bSuWv7XDlUIX6%2Fimage.png?alt=media\&token=d00f5b8a-de91-4f0d-b8b0-d3e1617712af)
 
 ***
 
@@ -395,7 +395,7 @@ On Windows Server, you can map SMB file storage through the interface or command
    2. **Folder** : Enter the SMB share path, for example: `\\<File Storage IP Address>\<File Storage Name>`. For example `\\10.50.3.8\demo-smb`.
    3. Select **Finish** , once done, you can check in **File Explorer** to see the mapped drive.
 
-![](https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FtmqpZNn9bvkt3vzuDHaV%252Fimage.png%3Falt%3Dmedia%26token%3Db7e9ae83-e440-4558-8d83-d7e93a5120b1\&width=768\&dpr=4\&quality=100\&sign=eac7e872\&sv=2) ![](https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FXPjYoq6DGFXS40HirSNP%252Fimage.png%3Falt%3Dmedia%26token%3D39cb26b1-01b1-433b-a464-fededdf4aa28\&width=768\&dpr=4\&quality=100\&sign=e60022e5\&sv=2)
+![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FtmqpZNn9bvkt3vzuDHaV%2Fimage.png?alt=media\&token=b7e9ae83-e440-4558-8d83-d7e93a5120b1) ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FXPjYoq6DGFXS40HirSNP%2Fimage.png?alt=media\&token=39cb26b1-01b1-433b-a464-fededdf4aa28)
 
 **Attention:**
 

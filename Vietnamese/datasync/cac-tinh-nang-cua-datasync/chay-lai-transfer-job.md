@@ -17,7 +17,7 @@ Trong quá trình chạy transfer job, có thể xảy ra lỗi tại một ho�
 
 **Bước 5:** Lúc này, danh sách file bị transfer lỗi hiển thị.
 
-**Bước 6:** Chọn <img src="https://docs.vngcloud.vn/download/thumbnails/73761209/image2024-3-14_10-53-48.png?version=1&#x26;modificationDate=1710388429000&#x26;api=v2" alt="" data-size="line">.
+**Bước 6:** Chọn <img src="https://docs.greennode.ai/download/thumbnails/73761209/image2024-3-14_10-53-48.png?version=1&#x26;modificationDate=1710388429000&#x26;api=v2" alt="" data-size="line">.
 
 **Bước 7:** Chọn **Retry** để xác nhận chạy lại job.
 
