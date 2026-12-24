@@ -35,7 +35,7 @@ Bạn có thể xem zone của từng project tại danh sách project và **Zon
 
 ## Khác biệt so với region HAN02 và HCM04 <a href="#differences" id="differences"></a>
 
-<table data-full-width="true"><thead><tr><th>Tính năng</th><th>Global</th><th>HAN02 / HCM04</th></tr></thead><tbody><tr><td>Chọn zone khi khởi tạo project</td><td>Có</td><td>Không</td></tr><tr><td>Temporary credentials (STS)</td><td>Có</td><td>Không</td></tr><tr><td>Khởi tạo và phân quyền S3 key</td><td>Trên vIAM</td><td>Trên vStorage Portal</td></tr><tr><td>Bucket Policy cho IAM User Account và Service Account</td><td>Không, sử dụng IAM Policy</td><td>Có</td></tr><tr><td>Event notification</td><td>Không</td><td>Có</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Tính năng</th><th>Global</th><th>HAN02 / HCM04</th></tr></thead><tbody><tr><td>Chọn zone khi khởi tạo project</td><td>Có</td><td>Không</td></tr><tr><td>Temporary credentials (STS)</td><td>Có</td><td>Không</td></tr><tr><td>Khởi tạo và phân quyền S3 key</td><td>Trên vIAM</td><td>Trên vStorage Portal</td></tr><tr><td>Bucket Policy cho IAM User Account và Service Account</td><td>Không, sử dụng IAM Policy</td><td>Có</td></tr><tr><td>Event notification</td><td>Coming soon</td><td>Có</td></tr></tbody></table>
 
 ***
 

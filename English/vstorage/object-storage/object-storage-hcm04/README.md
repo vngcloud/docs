@@ -2,7 +2,7 @@
 
 GreenNode introduces to you the new **HCM04** **Region** for vStorage services. The standout features of this region include:
 
-* **High performance**: The HCM04 Region is designed to meet the needs of processing large traffic volumes with a speed of 10,000 requests per second per IP, providing exceptional performance that optimizes the operation of your applications and services.
+* **High performance**: The HCM04 Region is designed to meet the needs of processing large traffic volumes, providing exceptional performance that optimizes the operation of your applications and services.
 * **Enhanced security:** The HCM04 Region offers encryption mechanisms such as SSE-S3 and SSE-C that ensure absolute safety for customer data.
 * **New pricing plan - Instant Archive**: Notably, in the HCM04 region, we introduce the new Instant Archive pricing plan with lower costs, helping customers save on long-term data storage without incurring hidden fees while still fully meeting the criteria for backup storage..
 
@@ -24,17 +24,17 @@ The tables below list the maximum values for storage resources on your vStorage.
 
 #### Bandwidth <a href="#bandwidth" id="bandwidth"></a>
 
-<table data-full-width="true"><thead><tr><th>Farm</th><th>Download BW Domestic</th><th>Download BW International</th><th>Upload BW Domestic</th><th>Upload BW International</th></tr></thead><tbody><tr><td>HCM04</td><td>10Gbps shared</td><td>300Mbps</td><td>10Gbps shared</td><td>300Mbps</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Farm</th><th>Download BW Domestic</th><th>Download BW International</th><th>Upload BW Domestic</th><th>Upload BW International</th></tr></thead><tbody><tr><td>HCM04</td><td>10Gbps shared</td><td>TBA</td><td>10Gbps shared</td><td>TBA</td></tr></tbody></table>
 
 #### Request per limit <a href="#request-per-limit" id="request-per-limit"></a>
 
-* Per IP
+* Per IP: number of concurrent requests (similar to CCU), not requests per second
 
-<table data-full-width="true"><thead><tr><th width="167">Storage Class</th><th width="229">Put + Delete request</th><th>Get request</th></tr></thead><tbody><tr><td>Gold</td><td>200 request/s/IP</td><td>500 request/s/IP</td></tr><tr><td>Instant Archive</td><td>200 request/s/IP</td><td>500 request/s/IP</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th width="167">Storage Class</th><th width="229">Put + Delete request</th><th>Get request</th></tr></thead><tbody><tr><td>Gold</td><td>200 concurrent/IP</td><td>500 concurrent/IP</td></tr><tr><td>Instant Archive</td><td>200 concurrent/IP</td><td>500 concurrent/IP</td></tr></tbody></table>
 
-* Per path
+* Per bucket
 
-<table data-full-width="true"><thead><tr><th width="171">Storage Class</th><th width="199.727294921875">Request all types</th><th width="229">Put request</th><th>Get request</th><th>Delete request</th></tr></thead><tbody><tr><td>Gold</td><td>4000 request/s/path</td><td>1500 request/s/path</td><td>2500 request/s/path</td><td>1000 request/s/path</td></tr><tr><td>Instant Archive</td><td>2000 request/s/path</td><td>800 request/s/path</td><td>1500 request/s/path</td><td>400 request/s/path</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th width="171">Storage Class</th><th width="199.727294921875">Request all types</th><th width="229">Put request</th><th>Get request</th><th>Delete request</th></tr></thead><tbody><tr><td>Gold</td><td>4000 request/s/bucket</td><td>1500 request/s/bucket</td><td>2500 request/s/bucket</td><td>1000 request/s/bucket</td></tr><tr><td>Instant Archive</td><td>2000 request/s/bucket</td><td>800 request/s/bucket</td><td>1500 request/s/bucket</td><td>400 request/s/bucket</td></tr></tbody></table>
 
 #### Others <a href="#cac-han-muc-khac" id="cac-han-muc-khac"></a>
 

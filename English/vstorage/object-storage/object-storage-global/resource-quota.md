@@ -8,14 +8,14 @@ The tables below list the limits that apply to vStorage resources in the Global 
 
 ## Bandwidth <a href="#bandwidth" id="bandwidth"></a>
 
-<table data-full-width="true"><thead><tr><th>Region</th><th>Download BW Domestic</th><th>Upload BW Domestic</th></tr></thead><tbody><tr><td>Global</td><td>10Gbps shared</td><td>10Gbps shared</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Region</th><th>Download BW Domestic</th><th>Download BW International</th><th>Upload BW Domestic</th><th>Upload BW International</th></tr></thead><tbody><tr><td>Global</td><td>10Gbps shared</td><td>300Mbps shared</td><td>10Gbps shared</td><td>300Mbps shared</td></tr></tbody></table>
 
-## Request rate <a href="#request-rate" id="request-rate"></a>
+## Request rate and concurrency <a href="#request-rate" id="request-rate"></a>
 
-* Per IP
+* Per IP: number of concurrent requests (similar to CCU), not requests per second
 
-<table data-full-width="true"><thead><tr><th>Storage class</th><th>Put + Delete request</th><th>Get request</th></tr></thead><tbody><tr><td>Gold</td><td>200 request/s/IP</td><td>500 request/s/IP</td></tr><tr><td>Instant Archive</td><td>200 request/s/IP</td><td>500 request/s/IP</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Storage class</th><th>Put + Delete request</th><th>Get request</th></tr></thead><tbody><tr><td>Gold</td><td>200 concurrent/IP</td><td>500 concurrent/IP</td></tr><tr><td>Instant Archive</td><td>200 concurrent/IP</td><td>500 concurrent/IP</td></tr></tbody></table>
 
-* Per path
+* Per bucket
 
-<table data-full-width="true"><thead><tr><th>Storage class</th><th>All requests</th><th>Put request</th><th>Get request</th><th>Delete request</th></tr></thead><tbody><tr><td>Gold</td><td>4000 request/s/path</td><td>1500 request/s/path</td><td>2500 request/s/path</td><td>1000 request/s/path</td></tr><tr><td>Instant Archive</td><td>2000 request/s/path</td><td>800 request/s/path</td><td>1500 request/s/path</td><td>400 request/s/path</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Storage class</th><th>All requests</th><th>Put request</th><th>Get request</th><th>Delete request</th></tr></thead><tbody><tr><td>Gold</td><td>4000 request/s/bucket</td><td>1500 request/s/bucket</td><td>2500 request/s/bucket</td><td>1000 request/s/bucket</td></tr><tr><td>Instant Archive</td><td>2000 request/s/bucket</td><td>800 request/s/bucket</td><td>1500 request/s/bucket</td><td>400 request/s/bucket</td></tr></tbody></table>

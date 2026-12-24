@@ -69,7 +69,7 @@ Dưới đây là hướng dẫn cơ bản cho việc kết nối tới Windows 
 6. Tài khoản quản trị viên được chọn theo mặc định. Bạn cần sao chép và dán mật khẩu mà bạn đã lưu trước đó vào pop-up đăng nhập (Thông tin này lấy từ email), trong đó nhập thông tin **InstanceLogin** vào **Username**, **InstancePassword** vào **Password.**
 7. Chọn **OK.** Do tính chất của chứng chỉ tự ký, bạn có thể nhận được cảnh báo rằng chứng chỉ bảo mật không thể được xác thực. Sử dụng các bước sau để xác minh danh tính của máy tính từ xa hoặc chỉ cần chọn **Yes** (Windows) hoặc **Continue** (Mac OS X) nếu bạn tin cậy chứng chỉ.
 
-<img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FNH1l2utiMi3RJxfBoknu%2Fimage.png?alt=media&#x26;token=b50838b8-d830-4273-a67f-6ccfe237ccf4" alt="" data-size="original">
+<img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FNH1l2utiMi3RJxfBoknu%2Fimage.png?alt=media" alt="" data-size="original">
 
 8. Màn hình sẽ hiển thị đang kết nối đến máy chủ **Window** thành công
 
