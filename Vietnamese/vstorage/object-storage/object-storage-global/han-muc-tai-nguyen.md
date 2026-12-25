@@ -8,14 +8,14 @@ Bảng sau đây liệt kê các hạn mức áp dụng cho tài nguyên vStorag
 
 ## Bandwidth <a href="#bandwidth" id="bandwidth"></a>
 
-<table data-full-width="true"><thead><tr><th>Region</th><th>Download BW Domestic</th><th>Upload BW Domestic</th></tr></thead><tbody><tr><td>Global</td><td>10Gbps shared</td><td>10Gbps shared</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Region</th><th>Download BW Domestic</th><th>Download BW International</th><th>Upload BW Domestic</th><th>Upload BW International</th></tr></thead><tbody><tr><td>Global</td><td>10Gbps shared</td><td>300Mbps shared</td><td>10Gbps shared</td><td>300Mbps shared</td></tr></tbody></table>
 
-## Tần suất request <a href="#request-rate" id="request-rate"></a>
+## Tần suất và số request đồng thời <a href="#request-rate" id="request-rate"></a>
 
-* Theo IP
+* Theo IP: số request đồng thời (concurrent, tương tự CCU), không phải số request mỗi giây
 
-<table data-full-width="true"><thead><tr><th>Gói lưu trữ</th><th>Put + Delete request</th><th>Get request</th></tr></thead><tbody><tr><td>Gold</td><td>200 request/s/IP</td><td>500 request/s/IP</td></tr><tr><td>Instant Archive</td><td>200 request/s/IP</td><td>500 request/s/IP</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Gói lưu trữ</th><th>Put + Delete request</th><th>Get request</th></tr></thead><tbody><tr><td>Gold</td><td>200 concurrent/IP</td><td>500 concurrent/IP</td></tr><tr><td>Instant Archive</td><td>200 concurrent/IP</td><td>500 concurrent/IP</td></tr></tbody></table>
 
-* Theo path
+* Theo bucket
 
-<table data-full-width="true"><thead><tr><th>Gói lưu trữ</th><th>Tất cả request</th><th>Put request</th><th>Get request</th><th>Delete request</th></tr></thead><tbody><tr><td>Gold</td><td>4000 request/s/path</td><td>1500 request/s/path</td><td>2500 request/s/path</td><td>1000 request/s/path</td></tr><tr><td>Instant Archive</td><td>2000 request/s/path</td><td>800 request/s/path</td><td>1500 request/s/path</td><td>400 request/s/path</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Gói lưu trữ</th><th>Tất cả request</th><th>Put request</th><th>Get request</th><th>Delete request</th></tr></thead><tbody><tr><td>Gold</td><td>4000 request/s/bucket</td><td>1500 request/s/bucket</td><td>2500 request/s/bucket</td><td>1000 request/s/bucket</td></tr><tr><td>Instant Archive</td><td>2000 request/s/bucket</td><td>800 request/s/bucket</td><td>1500 request/s/bucket</td><td>400 request/s/bucket</td></tr></tbody></table>

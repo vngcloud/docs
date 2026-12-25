@@ -10,7 +10,7 @@
 
 | Page | Description | Access |
 |---|---|---|
-| **Usage & Cost** | Dashboard for requests, errors, tokens and cost by agent, API key, provider and model — with filters and a time range shared by both tabs | Root, Admin, Viewer (full org data); Member (own data only) |
+| **Usage & Cost** | Dashboard for requests, errors, tokens and cost by agent, API key, provider and model — with filters and a time range shared by both tabs | Root, Admin, Viewer, Member |
 | **Budget & Alerts** | Set a monthly budget limit (VND) and configure automated alerts when spending approaches the limit | Root only |
 
 ---

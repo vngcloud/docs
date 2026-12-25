@@ -6,8 +6,7 @@
 
 ## Prerequisites
 
-- Signed in with role **Root**, **Admin** or **Viewer** to see full org data
-- Or role **Member** to see data for agents and API keys you created
+- Signed in with role **Root**, **Admin**, **Viewer** or **Member**
 
 ---
 
@@ -224,7 +223,6 @@ Every amount is an integer VND; sums are computed on raw values and rounded only
 | **Root** | Full org data (all agents, providers, models, MaaS/Runtime) + access to **Budget & Alerts** |
 | **Admin** | Full org data; no access to **Budget & Alerts** |
 | **Viewer** | Full org data; no access to **Budget & Alerts** |
-| **Member** | Only agents and API keys you created; the **No agent** row counts only requests made without an agent using your keys; the **Budget used** card reads "Not applicable to your role" |
 
 ---
 

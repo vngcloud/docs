@@ -3,7 +3,7 @@
 After you successfully complete the above steps, the automatic renewal feature for the project has been turned off.
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
-2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FEedDoSjQC1v0i4G6OKT6%2Fimage.png?alt=media\&token=5270bd91-5976-4b49-9747-6c848e043f7e)in **the project** you want to disable auto-renew. Select **Disable Auto-renew.**
+2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FEedDoSjQC1v0i4G6OKT6%2Fimage.png?alt=media)in **the project** you want to disable auto-renew. Select **Disable Auto-renew.**
 3. **The Disable Auto-renew** screen is displayed **.**
 4. Select **OK.**
 
@@ -69,7 +69,7 @@ To view the properties for a project, you can:
 
 1. Log in to [https://vstorage.console.greennode.ai/storage](https://vstorage.console.greennode.ai/storage/list) .
 2. Select **Region: HCM04**
-3. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FUezdPyPY1knPTFpXbLOa%2Fimage.png?alt=media\&token=f6613ac8-8cb7-4055-91fe-8676327c00ae)in **the project** you want to see details.
+3. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FUezdPyPY1knPTFpXbLOa%2Fimage.png?alt=media)in **the project** you want to see details.
 4. **On the project** details page , you can view and use properties for the project.
 
 * **Information** : Provides general project information such as Total quota, Total usage, Project type, Account URL, Project Owner.
@@ -88,7 +88,7 @@ You have initialized the project with an initial quota that matches your storage
 To change the quota for a project, you can:
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
-2. Select the checkbox at the project you want to increase or decrease the limit and select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FklArErUf8YJCZgjw6j8E%2Fimage.png?alt=media\&token=8bf06cfe-52c0-4060-837b-caa420fea819)or you can also select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FrxitUMM9JIncMgn4JDAK%2Fimage.png?alt=media\&token=7baaf770-23ce-478c-816f-bd324ab4ddee)then select Resize.
+2. Select the checkbox at the project you want to increase or decrease the limit and select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FklArErUf8YJCZgjw6j8E%2Fimage.png?alt=media)or you can also select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FrxitUMM9JIncMgn4JDAK%2Fimage.png?alt=media)then select Resize.
 3. **The Resize project** screen is displayed **.** Select the storage **quota you want to increase, the storage quota** you can increase or decrease to the maximum or minimum **quota** provided by the hosting package. You cannot adjust the storage **quota** to be smaller or larger than this value.
 4. Select **Resize project.**
 5. Select **Checkout** after reviewing your shopping cart and payment method.
@@ -107,7 +107,7 @@ You have started your project with a short retention period. Now your business n
 To renew a project, you can:
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
-2. Select the checkbox at **the project** you want to increase or decrease the limit and select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F1HTMWIvPjqwnOkYKUU7v%2Fimage.png?alt=media\&token=e30c9175-97b4-4ab3-8645-57e51c206768)or you can also select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FrxitUMM9JIncMgn4JDAK%2Fimage.png?alt=media\&token=7baaf770-23ce-478c-816f-bd324ab4ddee)then select **Renew** .
+2. Select the checkbox at **the project** you want to increase or decrease the limit and select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F1HTMWIvPjqwnOkYKUU7v%2Fimage.png?alt=media)or you can also select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FrxitUMM9JIncMgn4JDAK%2Fimage.png?alt=media)then select **Renew** .
 3. Select the desired storage period to renew. We offer storage periods of **1 month, 3 months, 6 months, 12 months, 24 months, 36 months . When you select a renewal period, the system will automatically calculate the effective time of the new storage period and the total amount you need to pay for project** renewal .
 4. Select **Checkout** after reviewing your shopping cart and payment method.
 5. Select **Continue to checkout** and make payment after choosing the appropriate payment method.
@@ -148,7 +148,7 @@ After you successfully complete the above steps, the new retention period after 
 <summary>Set up auto-renewal on previously created projects</summary>
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
-2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FK4egjGi7BcVc4LoWfjmV%2Fimage.png?alt=media\&token=5b4d93e0-8bd9-4970-a85e-e3564c780054)at **the project** you want to perform auto-renew setup. Select Enable Auto-renew.
+2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FK4egjGi7BcVc4LoWfjmV%2Fimage.png?alt=media)at **the project** you want to perform auto-renew setup. Select Enable Auto-renew.
 3. **The Enable Auto-renew** screen is displayed **.** Select the renewal **Period** you want.
 4. Select **OK.**
 
@@ -161,7 +161,7 @@ After you successfully complete the above steps, the new retention period after 
 <summary>Remove auto-renewal on a project that was previously set to auto-renewal</summary>
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
-2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FEedDoSjQC1v0i4G6OKT6%2Fimage.png?alt=media\&token=5270bd91-5976-4b49-9747-6c848e043f7e)in **the project** you want to disable auto-renew. Select **Disable Auto-renew.**
+2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FEedDoSjQC1v0i4G6OKT6%2Fimage.png?alt=media)in **the project** you want to disable auto-renew. Select **Disable Auto-renew.**
 3. **The Disable Auto-renew** screen is displayed **.**
 4. Select **OK.**
 
@@ -178,7 +178,7 @@ You have created a project with the appropriate hosting package. Now your busine
 To delete a project, you can:
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
-2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FkcyUBgpsSXeMN2pcVWWi%2Fimage.png?alt=media\&token=94a5949b-5b8c-4780-9b32-9fa7175fab46)in the project you want to delete. Select **Delete** .
+2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FkcyUBgpsSXeMN2pcVWWi%2Fimage.png?alt=media)in the project you want to delete. Select **Delete** .
 3. Enter the string **delete me** and select **Delete.**
 
 After you delete the project, the deleted project will disappear from your project list. At this time, the deleted project will be in **the Trash** , your deleted project will be stored in **the Trash** for 7 days without any charge. During these 7 days, you can restore the deleted project. To restore, see the instructions in the Restore project section. If after 7 days you do not restore the project, the project and all data inside will be completely deleted from the system and cannot be restored.
@@ -196,7 +196,7 @@ The Auto-scale Quota feature in vStorage allows you to set up automatic storage 
 To set up automatic growth for a project, you can:
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
-2. In the project that needs to set Auto-scale Quota, select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media\&token=e9cdb754-9a75-4868-90bf-67e670048eb5)then select **Auto-scale** and continue to select **Configure Auto-scale** or select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media\&token=3164ca6e-fc29-4fd0-b88a-34a960d4cde0)then select **Set Auto-scale**.
+2. In the project that needs to set Auto-scale Quota, select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media)then select **Auto-scale** and continue to select **Configure Auto-scale** or select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media)then select **Set Auto-scale**.
 3. **At the Auto-scale** configuration screen , set up the necessary parameters for **Auto Scale**. Specifically:
 
 * **Set Quota Unit:** you can choose 1 of 2 types of units including **GB** or **Percent**.
@@ -204,7 +204,7 @@ To set up automatic growth for a project, you can:
 * **Set Quota Increment Level** : enter desired increment level in **GB** or **Percent**.
 
 1. **Choose to receive email** notification when quota increase is successful if desired.
-2. Enable **Auto-scale** at the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media\&token=247a3e39-731f-4fdb-a2f4-08b6bf8bbf2d). When this icon becomes , ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media\&token=94d216a5-2e33-489e-884d-f837683920c6)it means you have successfully enabled **Auto-scale.**
+2. Enable **Auto-scale** at the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media). When this icon becomes , ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media)it means you have successfully enabled **Auto-scale.**
 
 {% hint style="info" %}
 **Attention:**
@@ -228,13 +228,13 @@ The **Usage alert** feature in vStorage allows you to set up automatic alert bas
 To set up automatic alert for a project, you can:
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
-2. In the project that needs to set Usage alert, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media&#x26;token=e9cdb754-9a75-4868-90bf-67e670048eb5" alt="" data-size="line"> then select **Usage alert** and continue to select **Configure Usage alert**.
+2. In the project that needs to set Usage alert, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media" alt="" data-size="line"> then select **Usage alert** and continue to select **Configure Usage alert**.
 3. At the **Usage alert** configuration screen , set up the necessary parameters for **Usage alert**. Specifically:
 
 * Set **Quota Unit:** you can choose 1 of 2 types of units including **GB** or **Percent**.
 * Set **Quota Threshold** or **Quota Remain:** If you choose **Quota Unit** as **Percent** , here you will enter the percentage of usage threshold that when reached will trigger the usage alert. If you choose **Quota Unit** as **GB** , here you will enter the remaining quota that when reached will trigger the usage alert.
 
-4. Enable **Usage alert** at the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media&#x26;token=247a3e39-731f-4fdb-a2f4-08b6bf8bbf2d" alt="" data-size="line">. When this icon becomes <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media&#x26;token=94d216a5-2e33-489e-884d-f837683920c6" alt="" data-size="line">it means you have successfully enabled **Usage alert.**
+4. Enable **Usage alert** at the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media" alt="" data-size="line">. When this icon becomes <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media" alt="" data-size="line">it means you have successfully enabled **Usage alert.**
 5. Click **Manage your notification recievers** if you want to set up additional email lists to receive alerts.
 
 {% hint style="info" %}
@@ -282,7 +282,7 @@ The default POC resource usage time coincides with the POC wallet expiration tim
 After you create a project using POC wallet, you can continue to extend the project using Poc wallet. For details, follow these steps:
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
-2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FygA5fq4dzy9Rq5tPOgx2%2Fimage.png?alt=media\&token=721a82c5-eb44-4657-9af9-82d2129a5c2d)at **the project** you want to renew. Select **Renew.**
+2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FygA5fq4dzy9Rq5tPOgx2%2Fimage.png?alt=media)at **the project** you want to renew. Select **Renew.**
 3. **You can extend the project using POC wallet if you have extended the POC wallet usage period. After you extend the POC wallet usage period, the time you can extend the project is the period from the current end date to the new expiration date of the POC wallet** . To extend the POC wallet usage period, please contact the Sales staff or the staff who directly supports you or open a support ticket on our system. Select **Extend**.
 4. Select **Checkout PoC** .
 
@@ -307,7 +307,7 @@ Now the **project will be completely remove** from vStorage.
 <summary>Stop POC a project</summary>
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) .
-2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F7MKwglc67piWKdxGb7Jc%2Fimage.png?alt=media\&token=c06c8276-677f-4192-8a54-20bc35c657c7)at **the project** you want to stop POC. Select **Stop POC**.
+2. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F7MKwglc67piWKdxGb7Jc%2Fimage.png?alt=media)at **the project** you want to stop POC. Select **Stop POC**.
 3. Select **Stop POC** .
 
 Once you successfully stop the POC, your project will be converted to a prepaid resource type with expired status.

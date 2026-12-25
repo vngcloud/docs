@@ -12,7 +12,7 @@ To initialize an S3 key, follow the instructions below:
 
 1. Log in to [https://vstorage.console.greennode.ai with ](https://vstorage.console.greennode.ai/storage/list)<mark style="background-color:orange;">Root User Account</mark> .
 2. Select **Region HCM04.**
-3. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FzBejUW7ARqXZMMLNJPI2%2Fimage.png?alt=media\&token=67d600f9-d645-434f-b403-be01af3603e0)in the project you just created and then select **Identity and Access Management.**
+3. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FzBejUW7ARqXZMMLNJPI2%2Fimage.png?alt=media)in the project you just created and then select **Identity and Access Management.**
 4. Under **List of S3 keys of this project** , select **Generate S3 key** .
 5. Select **Copy** or **Download** to download the Access Key/Secret Key information you just generated.
 
@@ -35,7 +35,7 @@ To initialize an S3 key, follow the instructions below:
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list) with your <mark style="background-color:orange;">IAM User Account</mark> .
 2. Select **Region HCM04.**
-3. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FzBejUW7ARqXZMMLNJPI2%2Fimage.png?alt=media\&token=67d600f9-d645-434f-b403-be01af3603e0)in the project you just created and then select **Identity and Access Management.**
+3. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FzBejUW7ARqXZMMLNJPI2%2Fimage.png?alt=media)in the project you just created and then select **Identity and Access Management.**
 4. Under **List of S3 keys of this project** , select **Generate S3 key** .
 5. Select **Copy** or **Download** to download the Access Key/Secret Key information you just generated.
 
@@ -184,7 +184,7 @@ To cancel (delete) one or more previously created S3 keys, follow the instructio
 
 1. Log in to [https://vstorage.console.greennode.ai with ](https://vstorage.console.greennode.ai/storage/list)Root User Account or IAM User Account .
 2. Select region **HCM04**
-3. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FzBejUW7ARqXZMMLNJPI2%2Fimage.png?alt=media\&token=67d600f9-d645-434f-b403-be01af3603e0)in the project you just created and then select **Identity and Access Management.**
+3. Select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FzBejUW7ARqXZMMLNJPI2%2Fimage.png?alt=media)in the project you just created and then select **Identity and Access Management.**
 4. In List **of S3 keys of this project** , select **the S3 key** you want to delete and then select **Delete.**
 
 Once the S3 key is successfully cancelled, you will no longer be able to use this S3 key to access vStorage. Be careful when cancelling (deleting) an S3 account as you will not be able to recover this deleted account.

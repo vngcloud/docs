@@ -362,7 +362,7 @@ To install and configure Active Directory Domain Service on Windows Server, you 
 * **File Storage Max quota:** in the file storage initialization step, you need to set a maximum quota limit for that file storage. This quota means the limit of storage capacity that the file storage can use, helping to manage resources effectively. **The minimum quota you need to choose is 1 TB and the maximum quota we provide is 50 TB.** If you need to use more than 50 TB for a file storage, please contact us.
 * **Network type** : for SMB file type, network type must be Private. At this point, you need to select **VPC** , **Subnet** that you have created from vServer Portal.
 
-![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FbUSJlfAEAZfeJLSFQliY%2Fimage.png?alt=media\&token=1b8f335a-7128-4518-a567-e9677e79d402)
+![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FbUSJlfAEAZfeJLSFQliY%2Fimage.png?alt=media)
 
 * **Window Authentication:** Configure access rights via **Active Directory Authentication**
   * **Active Directory Authentication:** If your Windows server uses Active Directory to manage users and access, AD Authentication is easy to integrate and centrally manage. You can authenticate via Active Directory domain name, DNS server IP addresses, Username, Password on your Active Directory. For example, for the Active Directory created above, I would enter:
@@ -372,13 +372,13 @@ To install and configure Active Directory Domain Service on Windows Server, you 
     * **Password** : The password you created in the **Install and configure Active Directory Domain Services** step , for example:`123456789aA@`
     * **Confirm Password:** Confirm password, for example:`123456789aA@`
 
-![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FsikFL2dXsq67YPmpT4Ih%2Fimage.png?alt=media\&token=6f9becaf-4940-4407-879d-3cc89658cf4b)
+![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FsikFL2dXsq67YPmpT4Ih%2Fimage.png?alt=media)
 
 **Step 5:** Select **Create File Storage.**
 
 **Step 6:** After the system has completed initializing the SMB File Storage, you can get the **File Storage IP Address** information in the File Storage details section and continue to perform the steps below.
 
-![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FdOWe797bSuWv7XDlUIX6%2Fimage.png?alt=media\&token=d00f5b8a-de91-4f0d-b8b0-d3e1617712af)
+![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FdOWe797bSuWv7XDlUIX6%2Fimage.png?alt=media)
 
 ***
 
@@ -395,7 +395,7 @@ On Windows Server, you can map SMB file storage through the interface or command
    2. **Folder** : Enter the SMB share path, for example: `\\<File Storage IP Address>\<File Storage Name>`. For example `\\10.50.3.8\demo-smb`.
    3. Select **Finish** , once done, you can check in **File Explorer** to see the mapped drive.
 
-![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FtmqpZNn9bvkt3vzuDHaV%2Fimage.png?alt=media\&token=b7e9ae83-e440-4558-8d83-d7e93a5120b1) ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FXPjYoq6DGFXS40HirSNP%2Fimage.png?alt=media\&token=39cb26b1-01b1-433b-a464-fededdf4aa28)
+![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FtmqpZNn9bvkt3vzuDHaV%2Fimage.png?alt=media) ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FXPjYoq6DGFXS40HirSNP%2Fimage.png?alt=media)
 
 **Attention:**
 

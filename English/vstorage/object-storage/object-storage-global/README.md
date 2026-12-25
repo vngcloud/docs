@@ -35,7 +35,7 @@ You can see the zone of each project in the project list, and the **Primary zone
 
 ## Differences from the HAN02 and HCM04 regions <a href="#differences" id="differences"></a>
 
-<table data-full-width="true"><thead><tr><th>Feature</th><th>Global</th><th>HAN02 / HCM04</th></tr></thead><tbody><tr><td>Zone selection when creating a project</td><td>Yes</td><td>No</td></tr><tr><td>Temporary credentials (STS)</td><td>Yes</td><td>No</td></tr><tr><td>Creating S3 keys and assigning their permissions</td><td>On vIAM</td><td>On vStorage Portal</td></tr><tr><td>Bucket Policy for IAM User Accounts and Service Accounts</td><td>No, use IAM Policy</td><td>Yes</td></tr><tr><td>Event notification</td><td>No</td><td>Yes</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>Feature</th><th>Global</th><th>HAN02 / HCM04</th></tr></thead><tbody><tr><td>Zone selection when creating a project</td><td>Yes</td><td>No</td></tr><tr><td>Temporary credentials (STS)</td><td>Yes</td><td>No</td></tr><tr><td>Creating S3 keys and assigning their permissions</td><td>On vIAM</td><td>On vStorage Portal</td></tr><tr><td>Bucket Policy for IAM User Accounts and Service Accounts</td><td>No, use IAM Policy</td><td>Yes</td></tr><tr><td>Event notification</td><td>Coming soon</td><td>Yes</td></tr></tbody></table>
 
 ***
 

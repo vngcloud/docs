@@ -49,9 +49,9 @@ Create a project by following the steps below:
 9. Select **Period** according to your needs.
 10. **Go through the Checkout** steps and your **Project** will be created.
 
-<figure><img src="../../../../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-create-project-01.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-create-project-02.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -71,7 +71,7 @@ To view the properties for a project, you can:
 * **History** : Provides historical information affecting the project including action type, action status, time the action occurred, and a detailed description of the action if available.
 * **Connection Information** : Provides commands and configuration files to connect the project to S3.
 
-<figure><img src="../../../../.gitbook/assets/image (581).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-project-info-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -89,7 +89,7 @@ To change the quota for a project, you can:
 
 After you successfully complete the above 6 steps, the new total **quota** value after change will be updated on the general information of the project you selected.
 
-<figure><img src="../../../../.gitbook/assets/image (584).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-resize-project-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -100,12 +100,14 @@ You have started your project with a short retention period. Now your business n
 To renew a project, you can:
 
 1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Select the checkbox at **the project** you want to increase or decrease the limit and select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F1HTMWIvPjqwnOkYKUU7v%2Fimage.png?alt=media\&token=e30c9175-97b4-4ab3-8645-57e51c206768)or you can also select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FrxitUMM9JIncMgn4JDAK%2Fimage.png?alt=media\&token=7baaf770-23ce-478c-816f-bd324ab4ddee)then select **Renew**.
+2. Select the checkbox at **the project** you want to increase or decrease the limit and select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F1HTMWIvPjqwnOkYKUU7v%2Fimage.png?alt=media)or you can also select the icon ![](https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FrxitUMM9JIncMgn4JDAK%2Fimage.png?alt=media)then select **Renew**.
 3. Select the desired storage period to renew. We offer storage periods of **1 month, 3 months, 6 months, 12 months, 24 months, 36 months . When you select a renewal period, the system will automatically calculate the effective time of the new storage period and the total amount you need to pay for project** renewal.
 4. Select **Checkout** after reviewing your shopping cart and payment method.
 5. Select **Continue to checkout** and make payment after choosing the appropriate payment method.
 
 After you successfully complete the above 5 steps, the new retention period after project renewal will be updated on the general information of the project you selected.
+
+<figure><img src="../../../../.gitbook/assets/global-en-renew-project-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -147,6 +149,8 @@ After you complete the steps above, the new storage period is shown in the gener
 
 After you complete the steps above, the new storage period is shown in the general information of the project.
 
+<figure><img src="../../../../.gitbook/assets/global-en-auto-renew-project-01.png" alt=""><figcaption></figcaption></figure>
+
 </details>
 
 <details>
@@ -180,6 +184,8 @@ If you delete a project before the initial retention period, we will refund you,
 
 Because deleting a project is risky, we recommend that you consider carefully and create a backup version of the project before deleting it.
 
+<figure><img src="../../../../.gitbook/assets/global-en-delete-project-01.png" alt=""><figcaption></figcaption></figure>
+
 ***
 
 ## Auto-scale Quota <a href="#tang-dung-luong-tu-dong-auto-scale-quota" id="tang-dung-luong-tu-dong-auto-scale-quota"></a>
@@ -189,7 +195,7 @@ The Auto-scale Quota feature in vStorage allows you to set up automatic storage 
 To set up automatic growth for a project, you can:
 
 1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. In the project that needs to set Auto-scale Quota, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media&#x26;token=e9cdb754-9a75-4868-90bf-67e670048eb5" alt="" data-size="line"> then select **Auto-scale** and continue to select **Configure Auto-scale** or select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media&#x26;token=3164ca6e-fc29-4fd0-b88a-34a960d4cde0" alt="" data-size="line"> then select **Set Auto-scale**.
+2. In the project that needs to set Auto-scale Quota, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media" alt="" data-size="line"> then select **Auto-scale** and continue to select **Configure Auto-scale** or select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media" alt="" data-size="line"> then select **Set Auto-scale**.
 3. **At the Auto-scale** configuration screen , set up the necessary parameters for **Auto Scale** . Specifically:
 
 * **Set Quota Unit:** you can choose 1 of 2 types of units including **GB** or **Percent**.
@@ -197,7 +203,7 @@ To set up automatic growth for a project, you can:
 * **Set Quota Increment Level** : enter desired increment level in **GB** or **Percent**.
 
 4. **Choose to receive email** notification when quota increase is successful if desired.
-5. Enable **Auto-scale** at the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media&#x26;token=247a3e39-731f-4fdb-a2f4-08b6bf8bbf2d" alt="" data-size="line">. When this icon becomes <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media&#x26;token=94d216a5-2e33-489e-884d-f837683920c6" alt="" data-size="line">it means you have successfully enabled **Auto-scale.**
+5. Enable **Auto-scale** at the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media" alt="" data-size="line">. When this icon becomes <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media" alt="" data-size="line">it means you have successfully enabled **Auto-scale.**
 
 {% hint style="info" %}
 **Attention:**
@@ -208,9 +214,9 @@ To set up automatic growth for a project, you can:
 * If the capacity increase **fails** , the user will receive an email notification. After two consecutive auto-scaling failures, our system will stop sending email notifications to you. You need to proactively access vStorage to manually resize the project according to the instructions above.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/Screenshot from 2026-05-04 14-29-43.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-auto-scale-project-01.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/Screenshot from 2026-05-04 14-29-47.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-auto-scale-project-02.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -221,13 +227,13 @@ The **Usage alert** feature in vStorage allows you to set up automatic alert bas
 To set up automatic alert for a project, you can:
 
 1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. In the project that needs to set Usage alert, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media&#x26;token=e9cdb754-9a75-4868-90bf-67e670048eb5" alt="" data-size="line"> then select **Usage alert** and continue to select **Configure Usage alert**.
+2. In the project that needs to set Usage alert, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media" alt="" data-size="line"> then select **Usage alert** and continue to select **Configure Usage alert**.
 3. At the **Usage alert** configuration screen , set up the necessary parameters for **Usage alert**. Specifically:
 
 * Set **Quota Unit:** you can choose 1 of 2 types of units including **GB** or **Percent**.
 * Set **Quota Threshold** or **Quota Remain:** If you choose **Quota Unit** as **Percent** , here you will enter the percentage of usage threshold that when reached will trigger the usage alert. If you choose **Quota Unit** as **GB** , here you will enter the remaining quota that when reached will trigger the usage alert.
 
-4. Enable **Usage alert** at the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media&#x26;token=247a3e39-731f-4fdb-a2f4-08b6bf8bbf2d" alt="" data-size="line">. When this icon becomes <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media&#x26;token=94d216a5-2e33-489e-884d-f837683920c6" alt="" data-size="line">it means you have successfully enabled **Usage alert.**
+4. Enable **Usage alert** at the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media" alt="" data-size="line">. When this icon becomes <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media" alt="" data-size="line">it means you have successfully enabled **Usage alert.**
 5. Click **Manage your notification recievers** if you want to set up additional email lists to receive alerts.
 
 {% hint style="info" %}
@@ -236,9 +242,9 @@ To set up automatic alert for a project, you can:
 * **The vStorage system will perform a 2-times per day** usage alert check to automatically alert usage based on the set threshold.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/Screenshot from 2026-05-04 14-29-54.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-usage-alert-project-01.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/Screenshot from 2026-05-04 14-30-00.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-usage-alert-project-02.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
