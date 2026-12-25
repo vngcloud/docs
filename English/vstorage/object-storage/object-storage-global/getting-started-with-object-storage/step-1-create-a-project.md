@@ -15,6 +15,6 @@ Create a project by following the steps below:
 9. Select **Period** according to your needs.
 10. **Go through the Checkout** steps and your **Project** will be created.
 
-<figure><img src="../../../../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-create-project-01.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-create-project-02.png" alt=""><figcaption></figcaption></figure>
