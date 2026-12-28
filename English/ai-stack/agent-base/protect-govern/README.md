@@ -10,7 +10,7 @@ Rate Limit helps you control traffic to your AI Agents and protect your system f
 
 | Feature | Description |
 |---|---|
-| **Rate Limit** | Cap Requests and Tokens per period, applied per Model or API Key |
+| **Rate Limit** | Set Requests and Tokens limits per model for an API key with a policy, and choose which models the key can call |
 
 ---
 
@@ -18,4 +18,4 @@ Rate Limit helps you control traffic to your AI Agents and protect your system f
 
 | I want to... | Go to |
 |---|---|
-| Create and manage Rate Limits | [Rate Limit](rate-limit.md) |
+| Create a policy and add it to API keys | [Rate Limit](rate-limit.md) |

@@ -6,6 +6,24 @@ Tổng hợp các bản cập nhật của toàn bộ sản phẩm trong GreenNo
 
 ## Tháng 12, 2026
 
+**GreenNode MaaS — Kiểm soát từng API key: chọn model và đặt limit riêng**
+
+Bạn ngăn được ứng dụng thử nghiệm chiếm hết hạn mức của ứng dụng production: bạn quyết định mỗi API key được gọi model nào và gọi bao nhiêu, bằng một **policy**.
+
+* **Chủ động chi phí:** key chỉ gọi được những model bạn chọn, trong mức limit token và request theo phút, giờ, ngày hoặc tháng.
+* **Giảm rủi ro khi lộ key:** key bị lộ không gọi được model ngoài policy.
+* **Quản lý nhiều key trong một lần:** gắn một policy cho nhiều key, sửa một lần là áp dụng cho tất cả.
+* **Biết trước giới hạn:** Platform limit của từng model hiển thị ngay trên trang chi tiết, để bạn lên kế hoạch lưu lượng trước khi gặp lỗi `429`.
+* API key chưa có policy vẫn gọi được mọi model đã bật như trước.
+* Tìm hiểu thêm tại [Rate Limit](agent-base/protect-govern/rate-limit.md).
+
+**GreenNode AI Platform — Usage & Cost: biết tiền đang đi đâu và cache hiệu quả đến mức nào**
+
+* **Tìm nhanh model làm tăng chi phí:** biểu đồ **Cost over time** xem được theo model, bên cạnh theo provider.
+* **Biết prompt caching có hiệu quả không:** **Cache hit rate** cho biết bao nhiêu phần trăm input token được phục vụ từ cache, theo thời gian và theo từng model.
+* **Biết nên tối ưu ở đâu trước:** sắp xếp model theo cache hit rate thấp nhất để chọn prompt cần cải thiện.
+* Tìm hiểu thêm tại [Xem Usage & Cost](usage-budget/xem-usage-cost.md) và [Prompt caching](model-as-a-service/features/prompt-caching.md).
+
 **GreenNode AI Platform – Usage & Cost: số liệu chi phí đúng theo bộ lọc và dễ hiểu hơn**
 
 Trang Usage & Cost tách lỗi theo phía gây lỗi, thêm tỉ lệ thành công và bảng lỗi theo nguyên nhân; Total cost giờ tính đúng theo bộ lọc và khoảng thời gian đã chọn.
@@ -15,11 +33,10 @@ Trang Usage & Cost tách lỗi theo phía gây lỗi, thêm tỉ lệ thành cô
 * **Total cost** đúng theo bộ lọc và range; mọi bảng chi phí cộng lại đúng bằng Total, có dấu ✓ xác nhận.
 * Tìm hiểu thêm tại [Xem Usage & Cost](usage-budget/xem-usage-cost.md).
 
-**GreenNode MaaS — Nâng cấp danh mục model: UI Portal, Models API và docs tự đồng bộ**
+**GreenNode MaaS — Nâng cấp danh mục model: UI Portal và Models API**
 
 * **Portal:** trang Models lọc theo Provider / Model type / Context length / Input modality / Use case và bật/tắt model ngay trên thẻ; trang chi tiết model có giá credit/1M token, capabilities, thông số self-host và code mẫu Chat / Messages / Responses.
 * **API:** `GET /v1/models` và `GET /v1/models/{id}` trả đầy đủ metadata chuẩn OpenAI/OpenRouter (context length, modality, pricing, supported parameters).
-* **Docs:** danh mục model tự đồng bộ từ Portal, không còn lệch — xem [Models API](model-as-a-service/api-reference/models.md) và [hướng dẫn dùng Portal](model-as-a-service/portal/models.md).
 
 ***
 

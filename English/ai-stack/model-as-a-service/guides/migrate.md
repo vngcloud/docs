@@ -64,5 +64,5 @@ const client = new OpenAI({
 2. Set `reasoning_effort` explicitly and raise `max_tokens`; otherwise answers can come back empty with `finish_reason: "length"`.
 3. Remove features that are not supported: stored responses, `file_search`, `code_interpreter`, PDF file parts. See [Compatibility](compatibility.md).
 4. Switch error handling to the `x-ai-error-code` values. See [Errors](../api-reference/errors.md).
-5. Check the default rate limit (10 RPM) against your traffic. See [Rate limits](../portal/rate-limits.md).
+5. Check the Platform limit of the model you chose against your traffic. See [Rate limits](../portal/rate-limits.md).
 6. Raise HTTP client timeouts to at least 10 minutes, or stream.

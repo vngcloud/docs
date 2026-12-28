@@ -22,8 +22,8 @@
 Dashboard tổng hợp usage và cost toàn org với bộ lọc đa chiều:
 
 - **Global filters:** Provider → Model (phân cấp), Agent hoặc API Key (loại trừ nhau), Time Range — dùng chung cho cả 2 tab
-- **Tab Usage:** 6 KPI (Total Requests, Success Rate, Tokens Consumed, Active Agents, Client-side Errors, Server-side Errors); Requests over time; Token Breakdown; **Errors by group** (5 nhóm theo HTTP status); bảng **Usage by Agent** và **Usage by API Key**
-- **Tab Cost:** Total cost (MaaS + Runtime), Budget used, Top cost driver; Cost over time; Cost by Provider, by Agent, by API Key, Cost per model — mọi bảng cộng ra đúng Total cost
+- **Tab Usage:** 6 KPI (Total Requests, Success Rate, Tokens Consumed, Active Agents, Client-side Errors, Server-side Errors); Requests over time; Token Breakdown; **Cache hit rate** theo thời gian và theo model; **Errors by group** (5 nhóm theo HTTP status); bảng **Usage by Agent** và **Usage by API Key**
+- **Tab Cost:** Total cost (MaaS + Runtime), Budget used, Top cost driver; Cost over time theo provider hoặc theo model; Cost by Provider, by Agent, by API Key, Cost per model — mọi bảng cộng ra đúng Total cost
 
 ### Budget & Alerts
 

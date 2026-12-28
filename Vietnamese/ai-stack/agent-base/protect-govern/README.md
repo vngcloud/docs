@@ -10,7 +10,7 @@ Phần **Protect & Govern** tập hợp các công cụ giúp bạn giám sát v
 
 | Tính năng | Mô tả |
 |---|---|
-| **Rate Limit** | Giới hạn số Request và Token theo chu kỳ, áp dụng theo Model hoặc API Key |
+| **Rate Limit** | Đặt giới hạn Requests và Tokens theo từng model cho API key bằng policy, và chọn những model key được gọi |
 
 ---
 
@@ -18,4 +18,4 @@ Phần **Protect & Govern** tập hợp các công cụ giúp bạn giám sát v
 
 | Tôi muốn... | Đến |
 |---|---|
-| Tạo và quản lý Rate Limit | [Rate Limit](rate-limit.md) |
+| Tạo policy và gắn vào API key | [Rate Limit](rate-limit.md) |

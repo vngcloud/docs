@@ -55,7 +55,7 @@ Bấm tên model để mở trang chi tiết. Góc phải có **Variants** (đ�
 | Modalities | Loại dữ liệu vào → ra, ví dụ `Text, Image → Text`. |
 | Context length | Tổng token tối đa của input + output. |
 | Max output | Số token output tối đa. |
-| Default TPM / Default RPM | Giới hạn token và request mặc định mỗi phút cho model. |
+| Platform limit | Số request và token tối đa mỗi phút GreenNode đặt cho model, dùng chung cho mọi API key của tài khoản. Chỉ xem, không sửa được. Xem [Rate limit](rate-limits.md). |
 
 ### Model information
 
@@ -73,6 +73,34 @@ Phần **Best for** gợi ý các use case phù hợp với model.
 ### API Usage
 
 Tab **API Usage** có code mẫu sẵn cho `cURL`, `Python`, `Node.js` ở cả ba kiểu gọi `Chat` (`/v1/chat/completions`), `Messages` (`/v1/messages`) và `Responses` (`/v1/responses`). Bấm **COPY** để lấy đoạn code, thay API key là chạy được.
+
+### Tab Usage
+
+Tab **Usage** giúp bạn kiểm tra nhanh lượng dùng, lỗi và hiệu quả cache của một model mà không cần rời trang. Chọn cửa sổ thời gian từ **Last 15m** đến **1d**, và lọc theo **Agents** hoặc **Model API Keys** (chọn bên này thì bên kia bị khoá).
+
+| Thẻ | Ý nghĩa |
+| --- | --- |
+| Requests | Số request tới model. |
+| Tokens | Tổng token, tách thành input (uncached), cache read và output. |
+| Cache hit rate | Phần trăm input token được phục vụ từ cache, kèm số token `X cache read of Y input`. Hiện `—` khi không có input. |
+| Errors | Số request lỗi. |
+
+Biểu đồ **Cache hit rate** vẽ đường của model cùng đường **All models (same window)** để so sánh. Cách tính giống trang [Usage & Cost](../../usage-budget/xem-usage-cost.md#cache-hit-rate). Bấm **Open in Usage & Cost** để xem range dài hơn, với Provider và Model đã chọn sẵn.
+
+### Tab Protect & Govern
+
+Tab **Protect & Govern** cho biết model đang được bảo vệ và giới hạn thế nào, để bạn biết key nào gọi được model này và được gọi bao nhiêu.
+
+<figure><img src="../../../.gitbook/assets/Agentbase-image/ai-stack-model-detail-protect-govern.png" alt="Tab Protect & Govern của Model detail"><figcaption><p>Hình ảnh demo</p></figcaption></figure>
+
+| Mục | Ý nghĩa |
+| --- | --- |
+| Guardrail | Guardrail đang gắn với model. Bấm **Configure Guardrail** để cấu hình. Xem [Guardrail](../../ai-platform/guardrail/README.md). |
+| Platform limit | Số token và request tối đa mỗi phút GreenNode đặt cho riêng model này, dùng chung cho mọi API key của tài khoản. Bấm **Contact support** nếu cần mức cao hơn. |
+| API keys | Các API key gọi được model này, kèm **Rate limit policy**, **Token limit** và **Request limit** của từng key. API key của Token Plan hiện **Follows the plan limit**. |
+| Policies with this model | Các policy có chứa model này, kèm các model và API key của từng policy. Di chuột lên một model để xem limit. Bấm **Add to Rate limit policy** để thêm model này vào policy. |
+
+Để đổi limit của một key, xem [Rate Limit](../../agent-base/protect-govern/rate-limit.md).
 
 ## Liên quan
 

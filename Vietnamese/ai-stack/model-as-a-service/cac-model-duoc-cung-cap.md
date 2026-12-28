@@ -8,7 +8,7 @@ Danh mục model bên dưới gồm model do GreenNode self-host và model third
 
 ### Rate limit
 
-Mặc định **10 RPM** và **1.000.000 TPM** trên từng model, đếm riêng từng model. Xem chi tiết và cách đề nghị tăng tại [Rate limit](portal/rate-limits.md).
+Mỗi model có **Platform limit** riêng, đếm riêng từng model và hiển thị ở trang chi tiết model trên portal. Xem chi tiết và cách đề nghị tăng tại [Rate limit](portal/rate-limits.md).
 
 ***
 

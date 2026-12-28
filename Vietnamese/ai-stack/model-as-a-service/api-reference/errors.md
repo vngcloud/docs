@@ -11,7 +11,7 @@ description: "Lỗi do gateway sinh ra có mã máy đọc được trong header
 | `invalid_request` | 400 | Thiếu prompt (`messages` thiếu hoặc rỗng — message "request body doesn't contain valid prompts"), tham số hoặc giá trị không hỗ trợ, `max_tokens` quá lớn, loại nội dung không hỗ trợ. | Không — sửa request |
 | `request_denied` | 401 | Thiếu API key, key không tồn tại, bị vô hiệu hoặc hết hạn. | Không |
 | `invalid_api_key` | 401 | Thiếu hoặc sai API key khi gọi `/v1/models` — endpoint danh mục model. | Không |
-| `request_denied` | 403 | Model chưa được bật cho tài khoản (“model not allowed for this key”). | Không — bật model |
+| `request_denied` | 403 | Model chưa được bật cho tài khoản, hoặc không có trong [policy](../../agent-base/protect-govern/rate-limit.md) của API key (“model not allowed for this key”). | Không — bật model hoặc thêm model vào policy |
 | `request_denied` | 400 | Guardrail an toàn nội dung đã chặn request. Xem [An toàn nội dung](../features/content-safety.md). | Không |
 | `request_denied` | 429 | Vượt rate limit của bạn. Message cho biết giới hạn nào và số giây đến lúc reset. Xem [Giới hạn & rate limit](limits.md). | Có, sau khi reset |
 | `model_not_found` | 404 | Model ID không tồn tại. ID có dạng `vendor/model`. | Không |

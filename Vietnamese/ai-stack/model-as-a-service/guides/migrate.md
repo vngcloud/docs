@@ -64,5 +64,5 @@ const client = new OpenAI({
 2. Đặt `reasoning_effort` rõ ràng và tăng `max_tokens`; nếu không câu trả lời có thể rỗng với `finish_reason: "length"`.
 3. Bỏ các tính năng chưa hỗ trợ: lưu response, `file_search`, `code_interpreter`, phần file PDF. Xem [Tương thích](compatibility.md).
 4. Chuyển xử lý lỗi sang các giá trị `x-ai-error-code`. Xem [Lỗi](../api-reference/errors.md).
-5. Đối chiếu rate limit mặc định (10 RPM) với lưu lượng của bạn. Xem [Rate limit](../portal/rate-limits.md).
+5. Đối chiếu Platform limit của model bạn chọn với lưu lượng của bạn. Xem [Rate limit](../portal/rate-limits.md).
 6. Tăng timeout của HTTP client lên ít nhất 10 phút, hoặc dùng streaming.

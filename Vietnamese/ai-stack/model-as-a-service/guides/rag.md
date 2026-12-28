@@ -26,7 +26,7 @@ client = OpenAI(base_url=BASE + "/v1", api_key=KEY, timeout=600)
 
 docs = [
     "GreenNode MaaS bills token-based models per 1,000,000 tokens.",
-    "The default rate limit is 10 requests per minute per account.",
+    "Each model has its own rate limit, shown on the model detail page.",
     "Hanoi is the capital of Vietnam.",
 ]
 
@@ -37,7 +37,7 @@ def cosine(a, b):
     dot = sum(x * y for x, y in zip(a, b))
     return dot / ((sum(x * x for x in a) ** 0.5) * (sum(y * y for y in b) ** 0.5))
 
-question = "How many requests per minute can I send?"
+question = "Where can I see the rate limit of a model?"
 
 # 2) Retrieve: embed the question and take the closest documents.
 q_vec = client.embeddings.create(model="baai/bge-m3", input=[question]).data[0].embedding

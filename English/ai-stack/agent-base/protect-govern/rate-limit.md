@@ -1,110 +1,162 @@
 # Rate Limit
 
-> Cap the number of Requests and Tokens per time period — protect your system from overload and control costs.
+> Decide which models each API key can call and how much, so one application cannot use up the shared limit and cost stays under control.
 
-***
+---
 
 ## Overview
 
-Rate Limit lets you set a maximum threshold across two dimensions:
+You control API keys with a **policy**: a list of models with Tokens and Requests limits for each one. A policy helps you:
 
-| Dimension    | Description                                           |
-| ------------ | ----------------------------------------------------- |
-| **Requests** | Maximum number of API calls within a period           |
-| **Tokens**   | Maximum total tokens (input + output) within a period |
+| You want to... | How a policy helps |
+|---|---|
+| Keep production stable | Set low limits on test keys so they do not take up the shared limit of the account |
+| Control cost | Let a key call only the models that fit your needs and budget |
+| Reduce the risk of a leaked key | A leaked key can call only the models in its policy, within the limits you set |
+| Manage many keys faster | Add one policy to many keys; edit it once and the change applies to all of them |
 
-Each Rate Limit is enforced independently for every **API Key** and every **Model** it is associated with:
+### API keys, policies and models
 
-* If the Rate Limit is attached to API Key `key-01` → `key-01` is capped at 50 req/day (totalled across all Models)
-* If the Rate Limit is attached to Model `gpt-5` → `gpt-5` is capped at 50 req/day (totalled across all API Keys)
-* Both caps operate in parallel and independently of each other
+| Relationship | Rule |
+|---|---|
+| API key and policy (n:1) | Many API keys can share one policy. Each API key has at most 1 policy; adding a new one replaces the old one |
+| Policy and model (n:n) | One policy contains many models. One model can be in many policies, with different limits |
+
+```text
+key-web ─────┐
+key-mobile ──┴─→ policy production ──→ GLM-5.3, Gemma 4 31B-IT
+key-test ──────→ policy testing ─────→ GLM-5.3
+key-internal ──→ no policy ──────────→ every enabled model
+```
+
+| API key | Models it can call | Limit that applies |
+|---|---|---|
+| With a policy | Only the models in the policy; other models are blocked with `403` | The limit of that model in the policy |
+| Without a policy | Every enabled model | The Platform limit |
+
+### Platform limit
+
+The **Platform limit** is the maximum number of tokens and requests per minute GreenNode sets for each model. It differs from model to model and is shown when you view a model or create a policy. A policy limit can never go above it; if you need more, [request a higher limit](../../model-as-a-service/portal/rate-limits.md#request-a-higher-limit).
 
 {% hint style="info" %}
-The ability to restrict "API Key X may only use Model Y" is coming soon.
+Each key is counted separately against its policy, but the Platform limit is shared by all API keys of the account. For example, if a model has a Platform limit of 100 requests per minute and 3 keys each have a limit of 100 requests per minute, the 3 keys together can still send only 100 requests per minute.
 {% endhint %}
 
-***
+---
 
 ## Prerequisites
 
-* A GreenNode account with Root or Admin role
-* At least one API Key created (see [Access Control](../access-control/))
-* At least one Model enabled in [GreenNode MaaS](https://aiplatform.console.greennode.ai/models)
+- A GreenNode account with the Root or Admin role
+- At least one model enabled in [GreenNode MaaS](https://aiplatform.console.greennode.ai/models)
+- A PAYG API key if you want to add the policy right away (see [API keys](../../model-as-a-service/portal/api-keys.md)). Token Plan API keys follow the limit of the plan and cannot have a policy
 
-***
+---
 
-## View Rate Limits
+## Create a policy
 
-Open [Protect & Govern → Rate Limit](https://aiplatform.console.greennode.ai/protect-govern/rate-limit).
+**Step 1:** Open [Protect & Govern → Rate limit](https://aiplatform.console.greennode.ai/protect-govern/rate-limit) and click **Create Rate limit policy**.
 
-![Rate Limit list](<../../../.gitbook/assets/rate-limit-list (1).png>)
+<figure><img src="../../../.gitbook/assets/Agentbase-image/ai-stack-rate-limit-create-policy.png" alt="Create a Rate limit policy"><figcaption><p>Demo image</p></figcaption></figure>
 
-Each Rate Limit displays:
+**Step 2:** Fill in the policy:
 
-| Column                  | Description                                 |
-| ----------------------- | ------------------------------------------- |
-| **Name**                | Rate Limit name                             |
-| **Status**              | Current state (`ACTIVE`)                    |
-| **Rate limit**          | Configured req/day and token/day thresholds |
-| **Associated models**   | Models the limit is applied to              |
-| **Associated API Keys** | API Keys the limit is applied to            |
-| **Action**              | ⋮ menu to edit or delete                    |
+| Field | Example value | Notes |
+|---|---|---|
+| **Policy name** | `production` | 5–100 characters: lowercase letters, numbers and `-`; must not match another policy name |
+| **Models** | `GLM-5.3`, `Gemma 4 31B-IT` | The models the API keys can call. Models not in the list are blocked |
+| **Tokens** | `500,000` **per min** | Token limit of each model, up to the Platform limit |
+| **Requests** | `50` **per min** | Request limit of each model, up to the Platform limit |
+| **API keys** | `key-web` | Optional; you can add keys later |
 
-***
+**Step 3:** Select a period for each limit: minute, hour, day or month. A longer period fits when you want to cap total usage rather than call speed. The highest limit is converted from the Platform limit, for example with a model whose Platform limit is 100 requests per minute:
 
-## Create a Rate Limit
+| Period | Conversion | Highest limit |
+|---|---|---|
+| Minute | × 1 | 100 |
+| Hour | × 60 | 6,000 |
+| Day | × 1,440 | 144,000 |
+| Month | × 43,200 (30 days) | 4,320,000 |
 
-**Step 1:** Click **Create a rate limit**.
-
-**Step 2:** Fill in the popup form:
-
-![Create Rate Limit](<../../../.gitbook/assets/Create-rate-limit (1).png>)
-
-| Field               | Example value            | Notes                                           |
-| ------------------- | ------------------------ | ----------------------------------------------- |
-| **Rate limit name** | `rate-limit-01`          | Lowercase a-z, 0-9, `-`; 5–100 characters       |
-| **Limit by**        | Requests and/or Tokens   | Select one or both                              |
-| **Request limit**   | `50` Requests / 1 Day    | Applied per API Key and per Model independently |
-| **Token limit**     | `1000000` Tokens / 1 Day | Applied per API Key and per Model independently |
-| **API Keys**        | `mee-agent`              | API Keys to apply this Rate Limit to            |
-| **Models**          | `ChatGPT 4o, gpt-5`      | Models to apply this Rate Limit to              |
-
-{% hint style="info" %}
-When both **Requests** and **Tokens** are enabled, the system rejects requests as soon as **either** threshold is reached — whichever occurs first.
-{% endhint %}
-
-**Step 3:** Click **Create**.
-
-The Rate Limit appears in the list with status **ACTIVE**.
-
-***
-
-## Edit a Rate Limit
-
-1. In the list, find the Rate Limit → click the **⋮** icon in the Action column
-2. Select **Edit configuration**
-3. Update the fields you want to change (thresholds, period, API Keys, Models) → click **Save**
-
-Changes take effect immediately for the current period.
-
-***
-
-## Delete a Rate Limit
-
-1. In the list, find the Rate Limit → click the **⋮** icon in the Action column
-2. Select **Delete** → confirm
+**Step 4:** Check the summary of how many API keys will use the policy and how many will switch from another policy, then click **Create Rate limit policy**.
 
 {% hint style="warning" %}
-Deleting a Rate Limit removes the restriction immediately. Associated API Keys and Models will no longer be subject to the threshold.
+An API key with a policy can call only the models in that policy. Include every model your application uses before you add the key; otherwise requests to the missing models fail with `403`. Models you enable later must also be added to the policy.
 {% endhint %}
 
-***
+---
+
+## Add or change the policy of an API key
+
+You can change which models an application can call without creating a new key or editing code.
+
+**Step 1:** Open the **API Keys** page, click **⋮** in the **Action** column of the key and choose to add or change the policy. For several keys at once, select them and click the policy icon above the table.
+
+<figure><img src="../../../.gitbook/assets/Agentbase-image/ai-stack-api-keys-change-policy.png" alt="Change the policy of an API key"><figcaption><p>Demo image</p></figcaption></figure>
+
+**Step 2:** Select one of the following:
+
+| Option | Result |
+|---|---|
+| A policy in the list | The key can call only the models in that policy. The policy in use is marked **Current** |
+| **No policy** | Removes the policy. The key can call every enabled model at its Platform limit |
+| **Create policy for this key** | Creates a new policy for this key |
+
+**Step 3:** Click **Apply**.
+
+---
+
+## View the limits that apply
+
+When an application gets `429`, check the limits of its key first to see whether to raise the policy limit or request a higher Platform limit.
+
+- **By API key:** open the **API Keys** page → click the key name → **Rate limit** section
+- **By model:** open the model detail page → **Protect & Govern** tab to see the Platform limit, the **Token limit** and **Request limit** of each key that can call the model, and the policies that include the model
+
+The **Platform limit is lower** label means the Platform limit is below the policy limit. The Platform limit then applies.
+
+---
+
+## Edit a policy
+
+1. On the **Rate limit** page, click **Edit** on the policy
+2. Update the name, models, limits or API keys
+3. Click **Save**
+
+Changes apply to every API key using the policy. When you remove a model from the policy, those keys can no longer call it.
+
+---
+
+## Delete a policy
+
+1. On the **Rate limit** page, select the policy
+2. Click the trash icon above the table
+3. Check the API keys using the policy in the **Delete policy** dialog, then click **Delete**
+
+<figure><img src="../../../.gitbook/assets/Agentbase-image/ai-stack-rate-limit-delete-policy.png" alt="Confirm policy deletion"><figcaption><p>Demo image</p></figcaption></figure>
+
+{% hint style="warning" %}
+This cannot be undone. API keys that used the policy can then call every enabled model and are limited only by the Platform limit.
+{% endhint %}
+
+---
+
+## Rate limits marked Legacy
+
+Rate limits created the old way are marked **Legacy**. They still apply, but they can only be deleted, not edited. To set limits model by model, create a policy, add it to your API keys, then delete the **Legacy** limit.
+
+---
 
 ## Result
 
-After creation, every request from the associated API Keys or Models is checked against the configured thresholds each period. When a threshold is exceeded, the request receives a `429 Too Many Requests` error.
+Each API key can call only the models you allow, within the limits you set. When a request is rejected, the error code tells you what to do:
 
-| I want to next...   | Go to                                |
-| ------------------- | ------------------------------------ |
-| View usage and cost | [Usage & Budget](../../usage-budget/)   |
-| Manage API Keys     | [Access Control](../access-control/) |
+| Case | Error | What to do |
+|---|---|---|
+| Policy limit or Platform limit exceeded | `429` | Wait for the period to end, spread out requests, or raise the policy limit if it is still below the Platform limit |
+| Calling a model that is not in the policy | `403` “model not allowed for this key” | Add the model to the policy, or use another API key |
+
+| I want to next... | Go to |
+|---|---|
+| Request a higher Platform limit | [Request a higher limit](../../model-as-a-service/portal/rate-limits.md#request-a-higher-limit) |
+| Read rate limit headers and errors when calling the API | [Rate limits & limits](../../model-as-a-service/api-reference/limits.md) |
+| View usage and cost | [Usage & Budget](../../usage-budget/README.md) |

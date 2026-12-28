@@ -22,8 +22,8 @@
 A unified dashboard for org-wide usage and cost with multi-dimensional filters:
 
 - **Global filters:** Provider → Model (hierarchical), Agent or API Key (mutually exclusive), Time Range — shared by both tabs
-- **Usage tab:** 6 KPIs (Total Requests, Success Rate, Tokens Consumed, Active Agents, Client-side Errors, Server-side Errors); Requests over time; Token Breakdown; **Errors by group** (5 groups by HTTP status); **Usage by Agent** and **Usage by API Key** tables
-- **Cost tab:** Total cost (MaaS + Runtime), Budget used, Top cost driver; Cost over time; Cost by Provider, by Agent, by API Key, Cost per model — every table sums to Total cost
+- **Usage tab:** 6 KPIs (Total Requests, Success Rate, Tokens Consumed, Active Agents, Client-side Errors, Server-side Errors); Requests over time; Token Breakdown; **Cache hit rate** over time and by model; **Errors by group** (5 groups by HTTP status); **Usage by Agent** and **Usage by API Key** tables
+- **Cost tab:** Total cost (MaaS + Runtime), Budget used, Top cost driver; Cost over time by provider or by model; Cost by Provider, by Agent, by API Key, Cost per model — every table sums to Total cost
 
 ### Budget & Alerts
 

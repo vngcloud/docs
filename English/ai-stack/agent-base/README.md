@@ -28,7 +28,7 @@ AgentBase consists of the following modules:
 | **Marketplace**        | Deploy pre-built agents (OpenClaw and templates) with 1 click, no code required                                  |
 | **Access Control**     | Manage Agent Identity and store credentials (API Key, OAuth2) — automatically injected into the agent at runtime |
 | **MCP Governance**     | Control all MCP tool calls from agents — authentication and authorization via MCP Gateway + Policy Group         |
-| **Protect & Govern**   | Rate Limiting by model or API Key — prevent agents from consuming excessive resources                            |
+| **Protect & Govern**   | Rate limits for API keys, set per model — prevent agents from consuming excessive resources                            |
 | **Memory**             | Give agents cross-session memory — Short-Term (conversation history) and Long-Term (semantic search)             |
 | **Container Registry** | Private image registry automatically created per org — stores container images for Custom Agents                 |
 | **Team & Permissions** | Manage members with 4 roles (Root / Admin / Member / Viewer) and granular permission control                     |
