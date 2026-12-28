@@ -11,6 +11,8 @@ Tại Region Global, S3 key được khởi tạo trên **vIAM**, không phải 
 7. Chọn **Create.**
 8. Chọn **Copy** hoặc **Download** để tải xuống thông tin Access Key/Secret Key mà bạn vừa khởi tạo.
 
+<figure><img src="../../../../.gitbook/assets/global-iam-s3-01.png" alt=""><figcaption></figcaption></figure>
+
 {% hint style="info" %}
 **Chú ý:**
 

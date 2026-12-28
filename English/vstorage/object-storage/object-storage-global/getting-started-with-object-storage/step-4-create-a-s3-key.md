@@ -11,6 +11,8 @@ In the Global Region, S3 keys are created on **vIAM**, not on vStorage Portal. T
 7. Select **Create**.
 8. Select **Copy** or **Download** to save the Access Key/Secret Key you have just created.
 
+<figure><img src="../../../../.gitbook/assets/global-iam-s3-01.png" alt=""><figcaption></figcaption></figure>
+
 {% hint style="info" %}
 **Attention:**
 

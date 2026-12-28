@@ -11,12 +11,12 @@ To upload an object to a bucket, please follow the steps below:
 3. Select **Choose files to upload** or drag the files from your personal device you want to upload into this area.
 4. After dragging or selecting one or more files into this area. Select **Upload**.
 
-<figure><img src="../../../../.gitbook/assets/image (524).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-object-upload-01.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Attention:**
 
-* When using vStorage Portal, you can only upload objects up to 20GB in size.
+* When using vStorage Portal, the maximum total file size of one upload is 20 GB.
 {% endhint %}
 
 ***
@@ -27,6 +27,6 @@ To download one or more objects, please follow the steps below:
 
 1. Login to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list). Select **project** and **bucket** you want to download the object from.
 2. Select the **objects** you want to download.
-3. Select the action icon, then select the **Download** butto&#x6E;**.**
+3. Select the **⋮** icon on the toolbar, then select **Download**.
 
-<figure><img src="../../../../.gitbook/assets/image (525).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-object-download-01.png" alt=""><figcaption></figcaption></figure>
