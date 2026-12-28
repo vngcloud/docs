@@ -13,6 +13,7 @@ Bạn kiểm soát API key bằng **policy**: danh sách model kèm limit Tokens
 | Giữ ứng dụng production ổn định | Đặt limit thấp cho key thử nghiệm, để key này không chiếm hết hạn mức chung của tài khoản |
 | Kiểm soát chi phí | Chỉ cho key gọi những model phù hợp với nhu cầu và ngân sách |
 | Giảm rủi ro khi lộ key | Key bị lộ chỉ gọi được các model trong policy, trong mức limit đã đặt |
+| Giữ dữ liệu trong hạ tầng GreenNode | Tạo policy chỉ gồm model Self-host; key dùng policy này không gọi được model Third-party. Xem [Dữ liệu, quyền riêng tư và bảo mật](../../model-as-a-service/du-lieu-quyen-rieng-tu-va-bao-mat.md) |
 | Quản lý nhiều key nhanh hơn | Gắn một policy cho nhiều key; sửa một lần, áp dụng cho tất cả |
 
 ### API key, policy và model
@@ -32,7 +33,7 @@ key-internal ──→ không có policy ────→ mọi model đã bật
 | API key | Model gọi được | Limit áp dụng |
 |---|---|---|
 | Có policy | Chỉ các model trong policy; model khác bị chặn với lỗi `403` | Limit của model đó trong policy |
-| Không có policy | Mọi model đã bật | Platform limit |
+| Không có policy | Mọi model đã bật, gồm cả model Third-party | Platform limit |
 
 ### Platform limit
 

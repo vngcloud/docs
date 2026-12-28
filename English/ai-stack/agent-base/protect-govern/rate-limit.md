@@ -13,6 +13,7 @@ You control API keys with a **policy**: a list of models with Tokens and Request
 | Keep production stable | Set low limits on test keys so they do not take up the shared limit of the account |
 | Control cost | Let a key call only the models that fit your needs and budget |
 | Reduce the risk of a leaked key | A leaked key can call only the models in its policy, within the limits you set |
+| Keep data on GreenNode infrastructure | Create a policy with only Self-host models; keys using this policy cannot call Third-party models. See [Data, Privacy, and Security](../../model-as-a-service/data-privacy-and-security.md) |
 | Manage many keys faster | Add one policy to many keys; edit it once and the change applies to all of them |
 
 ### API keys, policies and models
@@ -32,7 +33,7 @@ key-internal ──→ no policy ──────────→ every enabled
 | API key | Models it can call | Limit that applies |
 |---|---|---|
 | With a policy | Only the models in the policy; other models are blocked with `403` | The limit of that model in the policy |
-| Without a policy | Every enabled model | The Platform limit |
+| Without a policy | Every enabled model, including Third-party models | The Platform limit |
 
 ### Platform limit
 
