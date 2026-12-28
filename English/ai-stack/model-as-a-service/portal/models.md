@@ -26,7 +26,7 @@ Use **Search models by name** to search by name, **Sort by** to order the list, 
 
 | Element | Meaning |
 | --- | --- |
-| Badge `Third-party` / `Self-hosted` | Where the model runs. See [Self-host and third-party](enable-models.md#self-host-and-third-party). |
+| Badge `Third-party` / `Self-hosted` | Where the model runs. See [Self-host and third-party](enable-models.md#self-hosted-and-third-party). |
 | Badge `ENABLED` / `DISABLED` | Whether the model is enabled for your account. |
 | Switch | Enable / disable the model right on the card. |
 | `1/2 ENABLED` + `2 variants` | The model has several variants; how many are enabled out of the total. |
@@ -55,7 +55,7 @@ Click a model name to open its detail page. The top right has **Variants** (swit
 | Modalities | Input → output data types, for example `Text, Image → Text`. |
 | Context length | Maximum tokens for input + output. |
 | Max output | Maximum output tokens. |
-| Default TPM / Default RPM | Default token and request limits per minute for the model. |
+| Platform limit | Maximum requests and tokens per minute GreenNode sets for the model, shared by all API keys of the account. View only. See [Rate limits](rate-limits.md). |
 
 ### Model information
 
@@ -73,6 +73,34 @@ The **Best for** section suggests use cases that fit the model.
 ### API Usage
 
 The **API Usage** tab ships ready-to-run code for `cURL`, `Python` and `Node.js` across all three call styles: `Chat` (`/v1/chat/completions`), `Messages` (`/v1/messages`) and `Responses` (`/v1/responses`). Click **COPY**, replace the API key and run.
+
+### Usage tab
+
+The **Usage** tab lets you check the usage, errors and cache efficiency of one model without leaving the page. Pick a time window from **Last 15m** to **1d**, and filter by **Agents** or **Model API Keys** (choosing one locks the other).
+
+| Card | Meaning |
+| --- | --- |
+| Requests | Number of requests to the model. |
+| Tokens | Total tokens, split into input (uncached), cache read and output. |
+| Cache hit rate | Percentage of input tokens served from cache, with the token counts `X cache read of Y input`. Shows `—` when there is no input. |
+| Errors | Number of failed requests. |
+
+The **Cache hit rate** chart draws the model's line next to an **All models (same window)** line for comparison. The formula is the same as on the [Usage & Cost](../../usage-budget/view-usage-cost.md#cache-hit-rate) page. Click **Open in Usage & Cost** to look at a longer range, with the Provider and Model already selected.
+
+### Protect & Govern tab
+
+The **Protect & Govern** tab shows how the model is protected and limited, so you know which keys can call it and how much.
+
+<figure><img src="../../../.gitbook/assets/Agentbase-image/ai-stack-model-detail-protect-govern.png" alt="Protect & Govern tab of Model detail"><figcaption><p>Demo image</p></figcaption></figure>
+
+| Section | Meaning |
+| --- | --- |
+| Guardrail | The guardrail attached to the model. Click **Configure Guardrail** to set one up. See [Guardrail](../../ai-platform/guardrail/README.md). |
+| Platform limit | Maximum tokens and requests per minute GreenNode sets for this model, shared by all API keys of the account. Click **Contact support** if you need more. |
+| API keys | The API keys that can call this model, with the **Rate limit policy**, **Token limit** and **Request limit** of each key. Token Plan API keys show **Follows the plan limit**. |
+| Policies with this model | The policies that include this model, with the models and API keys of each policy. Hover over a model to see its limits. Click **Add to Rate limit policy** to add this model to a policy. |
+
+To change the limits of a key, see [Rate Limit](../../agent-base/protect-govern/rate-limit.md).
 
 ## Related
 

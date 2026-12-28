@@ -8,7 +8,7 @@ The model catalog below covers models self-hosted by GreenNode and third-party m
 
 ### Rate limits
 
-**10 RPM** and **1,000,000 TPM** per model by default, counted separately per model. See [Rate limits](portal/rate-limits.md) for details and how to request more.
+Each model has its own **Platform limit**, counted separately per model and shown on the model detail page of the portal. See [Rate limits](portal/rate-limits.md) for details and how to request more.
 
 ***
 

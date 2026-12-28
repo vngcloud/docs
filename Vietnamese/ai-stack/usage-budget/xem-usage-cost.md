@@ -15,7 +15,7 @@
 1. Vào **AI Platform Console** → sidebar → **Usage & Budget** → **Usage & Cost**
 2. Dashboard mở ở tab **Usage**; range mặc định là **Past 1 month**, timezone **GMT+7**
 
-![Usage & Cost — tab Usage](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-usage-tab.png)
+<figure><img src="../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-usage-tab.png" alt="Usage & Cost — tab Usage"><figcaption><p>Hình ảnh demo</p></figcaption></figure>
 
 ---
 
@@ -77,7 +77,7 @@ Quy tắc ghép filter:
 
 ### Requests over time
 
-Biểu đồ cột xếp chồng theo thời gian, bucket tự chọn theo range. Chuyển chế độ hiển thị:
+Biểu đồ cột xếp chồng theo thời gian, bucket tự chọn theo range; chuyển **Daily** / **Hourly** để đổi độ phân giải. Chuyển chế độ hiển thị:
 
 | Chế độ | Segment |
 |---|---|
@@ -88,13 +88,50 @@ Di chuột lên một cột để xem thời điểm, số request từng segmen
 
 ### Token breakdown
 
-Thanh tỉ lệ + bảng **Type · Tokens · % tokens · Cost share (est.)** với 3 loại token:
+Số lớn **Cache hit rate** cho biết bao nhiêu phần trăm input token được phục vụ từ cache. Bên dưới là thanh tỉ lệ + bảng **Type · Tokens · % tokens · Cost share (est.)** với 3 loại token:
 
 - **Input (uncached)** — token đầu vào chưa qua cache
-- **Cache read** — token đọc từ cache; là mục rời, **không** nằm trong Input
+- **Cache read** — token đọc từ cache; là mục rời, **không** nằm trong Input. Dòng phụ ghi `cache hit rate X% of input`
 - **Output** — token sinh ra
 
 Dòng cuối bảng là tổng, khớp với thẻ **Tokens Consumed**. Chân bảng ghi phần token đi qua **Token Plan** và ghi chú chênh lệch giữa % token và % cost.
+
+### Cache hit rate
+
+Cache hit rate giúp bạn biết prompt caching có hiệu quả không, vì sao chi phí của các model khác nhau và nên tối ưu prompt của model nào trước. Công thức áp dụng cho Token breakdown, từng điểm trên biểu đồ và từng model:
+
+```text
+Cache hit rate (%) = Cache read ÷ (Input (uncached) + Cache read) × 100
+```
+
+- Token được cộng trên cả range rồi mới chia, không lấy trung bình phần trăm của từng ngày. Ví dụ ngày A có 100 input token và 90 token từ cache, ngày B có 900 input token và 90 token từ cache: cache hit rate là 180 ÷ 1.000 = 18%
+- Output token và token ghi vào cache (cache write) không được tính
+- Range không có input token hiện **—**; có input nhưng không trúng cache lần nào hiện **0.0%**
+
+Chuyển chế độ hiển thị:
+
+| Chế độ | Nội dung |
+|---|---|
+| **Over time** | Biểu đồ đường, mỗi điểm là cache hit rate của một bucket. Bucket không có input được để trống. Di chuột để xem cache hit rate và số input token |
+| **By model** | Bảng **Model · Input tokens · Cache read · Cache hit rate**; tên provider nằm dưới tên model |
+
+Các đường trên biểu đồ **Over time** thay đổi theo filter:
+
+| Filter | Đường hiển thị |
+|---|---|
+| Không lọc Provider và Model | **All models** và 4 model có nhiều input token nhất |
+| Lọc **Provider** | Provider đã chọn và tối đa 10 model có nhiều input token nhất của provider đó |
+| Lọc **Model** | Model đã chọn, kèm **All models** làm mốc so sánh |
+
+Bảng **By model** cho biết model nào đang tận dụng cache tốt và model nào còn tốn chi phí cho input lặp lại:
+
+<figure><img src="../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-cache-hit-by-model.png" alt="Bảng Cache hit rate theo model"><figcaption><p>Hình ảnh demo</p></figcaption></figure>
+
+Bảng hiện 10 model đầu, nhấn **View all N models** để xem đủ. Sắp xếp theo **Input volume** (mặc định) hoặc **Lowest hit rate first** để tìm model cần tối ưu trước. Dòng **All models** ở cuối khớp với số trong Token breakdown, có chip **✓ Σ = KPI**.
+
+{% hint style="info" %}
+Bucket có ít request thường làm cache hit rate dao động mạnh. Hãy xem số input token trong tooltip trước khi kết luận. Cách tăng tỉ lệ này: xem [Prompt caching](../model-as-a-service/features/prompt-caching.md).
+{% endhint %}
 
 ### Errors by group
 
@@ -102,8 +139,8 @@ Bảng chia request hỏng thành các nhóm rời nhau theo HTTP status; Σ cá
 
 | Nhóm | HTTP status | Phía xử lý | Ý nghĩa | Nên làm gì |
 |---|---|---|---|---|
-| **Rate limited** | 429 | Your side | Vượt rate limit — Platform limit của GreenNode hoặc limit gắn với key | Giãn request hoặc giảm concurrency; liên hệ hỗ trợ để nâng Platform limit |
-| **Access denied** | 401 · 403 · 404 | Your side | API key không hợp lệ, hết hạn, bị disable hoặc không có quyền với model; gồm cả request bị guardrail của bạn chặn | Kiểm tra API key và quyền truy cập model |
+| **Rate limited** | 429 | Your side | Vượt rate limit — Platform limit của GreenNode hoặc limit trong policy của API key | Giãn request hoặc giảm concurrency; tăng limit trong [policy](../agent-base/protect-govern/rate-limit.md) nếu còn thấp hơn Platform limit; liên hệ hỗ trợ để nâng Platform limit |
+| **Access denied** | 401 · 403 · 404 | Your side | API key không hợp lệ, hết hạn, bị disable hoặc không có quyền với model (model chưa bật hoặc không có trong policy của key); gồm cả request bị guardrail của bạn chặn | Kiểm tra API key và quyền truy cập model |
 | **Bad request** | 400 · 422 · 404 | Your side | Request sai: vượt context length, sai tham số, model không tồn tại | Sửa payload |
 | **Provider / gateway error** | 500 · 501 · 502 · 503 · 504 | MaaS side | Provider hoặc gateway trả lỗi server | Retry with backoff — MaaS đang theo dõi |
 | **No response** | 499 | MaaS side | Kết nối đóng trước khi có response | Retry; tăng client timeout |
@@ -114,7 +151,7 @@ Cột của bảng: **Group · HTTP status · Side · Requests · % of requests 
 - Khi có request bị policy guardrail của bạn chặn, bảng có thêm dòng **GUARDRAIL_BLOCKED** (400 · 403, Your side). Các request này cũng được tính trong **Access denied**.
 - Dòng tổng ghi **Failed requests (Σ 5 groups)**, tổng theo phía (Your side / MaaS side) và số request đã thành công.
 
-![Errors by group](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-errors-by-group.png)
+<figure><img src="../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-errors-by-group.png" alt="Errors by group"><figcaption><p>Hình ảnh demo</p></figcaption></figure>
 
 ### Usage by Agent
 
@@ -139,13 +176,13 @@ Bảng ngang hàng với bảng Agents, cùng cấu trúc nhưng bỏ cột Runt
 
 **API Key** (kèm badge **Active** / **Disabled**) · **Requests** · **Tokens** · **Errors client / server** · **MaaS cost** · **Last request**
 
-![Usage by Agent và Usage by API Key](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-usage-by-agent-apikey.png)
+<figure><img src="../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-usage-by-agent-apikey.png" alt="Usage by Agent và Usage by API Key"><figcaption><p>Hình ảnh demo</p></figcaption></figure>
 
 ---
 
 ## Tab Cost — Chi phí và ngân sách
 
-![Usage & Cost — tab Cost](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-cost-tab.png)
+<figure><img src="../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-cost-tab.png" alt="Usage & Cost — tab Cost"><figcaption><p>Hình ảnh demo</p></figcaption></figure>
 
 ### 3 thẻ KPI
 
@@ -164,6 +201,7 @@ Bảng ngang hàng với bảng Agents, cùng cấu trúc nhưng bỏ cột Runt
 | Trạng thái | Hiển thị |
 |---|---|
 | Chưa đặt budget | **Not set** + nút **Set budget** |
+| Không giới hạn chi tiêu | **Unlimited**; ghi số VND đã dùng và "No spending limit" |
 | Dưới 80% | Màu xanh; ghi ngưỡng cảnh báo 80% và ngưỡng khoá 100% |
 | 80–99% | Màu cam; ghi "Services lock at 100%", số VND còn lại và thời điểm dự kiến chạm 100% |
 | Từ 100% | Màu đỏ; ghi "Budget reached — services locked": chặn mọi request MaaS và tắt agent runtime, kèm nút **Increase budget** |
@@ -180,7 +218,21 @@ Banner lấy % và số tiền thật từ budget, kèm link **View Budget & Ale
 
 ### Cost over time
 
-Biểu đồ cột xếp chồng theo provider, Runtime là series riêng. Chuyển **Day** / **Hour** để đổi độ phân giải; Σ mọi bucket = Total cost.
+Biểu đồ này giúp bạn thấy ngày nào chi phí tăng và provider hoặc model nào gây ra, mà không phải đối chiếu từng bảng. Các cột xếp chồng theo thời gian, Runtime là series riêng. Chuyển **Daily** / **Hourly** để đổi độ phân giải; Σ mọi bucket = Total cost.
+
+Chuyển **By provider** / **By model** để đổi cách chia chi phí. Biểu đồ và bảng bên dưới đổi cùng lúc; range, filter và Total cost giữ nguyên:
+
+| Chế độ | Biểu đồ | Bảng bên dưới |
+|---|---|---|
+| **By provider** (mặc định) | Xếp chồng theo provider | **Provider · Models · Cost · % of total** |
+| **By model** | 10 model có chi phí cao nhất, các model còn lại gộp thành **Other models (n)** | **Model · Provider · Cost · % of total** |
+
+Khi xem **By model**:
+
+- Có từ 10 model trở xuống thì mỗi model là một series, không có **Other models**
+- Nhấn **View all N models** để bảng liệt kê đủ model; biểu đồ vẫn giữ nhóm **Other models (n)**
+- Model có request nhưng không phát sinh chi phí sẽ không xuất hiện
+- Hai biến thể cùng tên được phân biệt bằng hậu tố **(Self-hosted)** và **(Third-party)**
 
 ### Cost by provider
 
@@ -201,7 +253,7 @@ Bảng **Model · Provider · Tokens · Cost (VND) · % of total · Cost / 1M to
 - **Cost / 1M tokens** = MaaS cost ÷ (tokens ÷ 1,000,000), không gồm Runtime — dùng để so sánh giá giữa các model
 - **% of total** tính trên Total cost, không trên Σ model; Runtime là dòng riêng
 
-![Cost breakdown theo provider, agent và API key](../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-cost-breakdown.png)
+<figure><img src="../../.gitbook/assets/Agentbase-image/ai-stack-usage-cost-cost-breakdown.png" alt="Cost breakdown theo provider, agent và API key"><figcaption><p>Hình ảnh demo</p></figcaption></figure>
 
 ### Đối chiếu Σ = Total
 

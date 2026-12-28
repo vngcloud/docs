@@ -12,6 +12,8 @@ description: "Repeated prompt prefixes are cached automatically. Cache hits are 
 | Responses | `usage.input_tokens_details.cached_tokens` |
 | Messages | `usage.cache_read_input_tokens` (when reported) |
 
+On the portal, see the aggregated **Cache hit rate** in [Usage & Cost](../../usage-budget/view-usage-cost.md#cache-hit-rate) (over time and by model) or in the **Usage** tab of [Model detail](../portal/models.md#usage-tab) (per model).
+
 ## Maximising hits
 
 * **Stable prefix:** put the system prompt and tool definitions first and keep them byte-identical across calls (same text, same tool order).

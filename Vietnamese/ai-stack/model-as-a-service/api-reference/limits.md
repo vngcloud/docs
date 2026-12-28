@@ -5,9 +5,9 @@ description: "Cách giới hạn được báo trên mỗi response, lỗi rate 
 # Giới hạn & rate limit
 
 {% hint style="info" %}
-**Giới hạn mặc định**
+**Giới hạn tùy từng model**
 
-Mỗi tài khoản khởi đầu với 10 request và 1.000.000 token mỗi phút trên từng model (đếm riêng từng model); mọi API key của tài khoản dùng chung bộ đếm. Xem [Rate limit](../portal/rate-limits.md) để biết mặc định và cách đề nghị tăng.
+Mỗi model có **Platform limit** riêng cho request và token mỗi phút; mọi API key của tài khoản dùng chung bộ đếm của model đó. Các con số bên dưới chỉ là ví dụ. API key có [policy](../../agent-base/protect-govern/rate-limit.md) chịu thêm giới hạn riêng. Xem [Rate limit](../portal/rate-limits.md) để biết chỗ xem giới hạn của từng model và cách đề nghị tăng.
 {% endhint %}
 
 ## Header rate limit
@@ -16,15 +16,15 @@ Mỗi giới hạn áp dụng cho request được báo bằng ba header, đặt
 
 {% code title="response headers" %}
 ```
-x-ratelimit-limit-model-rpm-minute: 10
-x-ratelimit-remaining-model-rpm-minute: 7
+x-ratelimit-limit-model-rpm-minute: 60
+x-ratelimit-remaining-model-rpm-minute: 57
 x-ratelimit-reset-model-rpm-minute: 41
 ```
 {% endcode %}
 
 | Thành phần | Giá trị | Ý nghĩa |
 | --- | --- | --- |
-| `scope` | `model` · `tenant` · `key` · `key_model` · `group` · `group_model` | Đối tượng tính giới hạn: `model` là tài khoản của bạn trên model này, `tenant` là cả tài khoản, `key` là một API key. |
+| `scope` | `model` · `tenant` · `key` · `key_model` · `group` · `group_model` | Đối tượng tính giới hạn: `model` là tài khoản của bạn trên model này, `tenant` là cả tài khoản, `key` là một API key, `key_model` là một API key trên model này (limit trong policy của key). |
 | `dimension` | `rpm` · `tpm` | `rpm` đếm request, `tpm` đếm token — trong cửa sổ đi kèm. Giới hạn request theo ngày là `rpm-day`. |
 | `window` | `second` · `minute` · `hour` · `day` · `month` | Độ dài cửa sổ. Cửa sổ ngày và tháng reset lúc 00:00 (UTC+7). |
 | `reset` | giây | Số giây đến khi cửa sổ reset. |
@@ -33,11 +33,11 @@ x-ratelimit-reset-model-rpm-minute: 41
 
 {% code title="429 · x-ai-error-code: request_denied" %}
 ```json
-{"error": {"message": "model rpm limit exceeded (10/10), resets in 41s", "type": "request_denied", "code": "request_denied"}}
+{"error": {"message": "model rpm limit exceeded (60/60), resets in 41s", "type": "request_denied", "code": "request_denied"}}
 ```
 {% endcode %}
 
-* Message cho biết scope và dimension bị vượt cùng số giây đến lúc reset.
+* Message cho biết scope và dimension bị vượt cùng số giây đến lúc reset. Scope `model` là Platform limit chung của tài khoản; `key_model` là limit trong policy của key.
 * `Retry-After` được gửi khi một cửa sổ đã hết. Nếu không có, hãy chờ theo giá trị `x-ratelimit-reset-*` nhỏ nhất.
 * 429 với mã `rate_limited` đến từ nhà cung cấp model, không phải giới hạn của bạn. Retry kèm backoff.
 

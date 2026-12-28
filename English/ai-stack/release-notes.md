@@ -6,6 +6,24 @@ A single timeline of updates across all GreenNode AI Stack products — GreenNod
 
 ## December 2026
 
+**GreenNode MaaS — Control each API key: choose its models and set its limits**
+
+Keep a test application from using up the limit your production application needs: you decide which models each API key can call and how much, with a **policy**.
+
+* **Stay in control of cost:** a key can call only the models you choose, within token and request limits per minute, hour, day or month.
+* **Reduce the risk of a leaked key:** a leaked key cannot call models outside its policy.
+* **Manage many keys at once:** add one policy to many keys; edit it once and the change applies to all of them.
+* **Know your limits in advance:** the Platform limit of each model is shown on its detail page, so you can plan traffic before you hit a `429`.
+* API keys without a policy can still call every enabled model, as before.
+* Learn more at [Rate Limit](agent-base/protect-govern/rate-limit.md).
+
+**GreenNode AI Platform — Usage & Cost: see where the money goes and how well caching works**
+
+* **Find the models driving cost:** the **Cost over time** chart can now be viewed by model as well as by provider.
+* **Know whether prompt caching works:** **Cache hit rate** shows the percentage of input tokens served from cache, over time and for each model.
+* **Know what to optimize first:** sort models by lowest cache hit rate to pick the prompts to improve.
+* Learn more at [View Usage & Cost](usage-budget/view-usage-cost.md) and [Prompt caching](model-as-a-service/features/prompt-caching.md).
+
 **GreenNode AI Platform – Usage & Cost: cost figures that follow your filters and read clearly**
 
 The Usage & Cost page splits errors by who caused them, adds a success rate and an error table by cause; Total cost is now computed from the filters and time range you picked.
@@ -15,11 +33,10 @@ The Usage & Cost page splits errors by who caused them, adds a success rate and 
 * **Total cost** follows the filters and range; every cost table sums to the Total, marked with a ✓.
 * See [View Usage & Cost](usage-budget/view-usage-cost.md) for details.
 
-**GreenNode MaaS — Model catalog upgrade: Portal UI, Models API, and auto-synced docs**
+**GreenNode MaaS — Model catalog upgrade: Portal UI and Models API**
 
 * **Portal:** the Models page filters by Provider / Model type / Context length / Input modality / Use case and toggles a model right on its card; the model detail page shows credit/1M-token pricing, capabilities, self-hosted specs, and sample code for Chat / Messages / Responses.
 * **API:** `GET /v1/models` and `GET /v1/models/{id}` return full OpenAI/OpenRouter metadata (context length, modality, pricing, supported parameters).
-* **Docs:** the model catalog is auto-synced from the Portal and no longer drifts — see [Models API](model-as-a-service/api-reference/models.md) and [using the Portal](model-as-a-service/portal/models.md).
 
 ***
 

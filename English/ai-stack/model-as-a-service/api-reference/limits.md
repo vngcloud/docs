@@ -5,9 +5,9 @@ description: "How limits are reported on each response, what a rate-limit error 
 # Rate limits & limits
 
 {% hint style="info" %}
-**Default limit**
+**Limits depend on the model**
 
-Every account starts with 10 requests and 1,000,000 tokens per minute on each model (counted separately per model); all API keys of the account share the counter. See [Rate limits](../portal/rate-limits.md) for the defaults and how to request more.
+Each model has its own **Platform limit** for requests and tokens per minute; all API keys of the account share the counter of that model. The numbers below are examples only. An API key with a [policy](../../agent-base/protect-govern/rate-limit.md) also has its own limits. See [Rate limits](../portal/rate-limits.md) for where to see the limit of each model and how to request more.
 {% endhint %}
 
 ## Rate limit headers
@@ -16,15 +16,15 @@ Each limit that applies to a request is reported with three headers named `x-rat
 
 {% code title="response headers" %}
 ```
-x-ratelimit-limit-model-rpm-minute: 10
-x-ratelimit-remaining-model-rpm-minute: 7
+x-ratelimit-limit-model-rpm-minute: 60
+x-ratelimit-remaining-model-rpm-minute: 57
 x-ratelimit-reset-model-rpm-minute: 41
 ```
 {% endcode %}
 
 | Part | Values | Meaning |
 | --- | --- | --- |
-| `scope` | `model` · `tenant` · `key` · `key_model` · `group` · `group_model` | What the limit is counted on: `model` is your account on this model, `tenant` your whole account, `key` one API key. |
+| `scope` | `model` · `tenant` · `key` · `key_model` · `group` · `group_model` | What the limit is counted on: `model` is your account on this model, `tenant` your whole account, `key` one API key, `key_model` one API key on this model (the limit in the key's policy). |
 | `dimension` | `rpm` · `tpm` | `rpm` counts requests, `tpm` counts tokens — in whatever window follows. A daily request cap is `rpm-day`. |
 | `window` | `second` · `minute` · `hour` · `day` · `month` | Length of the window. Day and month windows reset at 00:00 (UTC+7). |
 | `reset` | seconds | Seconds until the window resets. |
@@ -33,11 +33,11 @@ x-ratelimit-reset-model-rpm-minute: 41
 
 {% code title="429 · x-ai-error-code: request_denied" %}
 ```json
-{"error": {"message": "model rpm limit exceeded (10/10), resets in 41s", "type": "request_denied", "code": "request_denied"}}
+{"error": {"message": "model rpm limit exceeded (60/60), resets in 41s", "type": "request_denied", "code": "request_denied"}}
 ```
 {% endcode %}
 
-* The message names the scope and dimension that was exceeded and the seconds until it resets.
+* The message names the scope and dimension that was exceeded and the seconds until it resets. Scope `model` is the shared Platform limit of the account; `key_model` is the limit in the key's policy.
 * `Retry-After` is sent when a window is exhausted. If it is absent, wait for the smallest `x-ratelimit-reset-*` value.
 * A 429 with code `rate_limited` comes from the model provider, not from your limit. Retry with backoff.
 

@@ -12,6 +12,8 @@ description: "Phần đầu prompt lặp lại được cache tự động. Trú
 | Responses | `usage.input_tokens_details.cached_tokens` |
 | Messages | `usage.cache_read_input_tokens` (khi có) |
 
+Trên portal, xem **Cache hit rate** tổng hợp tại [Usage & Cost](../../usage-budget/xem-usage-cost.md#cache-hit-rate) (theo thời gian và theo model) hoặc tab **Usage** của [Model detail](../portal/models.md#tab-usage) (từng model).
+
 ## Tăng tỉ lệ trúng cache
 
 * **Phần đầu ổn định:** đặt system prompt và định nghĩa tool lên đầu, giữ nguyên từng byte giữa các lần gọi (cùng nội dung, cùng thứ tự tool).
