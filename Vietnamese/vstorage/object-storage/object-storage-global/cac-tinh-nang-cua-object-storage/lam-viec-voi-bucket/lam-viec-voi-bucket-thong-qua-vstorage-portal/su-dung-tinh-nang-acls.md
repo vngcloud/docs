@@ -6,31 +6,31 @@
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Chọn biểu tượng <img src="../../../../../../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="" data-size="line">tại **project** chứa **bucket** bạn muốn phân quyền.
-3. Lấy thông tin **vStorage principal ID** của tài khoản vStorage mà bạn muốn phân quyền. Chủ tài khoản đó có thể sao chép thông tin này trên vStorage Portal bằng cách chọn **Add external bucket** tại Region Global.
+3. Lấy thông tin **vStorage principal ID** của tài khoản vStorage mà bạn muốn phân quyền. Chủ tài khoản đó có thể sao chép thông tin này trên vStorage Portal bằng cách chọn **Thêm bucket ngoài** tại Region Global.
 
 {% hint style="info" %}
 Bạn không thể phân quyền cho IAM User Account hoặc Service Account tại đây. Hãy sử dụng IAM Policy, xem tại [Quản lý truy cập](../../../quan-ly-truy-cap/README.md).
 {% endhint %}
 
 4. Tiếp tục chọn **Bucket** bạn muốn thực hiện thiết lập ACLs.
-5. Chọn biểu tượng **Action** và chọn **Set ACLs.**
+5. Chọn biểu tượng **Thao tác** và chọn **Thiết lập ACLs.**
 
-<figure><img src="../../../../../../.gitbook/assets/image (1017).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-acls-01.png" alt=""><figcaption></figcaption></figure>
 
 6. Tại đây, bạn có thể lựa chọn tập người dùng và quyền truy cập tương ứng. Cụ thể:&#x20;
 
 * **Các tập người dùng trong ACL:** ACL cho phép thiết lập quyền truy cập cho các kiểu người dùng sau:
-  * **Bucket owner**: Người sở hữu bucket.
-  * **Other accounts**: Người dùng có vStorage principal ID cụ thể mới được phép truy cập vào tài nguyên. Xem cách lấy ID này tại bước 3.
+  * **Quyền truy cập của chủ sở hữu**: Người sở hữu bucket.
+  * **Những tài khoản khác**: Người dùng có vStorage principal ID cụ thể mới được phép truy cập vào tài nguyên. Xem cách lấy ID này tại bước 3.
 * Các quyền có thể cấp:
 
 <table><thead><tr><th width="175">Quyền</th><th>Bucket ACLs</th><th>Object ACLs</th></tr></thead><tbody><tr><td><code>READ</code></td><td><ul><li><code>ListObjects</code>: Người dùng có thể xem danh sách tất cả objects thuộc bucket.</li></ul></td><td><ul><li><code>ReadObject</code>: Người dùng có thể xem thông tin chi tiết một object (object's data and object's metadata)</li></ul></td></tr><tr><td><code>WRITE</code></td><td><ul><li><code>WriteObjects</code>: Người dùng có thể tải objects lên bucket.</li></ul></td><td><ul><li>Không hỗ trợ</li></ul></td></tr><tr><td><code>READ + WRITE</code></td><td><ul><li><code>ListObjects</code> + <code>WriteObjects</code>: Người dùng có thể xem danh sách objects thuộc bucket và tải object lên bucket này.</li></ul></td><td><ul><li><code>ReadObject</code>: Người dùng có thể xem thông tin chi tiết một object (object's data and object's metadata)</li></ul></td></tr></tbody></table>
 
 * **Ngoài ra, các quyền ReadBucketACL, WriteBucketACL, ReadObjectACL, WriteObjectACL:** Cho phép người dùng có thể xem thông tin/ cập nhật cấu hình ACLs của bucket hoặc object.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1018).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-acls-02.png" alt=""><figcaption></figcaption></figure>
 
-7. Chọn **Update** để lưu lại cấu hình đã thiết lập cho ACLs.
+7. Chọn **Cập nhật** để lưu lại cấu hình đã thiết lập cho ACLs.
 
 ***
 
@@ -44,15 +44,15 @@ Chú ý:&#x20;
 * Để cấp quyền truy cập vào resource cho một tài khoản vStorage khác, bạn cần biết thông tin vStorage principal ID của người dùng mà bạn muốn chia sẻ quyền truy cập. Bạn có thể xem thông tin vStorage principal ID theo hướng dẫn bên trên.
 {% endhint %}
 
-* Trong **Other accounts**, nhập **vStorage principal ID** của tài khoản mà bạn muốn cấp quyền.
-* Chọn action **List, Write** để cấp quyền liệt kê danh sách object thuộc bucket và tải object lên bucket này.
-* Chọn **Save**.
+* Trong **Những tài khoản khác**, nhập **vStorage principal ID** của tài khoản mà bạn muốn cấp quyền.
+* Chọn **List, Write** ở cột **Objects** để cấp quyền liệt kê danh sách object thuộc bucket và tải object lên bucket này. Chọn **Read, Write** ở cột **Bucket ACL** để cấp quyền xem và cập nhật ACLs của bucket.
+* Chọn **Cập nhật**.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1019).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-acls-03.png" alt=""><figcaption></figcaption></figure>
 
-* Như hình bên trên, tôi đã phân quyền làm việc trên `bucketshared` cho người dùng `demoiaas-053461`. Lúc này, người dùng `demoiaas-053461` có thể sử dụng tính năng `Add external bucket` để thêm bucket được chia sẻ này và danh sách bucket của bạn:&#x20;
+* Như hình bên trên, tôi đã phân quyền làm việc trên `bucket01` cho người dùng `demoiaas02-053461`. Lúc này, người dùng `demoiaas02-053461` có thể sử dụng tính năng **Thêm bucket ngoài** để thêm bucket được chia sẻ này và danh sách bucket của bạn:&#x20;
 
-<figure><img src="../../../../../../.gitbook/assets/image (1020).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-acls-04.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Chú ý:**

@@ -24,12 +24,14 @@ Temporary credentials cannot configure the bucket or access anything outside the
 
 1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Select **Region Global**, then select the **project** containing your bucket. You need the **Admin** role on this project.
-3. At the bucket, select the **Action** icon and select **Temporary credentials**.
+3. At the bucket, select the **Action** icon (or select the bucket, then select **⋮** on the toolbar) and select **Temporary credentials**.
 4. Enter the following information:
-   * **Object prefix**: the prefix to grant access to, for example `workspace-id/`.
+   * **Object prefix**: the prefix to grant access to, for example `workspace-id/`. The prefix is required and must not start with `/`.
    * **Permission mode**: **Read & write**, **Read only** or **Write only**.
    * **Expiration time**: hours and minutes, from 15 minutes to 12 hours.
-5. Confirm, then save the **Access key**, **Secret key**, **Session token**, **Endpoint** and **Expiration**.
+5. Select **Generate**, then save the **Access key**, **Secret key**, **Session token**, **Endpoint** and **Expiration**.
+
+<figure><img src="../../../../.gitbook/assets/global-en-bucket-temp-credential-01.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 Temporary credentials are displayed only once. vStorage does not store them, so you cannot view them again.

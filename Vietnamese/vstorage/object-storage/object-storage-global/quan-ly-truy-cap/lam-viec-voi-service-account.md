@@ -25,7 +25,7 @@
 
 Sau khi bạn thực hiện 10 bước bên trên, một tài khoản Service Account đã được khởi tạo.
 
-<figure><img src="../../../../.gitbook/assets/image (11) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-iam-sa-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -54,8 +54,9 @@ Sau khi bạn thực hiện 10 bước bên trên, một tài khoản Service Ac
       3. **Nhập tiền tố (prefix)** nếu bạn muốn chỉ định một tập project, bucket, object bắt đầu bằng tiền tố đã khai báo.
    3. Chọn **Any** để cho phép truy cập tới mọi project, bucket, object trong tài khoản của bạn.
 9.  Chọn **Request conditions:** nhập điều kiện đặc biệt cho policy nếu có.
+10. Chọn **Create policy**.
 
-    <figure><img src="../../../../.gitbook/assets/Screenshot-4.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/global-iam-sa-02.png" alt=""><figcaption></figcaption></figure>
 
 ### Attach IAM Policy vào Service Account
 
@@ -68,7 +69,7 @@ Sau khi bạn đã khởi tạo Service Account và Policy mong muốn, tiếp t
 5. Chọn các **policy** mà bạn mong muốn. Hệ thống vIAM hỗ trợ bạn gán nhiều policy vào một tài khoản Service Account. Nếu các policy này chứa các quyền hạn độc lập thì chúng sẽ bổ sung cho nhau (tức là danh sách quyền hạn được hợp lại). Ngược lại nếu các policy này chứa các quyền hạn trái ngược thì bạn sẽ không thể truy cập vào tài nguyên tương ứng theo danh sách quyền hạn này (tức là danh sách quyền được hợp lại và khi trái ngược thì sẽ triệt tiêu nhau).
 6. Chọn **Attach**.
 
-<figure><img src="../../../../.gitbook/assets/image (12) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-iam-sa-03.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

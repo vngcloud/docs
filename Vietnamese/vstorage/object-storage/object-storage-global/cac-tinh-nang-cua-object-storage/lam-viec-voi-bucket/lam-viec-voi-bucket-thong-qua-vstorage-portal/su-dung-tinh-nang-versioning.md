@@ -8,7 +8,7 @@ Versioning là một tính năng hỗ trợ lưu trữ nhiều phiên bản quá
 
 2\. Chọn **project** chứa **bucket** bạn muốn thiết lập versioning.
 
-3\. Chọn biểu tượng **Action** và chọn **Configure versioning**
+3\. Chọn biểu tượng **Thao tác** và chọn **Thiết lập versioning**
 
 {% hint style="info" %}
 **Chú ý:**
@@ -16,17 +16,17 @@ Versioning là một tính năng hỗ trợ lưu trữ nhiều phiên bản quá
 * Khi **Object Lock** được bật trên một bucket trong vStorage, thì **versioning** sẽ **tự động được bật và không thể tắt đi** trên bucket đó.
 {% endhint %}
 
-<figure><img src="../../../../../../.gitbook/assets/image (1001).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-versioning-01.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/image (1002).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-versioning-02.png" alt=""><figcaption></figcaption></figure>
 
-4\. Tại màn hình xác nhận bật versioning, vui lòng chọn **Enable versioning**.
+4\. Tại màn hình xác nhận bật versioning, vui lòng chọn **Kích hoạt phiên bản**.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1003).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-versioning-03.png" alt=""><figcaption></figcaption></figure>
 
-Sau khi bật versioning, mỗi khi tải lên một object với cùng tên, vStorage sẽ tạo một phiên bản mới cho object đó, và phiên bản cũ vẫn được lưu lại. Bạn có thể chọn Show versions để xem thông tin các version của object.
+Sau khi bật versioning, mỗi khi tải lên một object với cùng tên, vStorage sẽ tạo một phiên bản mới cho object đó, và phiên bản cũ vẫn được lưu lại. Bạn có thể chọn **Hiện phiên bản** để xem thông tin các version của object.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1004).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-versioning-04.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Chú ý:**

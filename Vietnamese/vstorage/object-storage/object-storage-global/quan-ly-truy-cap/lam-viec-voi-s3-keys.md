@@ -23,11 +23,13 @@ Nếu cần cấp quyền ngắn hạn cho ứng dụng trên một prefix, hãy
 7. Chọn **Create.**
 8. Chọn **Copy** hoặc **Download** để tải xuống thông tin Access Key/Secret Key mà bạn vừa khởi tạo.
 
+<figure><img src="../../../../.gitbook/assets/global-iam-s3-01.png" alt=""><figcaption></figcaption></figure>
+
 {% hint style="info" %}
 **Chú ý:**
 
 * Bạn cần **lưu lại cặp Access Key/Secret Key** ngay sau khi khởi tạo. Sau đó bạn không thể lấy lại Secret Key.
-* Khi S3 key được tạo ra, mặc định **Restriction by IAM = NO**. Lúc này S3 key có đầy đủ quyền truy cập tới tài nguyên thuộc project mà bạn chọn khi tạo, hệ thống vIAM không thực hiện kiểm tra quyền hạn đối với S3 key này.
+* Khi S3 key được tạo ra, mặc định **Restriction by IAM = OFF**. Lúc này S3 key có đầy đủ quyền truy cập tới tài nguyên thuộc project mà bạn chọn khi tạo, hệ thống vIAM không thực hiện kiểm tra quyền hạn đối với S3 key này.
 * Để giới hạn quyền của S3 key, hãy thực hiện theo mục [Phân quyền cho S3 key](#attach-s3-key) bên dưới.
 {% endhint %}
 
@@ -35,23 +37,30 @@ Nếu cần cấp quyền ngắn hạn cho ứng dụng trên một prefix, hãy
 
 ## Phân quyền cho S3 key <a href="#attach-s3-key" id="attach-s3-key"></a>
 
-Khi bạn bật **Restriction by IAM = YES**, S3 key được quản lý và kiểm tra quyền hạn bởi hệ thống vIAM, và mặc định không có quyền truy cập bất kỳ tài nguyên nào. Để sử dụng, bạn cần liên kết S3 key tới một Service Account để S3 key thừa hưởng quyền của Service Account đó.
+Khi bạn bật **Restriction by IAM = ON**, S3 key được quản lý và kiểm tra quyền hạn bởi hệ thống vIAM, và mặc định không có quyền truy cập bất kỳ tài nguyên nào. Để sử dụng, bạn cần liên kết S3 key tới một Service Account để S3 key thừa hưởng quyền của Service Account đó.
 
 Trước tiên, hãy khởi tạo Service Account và gán policy của product **vstorage-global** theo hướng dẫn tại [Làm việc với Service Account](lam-viec-voi-service-account.md). Sau đó thực hiện các bước bên dưới:
 
 1. Đăng nhập vào [https://iam.console.greennode.ai/](https://iam.console.greennode.ai/) với tài khoản Root User Account.
-2. Chọn thư mục **vStorage credentials**. Tại mục **S3**, bật **Restriction by IAM** cho S3 key mà bạn muốn phân quyền.
-3. Chọn thư mục **Service Account.**
-4. Chọn **Service Account** muốn thực hiện gán S3 key.
-5. Chọn mục **Security credential.**
-6. Tại mục **vStorage credential**, chọn **Attach.**
-7. Chọn các **S3 key** mà bạn mong muốn liên kết tới Service Account đang chọn. Bạn có thể liên kết nhiều S3 key vào một Service Account, nhưng một S3 key chỉ có thể gán vào một Service Account.
+2. Chọn thư mục **vStorage credentials**. Tại tab **S3**, bật **Restriction by IAM** cho S3 key mà bạn muốn phân quyền.
+
+<figure><img src="../../../../.gitbook/assets/global-iam-s3-02.png" alt=""><figcaption></figcaption></figure>
+
+3. Chọn tên của S3 key, sau đó chọn tab **Usage**.
+4. Tại mục **Used by Service Account**, chọn **Service Account** mà bạn muốn liên kết.
+5. Chọn **Done**.
+
+<figure><img src="../../../../.gitbook/assets/global-iam-s3-03.png" alt=""><figcaption></figcaption></figure>
+
+Bạn cũng có thể liên kết từ phía Service Account: chọn thư mục **Service Account**, chọn Service Account, chọn tab **Security credentials**, sau đó chọn **Attach** tại mục **vStorage credential** và chọn các S3 key.
+
+Bạn có thể liên kết nhiều S3 key vào một Service Account, nhưng một S3 key chỉ có thể gán vào một Service Account.
 
 ***
 
 ## Quyền của S3 key <a href="#s3-key-permissions" id="s3-key-permissions"></a>
 
-Bảng dưới đây áp dụng cho S3 key có **Restriction by IAM = YES**. Mỗi quyền của product **vstorage-global** tương ứng với một hoặc nhiều S3 action. Các quyền thường dùng bao gồm:
+Bảng dưới đây áp dụng cho S3 key có **Restriction by IAM = ON**. Mỗi quyền của product **vstorage-global** tương ứng với một hoặc nhiều S3 action. Các quyền thường dùng bao gồm:
 
 | Quyền trên vIAM | S3 action được cấp |
 | --- | --- |

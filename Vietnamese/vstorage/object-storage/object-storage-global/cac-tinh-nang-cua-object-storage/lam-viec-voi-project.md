@@ -12,24 +12,21 @@ Một Project là một thuật ngữ trên vStorage thể hiện một gói lư
 
 Các quy tắc sau áp dụng cho việc đặt tên project trong vStorage:
 
-* Tên project phải dài từ 1 (tối thiểu) đến 40 (tối đa) ký tự.
-* Tên project chỉ có thể bao gồm các chữ cái viết hoa, viết thường (a-z, A-Z), số (0-9), dấu chấm (.), khoảng trắng ( ), dấu gạch dưới (\_), dấu gạch ngang (-) và ký tự @.
+* Tên project phải dài từ 5 (tối thiểu) đến 50 (tối đa) ký tự.
+* Tên project chỉ có thể bao gồm các chữ cái viết hoa, viết thường (a-z, A-Z), số (0-9), dấu gạch dưới (\_) và dấu gạch ngang (-).
 * Tên project không nên chứa các thông tin nhạy cảm (ví dụ địa chỉ IP, tên tài khoản, mật khẩu đăng nhập,...).
 * Tên project phải là duy nhất trên một tài khoản GreenNode trong hoặc ngoài một region cho đến khi project đó bị xóa. Chúng tôi khuyến khích tên dự án hoặc sản phẩm của doanh nghiệp bạn được sử dụng như tên của project lưu trữ trong vStorage.
 
 **Ví dụ minh họa**
 
 * Các tên project ví dụ sau đây hợp lệ và tuân theo các nguyên tắc đặt tên được đề xuất:
-  * project du an 1
+  * project-du-an-1
   * du-an-nam-2022
   * ...
-* Các tên project ví dụ sau đây hợp lệ nhưng chúng tôi không khuyến khích bạn sử dụng:
-  * [docexamplewebsite.com](http://docexamplewebsite.com/)
-  * [www.docexamplewebsite.com](http://www.docexamplewebsite.com/)
-  * ...
 * Các tên project ví dụ sau không hợp lệ:
-  * Du an dat hieu qua 80 % (chứa ký tự %)
+  * Du an dat hieu qua 80 % (chứa khoảng trắng và ký tự %)
   * project\_1/2022 (chứa ký tự /)
+  * docexamplewebsite.com (chứa dấu chấm)
   * ...
 
 ***
@@ -40,11 +37,11 @@ Thực hiện tạo project theo các bước bên dưới:
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list). Nếu bạn chưa có tài khoản, đăng ký miễn phí tại [đây](https://register.greennode.ai/signup).
 2. Chọn **Region Global.**
-3. Chọn **Tạo một Project.**
-4. Nhập **Project Name**
+3. Chọn **Tạo một project.**
+4. Nhập **Tên project**
 5. Chọn **Zone** cho project. Mặc định zone đầu tiên được chọn. Zone này là zone chính của các bucket thuộc project.
-6. Chọn **Billing method** (hình thức thanh toán) phù hợp theo nhu cầu. Chúng tôi đang hỗ trợ **Trả phí theo gói** hoặc **Trả phí theo dung lượng sử dụng**.
-7. Chọn **Project type** (gói) lưu trữ phù hợp theo nhu cầu. Hiện tại ở region Global, chúng tôi sẽ cung cấp cho bạn 2 loại gói lưu trữ **Gold** và **Instant Archive**. Để biết thêm thông tin chi tiết về cách tính giá của các gói lưu trữ, vui lòng tham khảo thêm tại [Cách tính phí](../../cach-tinh-phi.md).
+6. Chọn **Phương thức thanh toán** phù hợp theo nhu cầu. Chúng tôi đang hỗ trợ **Pay monthly** (trả phí theo gói) hoặc **Pay as you go** (trả phí theo dung lượng sử dụng).
+7. Chọn **Loại project** (gói) lưu trữ phù hợp theo nhu cầu. Hiện tại ở region Global, chúng tôi sẽ cung cấp cho bạn 2 loại gói lưu trữ **Gold** và **Instant Archive**. Để biết thêm thông tin chi tiết về cách tính giá của các gói lưu trữ, vui lòng tham khảo thêm tại [Cách tính phí](../../cach-tinh-phi.md).
 8. Chọn **Quota** (dung lượng lưu trữ) mà bạn mong muốn.
 9. Chọn **Period** và chọn/bỏ chọn **Auto-renew** theo nhu cầu của bạn.
 10. Thực hiện các bước **Thanh toán** giỏ hàng và **Project** của bạn sẽ được khởi tạo.
@@ -66,10 +63,10 @@ Bạn có thể xem và sử dụng các thuộc tính cho project bao gồm th�
 3. Chọn biểu tượng <img src="../../../../.gitbook/assets/image (601).png" alt="" data-size="line">tại **project** bạn muốn xem chi tiết.
 4. Trên trang hiển thị thông tin chi tiết **project**, bạn có thể xem và sử dụng các thuộc tính cho project
 
-* **Information**: Cung cấp các thông tin chung của project như Tổng quota, Tổng usage, Project type, Account URL, Project Owner.
-* **Identity and Access Management**: Hiển thị danh sách S3 key của project. S3 key được khởi tạo trên vIAM, xem tại [Làm việc với S3 Keys](../quan-ly-truy-cap/lam-viec-voi-s3-keys.md).
-* **History**: Cung cấp thông tin lịch sử tác động tới project bao gồm loại hành động, trạng thái hành động, thời gian hành động xảy ra và mô tả chi tiết hành động nếu có.
-* **Connection Information**: Cung cấp các câu lệnh và tệp tin cấu hình để kết nối project với S3.
+* **Thông tin**: Cung cấp các thông tin chung của project như Tổng quota, Tổng dung lượng sử dụng, Loại project, Endpoint, Chủ sở hữu project.
+* **Quản lý danh tính và truy cập**: Hiển thị danh sách S3 key của project. S3 key được khởi tạo trên vIAM, xem tại [Làm việc với S3 Keys](../quan-ly-truy-cap/lam-viec-voi-s3-keys.md).
+* **Lịch sử**: Cung cấp thông tin lịch sử tác động tới project bao gồm loại hành động, trạng thái hành động, thời gian hành động xảy ra và mô tả chi tiết hành động nếu có.
+* **Thông tin kết nối**: Cung cấp các câu lệnh và tệp tin cấu hình để kết nối project với S3.
 
 <figure><img src="../../../../.gitbook/assets/global-vi-project-info-01.png" alt=""><figcaption></figcaption></figure>
 
@@ -82,7 +79,7 @@ Bạn đã khởi tạo project với lượng quota ban đầu phù hợp với
 Để thay đổi quota cho một project, bạn có thể:
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Chọn checkbox tại project bạn muốn tăng giảm hạn mức và chọn biểu tượng <img src="../../../../.gitbook/assets/image (604).png" alt="" data-size="line">hoặc bạn cũng có thể chọn biểu tượng <img src="../../../../.gitbook/assets/image (605).png" alt="" data-size="line"> sau đó chọn Resize.
+2. Chọn checkbox tại project bạn muốn tăng giảm hạn mức và chọn biểu tượng <img src="../../../../.gitbook/assets/image (604).png" alt="" data-size="line">hoặc bạn cũng có thể chọn biểu tượng <img src="../../../../.gitbook/assets/image (605).png" alt="" data-size="line"> sau đó chọn **Thay đổi quota**.
 3. Màn hình **Resize project** được hiển th&#x1ECB;**.** Chọn **quota** lưu trữ mong muốn tăng thêm, **quota** lưu trữ bạn có thể tăng thêm hoặc giảm đi đến mức tối đa hoặc tối thiểu bằng **quota** lưu trữ mà gói lưu trữ cung cấp. Bạn không thể điều chỉnh **quota** lưu trữ nhỏ hơn hoặc vượt quá giá trị này.
 4. Chọn **Resize project.**
 5. Chọn **Thanh toán** sau khi kiểm tra giỏ hàng và hình thức thanh toán.
@@ -101,7 +98,7 @@ Bạn đã khởi tạo project với chu kỳ lưu trữ ngắn hạn. Hiện t
 Để renew một project, bạn có thể:
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Chọn checkbox tại **project** bạn muốn tăng giảm hạn mức và chọn biểu tượng <img src="../../../../.gitbook/assets/image (606).png" alt="" data-size="line"> hoặc bạn cũng có thể chọn biểu tượng <img src="../../../../.gitbook/assets/image (605).png" alt="" data-size="line"> sau đó chọn **Renew**.
+2. Chọn checkbox tại **project** bạn muốn tăng giảm hạn mức và chọn biểu tượng <img src="../../../../.gitbook/assets/image (606).png" alt="" data-size="line"> hoặc bạn cũng có thể chọn biểu tượng <img src="../../../../.gitbook/assets/image (605).png" alt="" data-size="line"> sau đó chọn **Gia hạn**.
 3. Chọn Period lưu trữ mong muốn gia hạn. Chúng tôi cung cấp các chu kỳ lưu trữ bao gồm: **1 tháng, 3 tháng, 6 tháng, 12 tháng, 24 tháng, 36 tháng**. Khi bạn thực hiện chọn chu kỳ gia hạn, hệ thống sẽ tự động tính toán thời gian có hiệu lực của chu kỳ lưu trữ mới và tổng số tiền bạn cần chi trả cho việc gia hạn **project**.
 4. Chọn **Thanh toán** sau khi kiểm tra giỏ hàng và hình thức thanh toán.
 5. Chọn **Tiếp tục thanh toán** và thực hiện thanh toán sau khi chọn phương thức thanh toán phù hợp.
@@ -144,7 +141,7 @@ Sau khi bạn thực hiện thành công các bước trên, chu kỳ lưu trữ
 <summary>Thiết lập tính năng gia hạn tự động trên project đã được khởi tạo trước đó</summary>
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Chọn biểu tượng <img src="../../../../.gitbook/assets/image (607).png" alt="" data-size="line"> tại **project** bạn muốn thực hiện thiết lập gia hạn tự động. Chọn Enable Auto-renew.
+2. Chọn biểu tượng <img src="../../../../.gitbook/assets/image (607).png" alt="" data-size="line"> tại **project** bạn muốn thực hiện thiết lập gia hạn tự động. Chọn **Cấu hình gia hạn tự động**.
 3. Màn hình **Enable Auto-renew** được hiển th&#x1ECB;**.** Chọn **Period** gia hạn mà bạn mong muốn.
 4. Chọn **OK.**
 
@@ -159,7 +156,7 @@ Sau khi bạn thực hiện thành công các bước trên, chu kỳ lưu trữ
 <summary>Gỡ bỏ tính năng gia hạn tự động trên một project đã được thiết lập gia hạn tự động trước đó</summary>
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Chọn biểu tượng <img src="../../../../.gitbook/assets/image (609).png" alt="" data-size="line"> tại **project** bạn muốn thực hiện tắt thiết lập gia hạn tự động. Chọn **Disable Auto-renew.**
+2. Chọn biểu tượng <img src="../../../../.gitbook/assets/image (609).png" alt="" data-size="line"> tại **project** bạn muốn thực hiện tắt thiết lập gia hạn tự động. Chọn **Cấu hình gia hạn tự động**.
 3. Màn hình **Disable Auto-renew** được hiển th&#x1ECB;**.**
 4. Chọn **OK.**
 
@@ -176,7 +173,7 @@ Bạn đã khởi tạo một project với gói lưu trữ phù hợp. Hiện t
 Để xóa một project, bạn có thể:
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Chọn biểu tượng <img src="../../../../.gitbook/assets/image (610).png" alt="" data-size="line">tại project bạn muốn thực hiện xóa. Chọn **Delete**.
+2. Chọn biểu tượng <img src="../../../../.gitbook/assets/image (610).png" alt="" data-size="line">tại project bạn muốn thực hiện xóa. Chọn **Xóa**.
 3. Nhập chuỗi ký tự **delete me** và chọn **Delete.**
 
 Sau khi bạn bạn thực hiện xóa project thì project bị xóa sẽ biến mất khỏi danh sách project của bạn. Lúc này project bị xóa sẽ nằm trong **Thùng rác**, project bị xóa của bạn sẽ được lưu trữ tại **Thùng rác** trong vòng 7 ngày mà không mất phí. Trong 7 ngày này bạn có thể khôi phục lại project bị xóa. Để khôi phục, hãy xem hướng dẫn tại mục Khôi phục project. Nếu sau 7 ngày mà bạn không thực hiện khôi phục project thì project cùng các dữ liệu bên trong sẽ bị xóa hoàn toàn khỏi hệ thống và không thể khôi phục lại được nữa.
@@ -215,12 +212,12 @@ Tính năng Tự động tăng dung lượng lưu trữ (Auto-scale Quota) trên
 Để thiết lập tăng dung lượng tự động cho một project, bạn có thể:
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Tại project cần thiết lập Auto-scale Quota, chọn biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media" alt="" data-size="line"> sau đó chọn mục **Auto-scale** và tiếp tục chọn **Configure Auto-scale** hoặc chọn biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media" alt="" data-size="line"> sau đó chọn **Set Auto-scale**.
+2. Tại project cần thiết lập Auto-scale Quota, chọn biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media" alt="" data-size="line"> sau đó chọn mục **Auto-scale** và tiếp tục chọn **Cấu hình Auto-scale** hoặc chọn biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media" alt="" data-size="line"> sau đó chọn **Thiết lập auto scale**.
 3. Tại màn hình cấu hình **Auto-scale**, thực hiện thiết lập các thông số cần thiết cho **Auto Scale**. Cụ thể:
 
-* **Thiết lập Quota Unit:** bạn có thể chọn 1 trong hai loại đơn vị bao gồm **GB** hoặc **Percent**.
-* **Thiết lập Quota Threshold hoặc Quota Remain:** Nếu bạn chọn **Quota Unit** là **Percent**, tại đây bạn sẽ nhập phần trăm ngưỡng sử dụng mà khi đạt tới thì hệ thống sẽ kích hoạt việc tăng quota. Nếu bạn chọn **Quota Unit** là **GB**, tại đây bạn sẽ nhập lượng quota còn lại mà khi đạt tới hệ thống cũng sẽ kích hoạt việc tăng quota.
-* **Thiết lập Mức Tăng Quota**: nhập mức tăng mong muốn theo **GB** hoặc **Percent**.
+* **Thiết lập Đơn vị hạn ngạch:** bạn có thể chọn 1 trong hai loại đơn vị bao gồm **GB** hoặc **Phần trăm**.
+* **Thiết lập Ngưỡng hạn ngạch hoặc Quota Remain:** Nếu bạn chọn **Đơn vị hạn ngạch** là **Phần trăm**, tại đây bạn sẽ nhập phần trăm ngưỡng sử dụng mà khi đạt tới thì hệ thống sẽ kích hoạt việc tăng quota. Nếu bạn chọn **Đơn vị hạn ngạch** là **GB**, tại đây bạn sẽ nhập lượng quota còn lại mà khi đạt tới hệ thống cũng sẽ kích hoạt việc tăng quota.
+* **Thiết lập Hạn ngạch tăng lên**: nhập mức tăng mong muốn theo **GB** hoặc **Phần trăm**.
 
 4. Chọn nhận thông báo qua **email** khi tăng quota thành công nếu muốn.
 5. Bật tính năng **Auto-scale** tại biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media" alt="" data-size="line">. Khi biểu tượng này trở thành <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media" alt="" data-size="line">tức là bạn đã bật **Auto-scale** thành công.
@@ -247,8 +244,8 @@ Tính năng Cảnh báo dung lượng lưu trữ (Usage alert) trên vStorage ch
 Để thiết lập tăng dung lượng tự động cho một project, bạn có thể:
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Tại project cần thiết lập Auto-scale Quota, chọn biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media" alt="" data-size="line"> sau đó chọn mục **Cảnh báo dung lượng** và tiếp tục chọn **Cấu hình cảnh báo dung lượng**.
-3. Tại màn hình **Cấu hình cảnh báo dung lượng**, thực hiện thiết lập các thông số cần thiết. Cụ thể:
+2. Tại project cần thiết lập Auto-scale Quota, chọn biểu tượng <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media" alt="" data-size="line"> sau đó chọn mục **Cảnh báo dung lượng** và tiếp tục chọn **Cấu hình Cảnh báo dung lượng**.
+3. Tại màn hình **Cấu hình Cảnh báo dung lượng**, thực hiện thiết lập các thông số cần thiết. Cụ thể:
 
 * Thiết lập **Đơn vị quota:** bạn có thể chọn 1 trong hai loại đơn vị bao gồm **GB** hoặc **Phần trăm**.
 * Thiết lập **Ngưỡng quota** hoặc **Hạn mức còn lại:** Nếu bạn chọn **Đơn vị quota** là **Phần trăm**, tại đây bạn sẽ nhập phần trăm ngưỡng sử dụng mà khi đạt tới thì hệ thống sẽ kích hoạt cảnh báo. Nếu bạn chọn **Đơn vị quota** là **GB**, tại đây bạn sẽ nhập lượng quota còn lại mà khi đạt tới hệ thống cũng sẽ kích hoạt cảnh báo.

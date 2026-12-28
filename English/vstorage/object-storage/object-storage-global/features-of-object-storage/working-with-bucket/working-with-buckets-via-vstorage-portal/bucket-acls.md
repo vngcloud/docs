@@ -15,7 +15,7 @@ You cannot grant access to IAM User Accounts or Service Accounts here. Use IAM P
 4. Continue to select **the Bucket** you want to perform ACLs setup.
 5. Select the **Action** icon and select **Set ACLs.**
 
-<figure><img src="../../../../../../.gitbook/assets/image (611).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-bucket-acls-01.png" alt=""><figcaption></figcaption></figure>
 
 6. Here, you can select user sets and corresponding access rights. Specifically:
 
@@ -28,7 +28,7 @@ You cannot grant access to IAM User Accounts or Service Accounts here. Use IAM P
 
 * **In addition, the ReadBucketACL, WriteBucketACL, ReadObjectACL, WriteObjectACL permissions:** Allow users to view information/update the ACLs configuration of the bucket or object.
 
-<figure><img src="../../../../../../.gitbook/assets/image (612).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-bucket-acls-02.png" alt=""><figcaption></figcaption></figure>
 
 7. Select **Update** to save the configuration set for ACLs.
 
@@ -41,18 +41,18 @@ You cannot grant access to IAM User Accounts or Service Accounts here. Use IAM P
 {% hint style="info" %}
 Attention:
 
-* To grant access to resources to another vStorage account, you need to know the vStorage User ID of the user you want to share access to. You can view the vStorage User ID information by following the instructions here.
+* To grant access to resources to another vStorage account, you need to know the vStorage principal ID of the user you want to share access to. You can view the vStorage principal ID information by following the instructions here.
 {% endhint %}
 
-* In **Other accounts** , enter **the vStorage User ID** of the account to which you want to grant permissions.
-* Select **the List, Write** action to grant permission to list objects in the bucket and upload objects to this bucket.
-* Select **Save**.
+* In **Other accounts** , enter **the vStorage principal ID** of the account to which you want to grant permissions.
+* Select **List, Write** in the **Objects** column to grant permission to list objects in the bucket and upload objects to this bucket. Select **Read, Write** in the **Bucket ACL** column to grant permission to view and update the ACLs of the bucket.
+* Select **Update**.
 
-<figure><img src="../../../../../../.gitbook/assets/image (613).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-bucket-acls-03.png" alt=""><figcaption></figcaption></figure>
 
-* As shown above, I have assigned the above working permission `bucketshared` to the user `demoiaas-053461`. Now, the user `demoiaas-053461` can use the feature `Add external bucket`to add this shared bucket to your bucket list:
+* As shown above, I have assigned the above working permission `bucket01` to the user `demoiaas02-053461`. Now, the user `demoiaas02-053461` can use the feature **Add external bucket** to add this shared bucket to your bucket list:
 
-<figure><img src="../../../../../../.gitbook/assets/image (614).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-bucket-acls-04.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Attention:**

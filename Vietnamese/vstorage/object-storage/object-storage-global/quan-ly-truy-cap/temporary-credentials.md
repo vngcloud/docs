@@ -24,12 +24,14 @@ Temporary credentials không thể cấu hình bucket hoặc truy cập dữ li�
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Chọn **Region Global**, sau đó chọn **project** chứa bucket của bạn. Bạn cần có role **Admin** trên project này.
-3. Tại bucket, chọn biểu tượng **Action** và chọn **Temporary credentials**.
+3. Tại bucket, chọn biểu tượng **Thao tác** (hoặc chọn bucket, sau đó chọn **⋮** trên thanh công cụ) và chọn **Temporary credentials**.
 4. Nhập các thông tin sau:
-   * **Object prefix**: prefix mà bạn muốn cấp quyền, ví dụ `workspace-id/`.
+   * **Object prefix**: prefix mà bạn muốn cấp quyền, ví dụ `workspace-id/`. Bạn bắt buộc phải nhập prefix, prefix không được bắt đầu bằng dấu `/`.
    * **Quyền truy cập**: **Đọc và ghi**, **Chỉ đọc** hoặc **Chỉ ghi**.
    * **Thời gian hết hạn**: số giờ và phút, từ 15 phút đến 12 giờ.
-5. Xác nhận, sau đó lưu lại **Access key**, **Secret key**, **Session token**, **Endpoint** và **Thời gian hết hạn**.
+5. Chọn **Tạo**, sau đó lưu lại **Access key**, **Secret key**, **Session token**, **Endpoint** và **Thời gian hết hạn**.
+
+<figure><img src="../../../../.gitbook/assets/global-vi-bucket-temp-credential-01.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 Temporary credentials chỉ hiển thị một lần duy nhất. vStorage không lưu lại nên bạn không thể xem lại.

@@ -12,24 +12,21 @@ A Project is a term on vStorage that represents a storage package with a specifi
 
 The following rules apply to project naming in vStorage:
 
-* Project name must be between 1 (minimum) and 40 (maximum) characters long.
-* Project names can only contain uppercase and lowercase letters (a-z, A-Z), numbers (0-9), periods (.), spaces ( ), underscores (\_), hyphens (-), and the @ character.
+* Project name must be between 5 (minimum) and 50 (maximum) characters long.
+* Project names can only contain uppercase and lowercase letters (a-z, A-Z), numbers (0-9), underscores (\_), and hyphens (-).
 * Project names should not contain sensitive information (e.g. IP addresses, account names, login passwords, etc.).
 * The project name must be unique across a GreenNode account within or across regions until the project is deleted. We recommend that your business project or product name be used as the name of the project stored in vStorage.
 
 **Example**
 
 * The following example project names are valid and follow the recommended naming guidelines:
-  * project du an 1
+  * project-du-an-1
   * du-an-nam-2022
   * ...
-* The following example project names are valid but we do not recommend using them:
-  * [docexamplewebsite.com](http://docexamplewebsite.com/)
-  * [www.docexamplewebsite.com](http://www.docexamplewebsite.com/)
-  * ...
 * The following example project names are invalid:
-  * Project efficiency 80 % (contains %)
+  * Project efficiency 80 % (contains spaces and %)
   * project\_1/2022 (contains / character)
+  * docexamplewebsite.com (contains periods)
   * ...
 
 ***
@@ -40,8 +37,8 @@ Create a project by following the steps below:
 
 1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list). If you don't have an account, register for free [here](https://register.greennode.ai/signup).
 2. Select **Region Global.**
-3. Select **Create a Project.**
-4. Enter **Project Name**
+3. Select **Create a project.**
+4. Enter **Project name**
 5. Select a **Zone** for the project. The first zone is selected by default. This zone is the primary zone of the buckets in the project.
 6. Select the appropriate **Billing method** according to your needs. We will provide you with 2 types **Pay monthly** and **Pay as you go**.
 7. Select the appropriate **Project type** (package) according to your needs. Currently in region Global, we will provide you with 2 types of storage packages **Gold** and **Instant Archive**. For more information on pricing, please refer to [Pricing](../../cach-tinh-phi.md).
@@ -66,7 +63,7 @@ To view the properties for a project, you can:
 3. Select the icon <img src="../../../../.gitbook/assets/image (580).png" alt="" data-size="line">in the **project** you want to see details.
 4. **On the project** details page , you can view and use properties for the project.
 
-* **Information** : Provides general project information such as Total quota, Total usage, Project type, Account URL, Project Owner.
+* **Information** : Provides general project information such as Total quota, Total usage, Project type, Endpoint, Project owner.
 * **Identity and Access Management** : Lists the S3 keys of the project. S3 keys are created on vIAM; see [Working with S3 Keys](../access-management/working-with-s3-keys.md).
 * **History** : Provides historical information affecting the project including action type, action status, time the action occurred, and a detailed description of the action if available.
 * **Connection Information** : Provides commands and configuration files to connect the project to S3.
@@ -81,7 +78,7 @@ You have initialized the project with an initial quota that matches your storage
 
 To change the quota for a project, you can:
 
-1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).Select the checkbox at the project you want to increase or decrease the limit and select the icon <img src="../../../../.gitbook/assets/image (582).png" alt="" data-size="line">or you can also select the icon <img src="../../../../.gitbook/assets/image (583).png" alt="" data-size="line"> then select Resize.
+1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).Select the checkbox at the project you want to increase or decrease the limit and select the icon <img src="../../../../.gitbook/assets/image (582).png" alt="" data-size="line">or you can also select the icon <img src="../../../../.gitbook/assets/image (583).png" alt="" data-size="line"> then select **Resize**.
 2. **The Resize project** screen is displayed **.** Select the storage **quota you want to increase, the storage quota** you can increase or decrease to the maximum or minimum **quota** provided by the hosting package. You cannot adjust the storage **quota** to be smaller or larger than this value.
 3. Select **Resize project.**
 4. Select **Checkout** after reviewing your shopping cart and payment method.
@@ -143,7 +140,7 @@ After you complete the steps above, the new storage period is shown in the gener
 <summary>Set up auto-renewal on previously created projects</summary>
 
 1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Select the icon <img src="../../../../.gitbook/assets/image (586).png" alt="" data-size="line"> at the **project** you want to set up. Select **Enable Auto-renew**.
+2. Select the icon <img src="../../../../.gitbook/assets/image (586).png" alt="" data-size="line"> at the **project** you want to set up. Select **Config Auto-renew**.
 3. The **Enable Auto-renew** screen is displayed. Select the renewal **Period** you want.
 4. Select **OK.**
 
@@ -158,7 +155,7 @@ After you complete the steps above, the new storage period is shown in the gener
 <summary>Remove auto-renewal on a project that was previously set to auto-renewal</summary>
 
 1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. Select the icon <img src="../../../../.gitbook/assets/image (587).png" alt="" data-size="line"> at the **project** you want to change. Select **Disable Auto-renew**.
+2. Select the icon <img src="../../../../.gitbook/assets/image (587).png" alt="" data-size="line"> at the **project** you want to change. Select **Config Auto-renew**.
 3. The **Disable Auto-renew** screen is displayed.
 4. Select **OK.**
 
@@ -195,12 +192,12 @@ The Auto-scale Quota feature in vStorage allows you to set up automatic storage 
 To set up automatic growth for a project, you can:
 
 1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
-2. In the project that needs to set Auto-scale Quota, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media" alt="" data-size="line"> then select **Auto-scale** and continue to select **Configure Auto-scale** or select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media" alt="" data-size="line"> then select **Set Auto-scale**.
+2. In the project that needs to set Auto-scale Quota, select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fxle5SMO5J6MplFpJZC74%2Fimage.png?alt=media" alt="" data-size="line"> then select **Auto-scale** and continue to select **Configure Auto-scale** or select the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2Fs6DACNvZx3OSJhJDO654%2Fimage.png?alt=media" alt="" data-size="line"> then select **Set auto scale**.
 3. **At the Auto-scale** configuration screen , set up the necessary parameters for **Auto Scale** . Specifically:
 
 * **Set Quota Unit:** you can choose 1 of 2 types of units including **GB** or **Percent**.
 * **Set Quota Threshold or Quota Remain:** If you choose **Quota Unit** as **Percent** , here you will enter the percentage of usage threshold that when reached will trigger the quota increase. If you choose **Quota Unit** as **GB** , here you will enter the remaining quota that when reached will trigger the quota increase.
-* **Set Quota Increment Level** : enter desired increment level in **GB** or **Percent**.
+* **Set Quota up** : enter desired increment level in **GB** or **Percent**.
 
 4. **Choose to receive email** notification when quota increase is successful if desired.
 5. Enable **Auto-scale** at the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media" alt="" data-size="line">. When this icon becomes <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media" alt="" data-size="line">it means you have successfully enabled **Auto-scale.**
@@ -234,7 +231,7 @@ To set up automatic alert for a project, you can:
 * Set **Quota Threshold** or **Quota Remain:** If you choose **Quota Unit** as **Percent** , here you will enter the percentage of usage threshold that when reached will trigger the usage alert. If you choose **Quota Unit** as **GB** , here you will enter the remaining quota that when reached will trigger the usage alert.
 
 4. Enable **Usage alert** at the icon <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FjlLW0mG9Z7he3tym9yeH%2Fimage.png?alt=media" alt="" data-size="line">. When this icon becomes <img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FVGMWqFlP5OOPvrycdMrg%2Fimage.png?alt=media" alt="" data-size="line">it means you have successfully enabled **Usage alert.**
-5. Click **Manage your notification recievers** if you want to set up additional email lists to receive alerts.
+5. Click **Manage your notification receivers** if you want to set up additional email lists to receive alerts.
 
 {% hint style="info" %}
 **Attention:**

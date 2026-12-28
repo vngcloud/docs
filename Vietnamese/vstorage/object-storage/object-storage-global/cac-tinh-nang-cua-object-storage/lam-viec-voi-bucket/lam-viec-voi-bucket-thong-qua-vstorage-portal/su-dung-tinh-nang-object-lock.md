@@ -7,9 +7,9 @@
   * **Governance mode (coming soon)**: chỉ những người dùng có quyền đặc biệt (có quyền ByPassGovernance), chẳng hạn như người dùng root hoặc S3 Key không bật Restriction by IAM mới có thể xóa hoặc ghi đè object.
 * **Legal Hold:** ngăn chặn việc xóa và ghi đè object version vô thời hạn tới khi nào người dùng disable. Mode này hoạt động độc lập với Retention period. Người dùng có quyền PutObjectLegalHold có thể thực hiện thêm hoặc remove legal hold cho object.
 
-Để thiết lập Object Locked cho một bucket bằng S3 Browser, khi khởi tạo một bucket mới, bạn cần chọn phương án **Enable S3 Objected Lock.&#x20;**<mark style="color:red;">**Hãy nhớ rằng bạn sẽ không thể bật Object Lock cho bucket đã tồn tại.**</mark>
+Để thiết lập Object Lock cho một bucket, khi khởi tạo một bucket mới, bạn cần chọn **Bật Khóa Object**. <mark style="color:red;">**Hãy nhớ rằng bạn sẽ không thể bật Object Lock cho bucket đã tồn tại.**</mark>
 
-<figure><img src="../../../../../../.gitbook/assets/image (1005).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-object-lock-01.png" alt=""><figcaption></figcaption></figure>
 
 Sau khi bucket đã được tạo thành công, để cấu hình thông số cụ thể cho tính năng object lock, vui lòng làm theo các bước bên dưới:&#x20;
 
@@ -17,21 +17,21 @@ Sau khi bucket đã được tạo thành công, để cấu hình thông số c
 
 Sau khi đã bật Object Lock cho bucket, bạn có thể thiết lập Object Lock cho bucket theo các bước sau:&#x20;
 
-1\. Tại bucket cần thiết lập object lock, chọn **Action** và chọn **Configure object lock retention**
+1\. Tại bucket cần thiết lập object lock, chọn **Thao tác** và chọn **Cấu hình object lock retention**
 
-<figure><img src="../../../../../../.gitbook/assets/image (1006).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-object-lock-02.png" alt=""><figcaption></figcaption></figure>
 
-2\. Tại màn hình Configure object lock retention, chọn **Enable Object Lock retention policy**
+2\. Tại màn hình **Cấu hình object lock retention**, chọn **Bật khóa chính sách đối tượng**
 
-<figure><img src="../../../../../../.gitbook/assets/image (1007).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-object-lock-03.png" alt=""><figcaption></figcaption></figure>
 
-3\. Tại mục **Retention Mode**: hiện tại chúng tôi chỉ hỗ trợ **Compliance Mode** (mode này sẽ bảo vệ object version đối với việc thay đổi hay xóa cho đến khi hết thời gian giữ).
+3\. Tại mục **Chế độ lưu giữ**: hiện tại chúng tôi chỉ hỗ trợ **Compliance Mode** (mode này sẽ bảo vệ object version đối với việc thay đổi hay xóa cho đến khi hết thời gian giữ).
 
-4\. Tại mục **Retention Period**: bạn hãy chọn thời gian mong muốn giữ cho các object thuộc bucket của bạn. Ví dụ bạn chọn 30 ngày, 60 ngày, 1000 ngày,...
+4\. Tại mục **Thời gian lưu giữ**: bạn hãy chọn thời gian mong muốn giữ cho các object thuộc bucket của bạn. Ví dụ bạn chọn 30 ngày, 60 ngày, 1000 ngày,...
 
-<figure><img src="../../../../../../.gitbook/assets/image (1008).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-object-lock-04.png" alt=""><figcaption></figcaption></figure>
 
-5\. Chọn **Update.**
+5\. Chọn **Cập nhật.**
 
 5\. Bây giờ, bạn hãy tải lên các object của bạn. Tất cả các object được tải lên bây giờ sẽ được giữ trong Retention period mà bạn đã chọn. Trong khoảng thời gian này, không một ai có quyền xóa object của bạn.
 
@@ -54,13 +54,13 @@ Tính năng **Object Legal Hold** trên vStorage cho phép bạn giữ một ver
 
 Sau khi đã bật Object Lock cho bucket, bạn có thể thiết lập Object Lock loại **Legal Hold** cho từng object trong bucket theo các bước sau:&#x20;
 
-1\. Tại object cần thiết lập object lock, chọn **Action** và chọn **Enable object legal hold**
+1\. Tại object cần thiết lập object lock, chọn **Thao tác** và chọn **Bật object legal hold**
 
-<figure><img src="../../../../../../.gitbook/assets/image (1009).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-object-lock-05.png" alt=""><figcaption></figcaption></figure>
 
-2\. Tại màn hình Enable object legal hold, chọn **Enable**
+2\. Tại màn hình **Bật object legal hold**, chọn **Bật**
 
-<figure><img src="../../../../../../.gitbook/assets/image (1010).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-object-lock-06.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Chú ý:**

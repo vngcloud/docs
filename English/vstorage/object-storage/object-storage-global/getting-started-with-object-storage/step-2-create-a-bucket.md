@@ -5,15 +5,15 @@ Before you can store data in vStorage, you must create a Bucket. In vStorage, a 
 To initiate a bucket, please follow the steps below:
 
 1. Login to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list). Select the **project** you want to create a **bucket** fo&#x72;**.**
-2. Select **Create a bucket**.
+2. Select **New bucket**.
 3. Enter **Bucket name** according to our rules.
-4. Select **Enable Object Locked** if you want to use **Object locked** feature for this bucket.
+4. Select **Enable Object Lock** if you want to use **Object Lock** feature for this bucket.
 
 {% hint style="info" %}
 **Attention:**
 
-* To use the **Object locked** feature for a bucket on vStorage, when initializing the bucket, you must select **Enable Object Locked**.
-* When you select **Enable Object Locked**, we will automatically enable **Object versioning** for your bucket.
+* To use the **Object Lock** feature for a bucket on vStorage, when initializing the bucket, you must select **Enable Object Lock**.
+* When you select **Enable Object Lock**, we will automatically enable **Object versioning** for your bucket.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/image (523).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-en-create-bucket-01.png" alt=""><figcaption></figcaption></figure>

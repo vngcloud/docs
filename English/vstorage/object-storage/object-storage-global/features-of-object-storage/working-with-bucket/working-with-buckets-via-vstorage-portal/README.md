@@ -9,18 +9,18 @@ Before you can store data in vStorage, you must create a Bucket. In vStorage, a 
 To initiate a project, please follow the steps below:
 
 1. Log in to [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list) . Select **the project** you want to create **a bucket for.**
-2. Select **Create a bucket**.
+2. Select **New bucket**.
 3. Enter **Bucket name** according to our rules.
-4. Select **Enable Object Locked if you want to use Object locked** feature for this bucket.
+4. Select **Enable Object Lock** if you want to use the **Object Lock** feature for this bucket.
 
 {% hint style="info" %}
 **Attention:**
 
-* To use the **Object locked** feature for a bucket on vStorage, when initializing the bucket, you must select **Enable Object Locked**.
-* When you select **Enable Object Locked** , we will automatically enable **Object versioning** for your bucket.
+* To use the **Object Lock** feature for a bucket on vStorage, when initializing the bucket, you must select **Enable Object Lock**.
+* When you select **Enable Object Lock** , we will automatically enable **Object versioning** for your bucket.
 {% endhint %}
 
-<figure><img src="../../../../../../.gitbook/assets/image (575).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-create-bucket-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -45,7 +45,7 @@ To view detailed information about a bucket, you can:
 * **Primary zone** : Shows the primary zone of the bucket.
 * **Temporary credentials** : Creates short-lived S3 credentials limited to one prefix, from the **Action** menu of the bucket. See [Temporary credentials](../../../access-management/temporary-credentials.md).
 
-<figure><img src="../../../../../../.gitbook/assets/image (576).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-detail-bucket-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -61,11 +61,11 @@ To use Bucket encryption, please follow the steps below:
 
 **3. Select the Action** icon and select **Configure encryption**
 
-<figure><img src="../../../../../../.gitbook/assets/image (577).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-encrypt-bucket-01.png" alt=""><figcaption></figcaption></figure>
 
-4\. On the SSE-S3 encryption usage confirmation page, please select **Enable ecryption.**
+4\. On the SSE-S3 encryption usage confirmation page, please select **Enable encryption.**
 
-<figure><img src="../../../../../../.gitbook/assets/image (578).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-encrypt-bucket-02.png" alt=""><figcaption></figcaption></figure>
 
 **Note:**\
 Currently, in **vStorage – Global region**, the `CopyObject` API is **not supported** in the following cases:
@@ -90,6 +90,6 @@ To delete a bucket, please follow the steps below:
 
 **3. Select the Action** icon and select **Delete**
 
-<figure><img src="../../../../../../.gitbook/assets/image (579).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-delete-bucket-01.png" alt=""><figcaption></figcaption></figure>
 
 After selecting Delete, the system will automatically switch to the main screen. If you see the bucket you just performed disappears from the list, you have successfully deleted it. The bucket has now been permanently deleted from the system and you cannot restore the bucket as well as the objects stored in the bucket. So make sure to check your data before performing this operation.

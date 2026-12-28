@@ -15,7 +15,7 @@ You cannot grant access to IAM User Accounts or Service Accounts here. Use IAM P
 4. Continue to select **the Bucket** you want to perform authorization.
 5. **Select the Action** icon and select **Configure policy.**
 
-<figure><img src="../../../../../../.gitbook/assets/image (609).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-bucket-policy-01.png" alt=""><figcaption></figcaption></figure>
 
 6. Here, you can choose the configuration for each **Statement** on the left or directly edit the JSON file in the right column. Specifically, the structure of a Bucket Policy includes:
 
@@ -27,7 +27,7 @@ You cannot grant access to IAM User Accounts or Service Accounts here. Use IAM P
   * **Resource** : Specific buckets and objects affected by the policy (using ARN to identify resources).
   * **Condition** : (Optional) Specific condition that restricts access.
 
-<figure><img src="../../../../../../.gitbook/assets/image (610).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-en-bucket-policy-02.png" alt=""><figcaption></figcaption></figure>
 
 7. Select **Save** to save the Bucket Policy configuration.
 

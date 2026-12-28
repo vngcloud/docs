@@ -6,18 +6,18 @@ Tính năng **Bucket Policy** trên vStorage là một công cụ mạnh mẽ gi
 
 1. Đăng nhập vào [https://vstorage-global.console.greennode.ai](https://vstorage-global.console.greennode.ai/storage/list).
 2. Chọn biểu tượng <img src="../../../../../../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="" data-size="line">tại **project** chứa **bucket** bạn muốn phân quyền.
-3. Lấy thông tin **vStorage principal ID** của tài khoản vStorage mà bạn muốn phân quyền. Chủ tài khoản đó có thể sao chép thông tin này trên vStorage Portal bằng cách chọn **Add external bucket** tại Region Global.
+3. Lấy thông tin **vStorage principal ID** của tài khoản vStorage mà bạn muốn phân quyền. Chủ tài khoản đó có thể sao chép thông tin này trên vStorage Portal bằng cách chọn **Thêm bucket ngoài** tại Region Global.
 
 {% hint style="info" %}
 Bạn không thể phân quyền cho IAM User Account hoặc Service Account tại đây. Hãy sử dụng IAM Policy, xem tại [Quản lý truy cập](../../../quan-ly-truy-cap/README.md).
 {% endhint %}
 
 4. Tiếp tục chọn **Bucket** bạn muốn thực hiện phân quyền.
-5. Chọn biểu tượng **Action** và chọn **Configure policy.**
+5. Chọn biểu tượng **Thao tác** và chọn **Thiết lập policy.**
 
-<figure><img src="../../../../../../.gitbook/assets/image (1015).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-policy-01.png" alt=""><figcaption></figcaption></figure>
 
-6. Tại đây, bạn có thể chọn cấu hình cho từng **Statement** ở bên trái hoặc trực tiếp chỉnh sửa file JSON ở cột bên phải. Cụ thể cấu trúc một Bucket Policy bao gồm:
+6. Tại đây, bạn có thể chọn cấu hình cho từng **Câu lệnh** (Statement) ở bên trái hoặc trực tiếp chỉnh sửa file JSON ở cột bên phải. Cụ thể cấu trúc một Bucket Policy bao gồm:
 
 * **Version**: Xác định phiên bản của Bucket Policy (nên dùng `"2012-10-17"`).
 * **Statement**: Mỗi chính sách sẽ có một hoặc nhiều **Statement** (mục đích cụ thể của policy).
@@ -27,9 +27,9 @@ Bạn không thể phân quyền cho IAM User Account hoặc Service Account t�
   * **Resource**: Các bucket và object cụ thể bị ảnh hưởng bởi policy (dùng ARN để định danh tài nguyên).
   * **Condition**: (Tùy chọn) Điều kiện cụ thể giới hạn quyền truy cập.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1016).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-policy-02.png" alt=""><figcaption></figcaption></figure>
 
-7. Chọn **Save** để lưu lại cấu hình Bucket Policy.
+7. Chọn **Lưu** để lưu lại cấu hình Bucket Policy.
 
 ***
 

@@ -8,9 +8,9 @@
 
 2\. Chọn **project** chứa **bucket** bạn muốn thiết lập CORS.
 
-3\. Chọn biểu tượng **Action** và chọn **Set CORS.**
+3\. Chọn biểu tượng **Thao tác** và chọn **Thiết lập CORS.**
 
-<figure><img src="../../../../../../.gitbook/assets/image (1021).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-cors-01.png" alt=""><figcaption></figcaption></figure>
 
 4\. Tại đây, bạn hãy nhập file CORS configuration. CORS Configuration trong vStorage là một file JSON với một danh sách các quy tắc (rules) mà bạn muốn áp dụng. Mỗi quy tắc sẽ bao gồm:&#x20;
 
@@ -20,9 +20,9 @@
 * **ExposeHeaders**: Các header mà ứng dụng có thể thấy trong response từ S3.
 * **MaxAgeSeconds**: Thời gian tính bằng giây mà trình duyệt nên lưu trữ kết quả của request trước khi gửi request khác.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1022).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/global-vi-bucket-cors-02.png" alt=""><figcaption></figcaption></figure>
 
-5\. Chọn **Update** để lưu lại cấu hình đã thiết lập cho CORS.
+5\. Chọn **Cập nhật** để lưu lại cấu hình đã thiết lập cho CORS.
 
 ***
 

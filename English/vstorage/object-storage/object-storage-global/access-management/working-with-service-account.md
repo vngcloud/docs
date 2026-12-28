@@ -25,7 +25,7 @@ To create a Service Account, follow the steps below:
 
 After you complete the 10 steps above, a Service Account has been created.
 
-<figure><img src="../../../../.gitbook/assets/image (561).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-iam-sa-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -54,8 +54,9 @@ To initialize a policy used to access vStorage resources, follow the steps below
       3. **Enter a prefix** to select the projects, buckets or objects that start with that prefix.
    3. Select **Any** to allow access to all projects, buckets and objects in your account.
 9.  Select **Request conditions:** enter special conditions for the policy if any.
+10. Select **Create policy**.
 
-    <figure><img src="../../../../.gitbook/assets/Screenshot-4.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/global-iam-sa-02.png" alt=""><figcaption></figcaption></figure>
 
 ### Attach IAM Policy to Service Account <a href="#attach-iam-policy-vao-service-account" id="attach-iam-policy-vao-service-account"></a>
 
@@ -68,7 +69,7 @@ Once you have created the desired Service Account and Policy, you will need to l
 5. Select the **policies** you want. The vIAM system supports you to assign multiple policies to a Service Account. If these policies contain independent permissions, they will complement each other (ie the permission list is merged). On the contrary, if these policies contain conflicting permissions, you will not be able to access the corresponding resources according to this permission list (ie the permission list is merged and when conflicting, they will cancel each other out).
 6. Select **Attach**.
 
-<figure><img src="../../../../.gitbook/assets/image (562).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/global-iam-sa-03.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
