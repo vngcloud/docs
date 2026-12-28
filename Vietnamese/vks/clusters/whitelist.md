@@ -23,6 +23,7 @@ Tính năng Whitelist IP trên chế độ Private Node Group của VKS cho phé
 49.213.71.0/24
 49.213.83.0/24
 49.213.86.0/23
+49.213.88.0/24
 49.213.89.0/24
 61.28.224.0/20
 61.28.250.0/24
@@ -36,6 +37,7 @@ Tính năng Whitelist IP trên chế độ Private Node Group của VKS cho phé
 122.201.15.0/24
 103.196.238.0/23
 103.245.254.0/23
+157.119.249.0/24
 210.245.38.93/32
 ```
 
@@ -46,6 +48,7 @@ Tính năng Whitelist IP trên chế độ Private Node Group của VKS cho phé
 157.20.201.0/24
 157.20.200.96/27
 157.20.200.128/25
+59.153.246.0/24
 ```
 
 **2. Public Cluster Bao Gồm Private Node Group Đi Qua NAT Gateway (Pfsense, PaloAlto)**
