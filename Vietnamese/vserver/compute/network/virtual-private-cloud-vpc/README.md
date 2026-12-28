@@ -41,6 +41,25 @@ Hệ thống sử dụng các CIDR sau khi bạn kích hoạt từng dịch vụ
 | NAT         | HCM     | Tối đa 3 subnet `/24`, trên 3 zone.                               |
 | NAT         | HAN     | Tối đa 2 subnet `/24`, trên 2 zone.                               |
 
+#### **Platform Service Subnet** <a href="#platform-service-subnet" id="platform-service-subnet"></a>
+
+Kể từ ngày **15/12/2026**, khi bạn tạo VPC mới, GreenNode sẽ tự động tạo thêm một subnet **Platform Service Subnet** nằm ở cuối dãy CIDR của VPC. Subnet này dùng cho các tài nguyên dịch vụ mạng do GreenNode quản lý, hiện gồm **VIP** và **Private Endpoint**. Sắp tới, subnet này sẽ được dùng thêm cho các dịch vụ mạng khác như NAT, VPN.
+
+| Thông tin                              | Giá trị                                                    |
+| -------------------------------------- | ---------------------------------------------------------- |
+| Áp dụng cho                            | VPC tạo mới từ ngày 15/12/2026, có CIDR `/16`              |
+| Platform Service Subnet                | `x.y.248.0/23`, ví dụ `10.1.248.0/23` trong VPC `10.1.0.0/16` |
+| Dãy địa chỉ dành riêng cho nền tảng    | `x.y.240.0` – `x.y.249.255`, ví dụ `10.1.240.0` – `10.1.249.255` |
+| Quota subnet                           | Platform Service Subnet được tính là 1 subnet trong quota   |
+
+{% hint style="info" %}
+Hiện tại, tính năng này chỉ áp dụng cho VPC có CIDR `/16`. Các VPC đã tạo trước ngày 15/12/2026 không bị ảnh hưởng.
+{% endhint %}
+
+{% hint style="warning" %}
+Khi tạo subnet trong VPC, bạn không thể sử dụng dãy địa chỉ dành riêng cho nền tảng (`x.y.240.0` – `x.y.249.255`). Hãy chọn CIDR cho subnet của bạn nằm ngoài dãy này.
+{% endhint %}
+
 Một VPC chỉ nằm ở một Availability Zone trong Region. Để mở rộng môi trường mạng của bạn đến các AZ khác, bạn cần sử dụng tính năng VPC Peering. Xem thêm tại {Trang VPC Peering}
 
 ### **Bảng route** <a href="#virtualprivatecloud-vpc-bangroute" id="virtualprivatecloud-vpc-bangroute"></a>
@@ -59,6 +78,8 @@ Khi bạn tạo một VPC, nó sẽ được gắn sẵn 1 bảng route chính. 
 
 1. Đi đến trang GreenNode console và trang quản lý VPC
 2. Tạo VPC và định nghĩa dãy CIDR/16 mong muốn
+
+VPC tạo mới sẽ tự động có thêm Platform Service Subnet. Ví dụ, với VPC `10.0.0.0/16`, hệ thống tạo subnet `10.0.248.0/23` và dành riêng dãy `10.0.240.0` – `10.0.249.255` cho nền tảng. Xem thêm tại [Platform Service Subnet](#platform-service-subnet).
 
 #### **Xem chi tiết VPC và thực hiện tạo/xóa subnet thuộc VPC** <a href="#virtualprivatecloud-vpc-xemchitietvpcvathuchientao-xoasubnetthuocvpc" id="virtualprivatecloud-vpc-xemchitietvpcvathuchientao-xoasubnetthuocvpc"></a>
 
