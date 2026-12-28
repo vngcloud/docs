@@ -50,13 +50,13 @@ Starting **December 15, 2026**, when you create a new VPC, GreenNode automatical
 
 | Item                              | Value                                                          |
 | --------------------------------- | -------------------------------------------------------------- |
-| Applies to                        | New VPCs created on or after December 15, 2026, with a `/16` CIDR |
+| Applies to                        | VPCs with a `/16` CIDR: automatic for new VPCs created on or after December 15, 2026; VPCs created earlier can enable it |
 | Platform Service Subnet           | `x.y.248.0/23`, for example `10.1.248.0/23` in VPC `10.1.0.0/16` |
 | Range reserved for the platform   | `x.y.240.0` – `x.y.249.255`, for example `10.1.240.0` – `10.1.249.255` |
 | Subnet quota                      | The Platform Service Subnet counts as 1 subnet toward your quota |
 
 {% hint style="info" %}
-Currently, this applies only to VPCs with a `/16` CIDR. VPCs created before December 15, 2026 are not affected.
+Currently, this applies only to VPCs with a `/16` CIDR. VPCs created before December 15, 2026 do not get a Platform Service Subnet automatically. You can enable it yourself, see [Enable Platform Service Subnet for an existing VPC](#enable-platform-service-subnet).
 {% endhint %}
 
 {% hint style="warning" %}
@@ -79,6 +79,16 @@ Follow the steps in this section to create a VPC:
 2. Create VPC and define CIDR/16 block
 
 A new VPC automatically gets a Platform Service Subnet. For example, for VPC `10.0.0.0/16`, the system creates subnet `10.0.248.0/23` and reserves the range `10.0.240.0` – `10.0.249.255` for the platform. See [Platform Service Subnet](#platform-service-subnet).
+
+### Enable Platform Service Subnet for an existing VPC <a href="#enable-platform-service-subnet" id="enable-platform-service-subnet"></a>
+
+For a VPC with a `/16` CIDR created before December 15, 2026, you can enable the Platform Service Subnet yourself:
+
+1. Go to GreenNode console and navigate to VPC page
+2. On the VPC you want to enable it for, open **Action**
+3. Select **Create Platform Service Subnet** and confirm
+
+After that, the VPC gets the Platform Service Subnet `x.y.248.0/23`, and the range `x.y.240.0` – `x.y.249.255` is reserved for the platform. See [Platform Service Subnet](#platform-service-subnet).
 
 ### View VPC detail and create or delete Subnet for VPC <a href="#virtualprivatecloud-vpc-viewvpcdetailandcreateordeletesubnetforvpc" id="virtualprivatecloud-vpc-viewvpcdetailandcreateordeletesubnetforvpc"></a>
 

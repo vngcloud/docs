@@ -47,13 +47,13 @@ Kể từ ngày **15/12/2026**, khi bạn tạo VPC mới, GreenNode sẽ tự �
 
 | Thông tin                              | Giá trị                                                    |
 | -------------------------------------- | ---------------------------------------------------------- |
-| Áp dụng cho                            | VPC tạo mới từ ngày 15/12/2026, có CIDR `/16`              |
+| Áp dụng cho                            | VPC có CIDR `/16`: tự động với VPC tạo mới từ ngày 15/12/2026; VPC tạo trước đó có thể tự kích hoạt |
 | Platform Service Subnet                | `x.y.248.0/23`, ví dụ `10.1.248.0/23` trong VPC `10.1.0.0/16` |
 | Dãy địa chỉ dành riêng cho nền tảng    | `x.y.240.0` – `x.y.249.255`, ví dụ `10.1.240.0` – `10.1.249.255` |
 | Quota subnet                           | Platform Service Subnet được tính là 1 subnet trong quota   |
 
 {% hint style="info" %}
-Hiện tại, tính năng này chỉ áp dụng cho VPC có CIDR `/16`. Các VPC đã tạo trước ngày 15/12/2026 không bị ảnh hưởng.
+Hiện tại, tính năng này chỉ áp dụng cho VPC có CIDR `/16`. Các VPC đã tạo trước ngày 15/12/2026 không được tự động thêm Platform Service Subnet. Bạn có thể tự kích hoạt theo hướng dẫn tại [Kích hoạt Platform Service Subnet cho VPC đã có](#kich-hoat-platform-service-subnet).
 {% endhint %}
 
 {% hint style="warning" %}
@@ -80,6 +80,16 @@ Khi bạn tạo một VPC, nó sẽ được gắn sẵn 1 bảng route chính. 
 2. Tạo VPC và định nghĩa dãy CIDR/16 mong muốn
 
 VPC tạo mới sẽ tự động có thêm Platform Service Subnet. Ví dụ, với VPC `10.0.0.0/16`, hệ thống tạo subnet `10.0.248.0/23` và dành riêng dãy `10.0.240.0` – `10.0.249.255` cho nền tảng. Xem thêm tại [Platform Service Subnet](#platform-service-subnet).
+
+#### **Kích hoạt Platform Service Subnet cho VPC đã có** <a href="#kich-hoat-platform-service-subnet" id="kich-hoat-platform-service-subnet"></a>
+
+Với VPC có CIDR `/16` được tạo trước ngày 15/12/2026, bạn có thể tự kích hoạt Platform Service Subnet:
+
+1. Đi đến trang GreenNode console và trang quản lý VPC
+2. Tại VPC cần kích hoạt, chọn mục **Action**
+3. Chọn **Create Platform Service Subnet** và xác nhận
+
+Sau khi kích hoạt, VPC sẽ có thêm Platform Service Subnet `x.y.248.0/23` và dãy `x.y.240.0` – `x.y.249.255` được dành riêng cho nền tảng. Xem thêm tại [Platform Service Subnet](#platform-service-subnet).
 
 #### **Xem chi tiết VPC và thực hiện tạo/xóa subnet thuộc VPC** <a href="#virtualprivatecloud-vpc-xemchitietvpcvathuchientao-xoasubnetthuocvpc" id="virtualprivatecloud-vpc-xemchitietvpcvathuchientao-xoasubnetthuocvpc"></a>
 
