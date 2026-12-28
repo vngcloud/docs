@@ -1,12 +1,12 @@
 # Getting Started with Object storage
 
-If you have not used any GreenNode services (have not registered an account with GreenNode), you need to register an account with GreenNode Service [here](https://register.vngcloud.vn/signup) to access vStorage.
+If you have not used any GreenNode services (have not registered an account with GreenNode), you need to register an account with GreenNode Service [here](https://register.greennode.ai/signup) to access vStorage.
 
 Use this guide to get started with vStorage. You will learn how to create a project, connect 3rd party software to vStorage, and use 3rd party software to implement features in the project you just created. The steps include:
 
 * [Step 1: Create a project](step-1-create-a-project.md)
 * [Step 2: Create a bucket](step-2-create-a-bucket.md)
-* [Step 3: Upload/ Download objects](https://docs.vngcloud.vn/vng-cloud-document/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage/step-3-upload-download-objects)
-* [Step 4: Create a S3 key](https://docs.vngcloud.vn/vng-cloud-document/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage/buoc-2-khoi-tao-s3-key)
-* [Step 5: Integrate 3rd party softwares with vStorage](https://docs.vngcloud.vn/vng-cloud-document/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage/buoc-2-ket-noi-3rd-party-softwares-voi-vstorage)
-* [Step 6: Use 3rd party softwares to action on vStorage](https://docs.vngcloud.vn/vng-cloud-document/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage/buoc-3-su-dung-3rd-party-softwares-de-thuc-hien-cac-tinh-nang-tren-vstorage)
+* [Step 3: Upload/ Download objects](https://docs.greennode.ai/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage/step-3-upload-download-objects)
+* [Step 4: Create a S3 key](https://docs.greennode.ai/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage/buoc-2-khoi-tao-s3-key)
+* [Step 5: Integrate 3rd party softwares with vStorage](https://docs.greennode.ai/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage/buoc-2-ket-noi-3rd-party-softwares-voi-vstorage)
+* [Step 6: Use 3rd party softwares to action on vStorage](https://docs.greennode.ai/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage/buoc-3-su-dung-3rd-party-softwares-de-thuc-hien-cac-tinh-nang-tren-vstorage)

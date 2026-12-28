@@ -19,7 +19,7 @@ Sau khi bạn đã tạo directory và tải lên object vào container hay tả
 * **Lớp lưu trữ**: lớp lưu trữ trên container chứa object/ directory.
 * **Sửa đổi lần cuối**: thời gian sửa đổi lần gần với hiện tại nhất của object/ directory.
 
-4\. Bạn có thể chọn vào ![](https://docs.vngcloud.vn/download/thumbnails/59805571/image2023-7-13\_12-22-47.png?version=1\&modificationDate=1689225769000\&api=v2) tại object/ directory mà bạn muốn xem chi tiết. Khi bạn chọn:
+4\. Bạn có thể chọn vào ![](https://docs.greennode.ai/download/thumbnails/59805571/image2023-7-13\_12-22-47.png?version=1\&modificationDate=1689225769000\&api=v2) tại object/ directory mà bạn muốn xem chi tiết. Khi bạn chọn:
 
 * **Object**: màn hình hiển thị thông tin chi tiết của object được chọn bao gồm: **Tên**, **Kích thước,** **Content** **type**, **Sửa đổi lần cuối**, **Đường dẫn**, **Thông tin Checksum**, **Thông tin Phiên bản**.
 * **Directory**: màn hình hiển thị thông tin chi tiết của object được chọn bao gồm: **Tên**, **Content type**, **Đường dẫn**, **Thông tin Phiên bản.**

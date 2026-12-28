@@ -15,4 +15,4 @@ To create an IAM User Account for accessing vStorage resources, please follow th
 7\. Select **Copy** to copy the password. You must collect this information to access vStorage using the IAM User Account.\
 8\. Choose **Create User Account.**
 
-After completing the above 8 steps, an IAM User Account has been created. However, the newly created IAM User Account doesn't have policies yet, so all access attempts will be denied. Therefore, you need to proceed to create policies as instructed in the [Create Policies for IAM User Account](https://docs.vngcloud.vn/display/VSEN/Create+Policies+for+IAM+User+Account) guide.
+After completing the above 8 steps, an IAM User Account has been created. However, the newly created IAM User Account doesn't have policies yet, so all access attempts will be denied. Therefore, you need to proceed to create policies as instructed in the [Create Policies for IAM User Account](https://docs.greennode.ai/display/VSEN/Create+Policies+for+IAM+User+Account) guide.

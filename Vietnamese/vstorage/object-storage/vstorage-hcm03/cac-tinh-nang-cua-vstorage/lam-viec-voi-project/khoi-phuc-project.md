@@ -10,7 +10,7 @@ Bạn vừa thực hiện xóa một project hoặc một project hết hạn l�
 
 2\. Chọn menu **Thùng rác.**
 
-3\. Chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648502/image2023-2-2\_16-30-26.png?version=1\&modificationDate=1675330228000\&api=v2) trên **project** muốn thực hiện khôi phục.
+3\. Chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648502/image2023-2-2\_16-30-26.png?version=1\&modificationDate=1675330228000\&api=v2) trên **project** muốn thực hiện khôi phục.
 
 4\. Chọn **chu kỳ** lưu trữ mong muốn khôi phục. Chúng tôi cung cấp các chu kỳ lưu trữ bao gồm: 1 tháng, 3 tháng, 6 tháng, 12 tháng, 24 tháng, 36 tháng. Khi bạn thực hiện chọn chu kỳ khôi phục, hệ thống sẽ tự động tính toán thời gian có hiệu lực của chu kỳ lưu trữ mới và tổng số tiền bạn cần chi trả cho việc gia hạn **project**.
 

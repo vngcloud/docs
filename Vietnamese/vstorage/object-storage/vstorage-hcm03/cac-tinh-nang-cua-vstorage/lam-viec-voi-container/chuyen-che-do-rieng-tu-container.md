@@ -12,7 +12,7 @@ vStorage hỗ trợ chế độ riêng tư (Private container) mặc định cho
 
 2\. Chọn **project** và chọn **container** bạn muốn chuyển chế độ riêng tư.
 
-3\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648509/image2023-3-6\_10-24-4.png?version=1\&modificationDate=1678073045000\&api=v2)hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648509/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1675653984000\&api=v2)tại **container** bạn muốn thực hiện sử dụng tính năng chuyển chế độ riêng tư và chọn![](https://docs.vngcloud.vn/download/thumbnails/49648509/image2023-3-6\_10-24-29.png?version=1\&modificationDate=1678073070000\&api=v2)**.**
+3\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648509/image2023-3-6\_10-24-4.png?version=1\&modificationDate=1678073045000\&api=v2)hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648509/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1675653984000\&api=v2)tại **container** bạn muốn thực hiện sử dụng tính năng chuyển chế độ riêng tư và chọn![](https://docs.greennode.ai/download/thumbnails/49648509/image2023-3-6\_10-24-29.png?version=1\&modificationDate=1678073070000\&api=v2)**.**
 
 4\. Màn hình **Chuyển chế độ riêng tư** được hiển thị. Chọn **Chuyển chế độ riêng tư.**
 

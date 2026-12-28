@@ -16,7 +16,7 @@ The Create New Project screen appears.
 
 4\. In **Project Name**, enter a name that adheres to our guidelines for your project.
 
-Once a project is created, you cannot change its name. For more information on naming projects, see [Project naming rules](https://docs.vngcloud.vn/display/VSEN/Project+naming+rules).
+Once a project is created, you cannot change its name. For more information on naming projects, see [Project naming rules](https://docs.greennode.ai/display/VSEN/Project+naming+rules).
 
 5\. Choose **Project type** based on your storage needs.
 
@@ -44,4 +44,4 @@ Use vStorage API
 
 In addition to the traditional management interface portal, we also provide APIs that allow you to integrate vStorage with your user-facing applications and tools for data storage.
 
-To create a new project through the vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).&#x20;
+To create a new project through the vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).&#x20;

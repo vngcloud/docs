@@ -23,7 +23,7 @@ Sau khi một backup project được khởi tạo lần đầu tiên, lúc này
 
 Sau khi bạn hoàn thành 5 bước được mô tả bên trên, backup project của bạn đã được tăng giảm hạn mức.
 
-Chúng tôi chỉ miễn phí cho bạn dung lượng lưu trữ 50GB ở lớp lưu trữ Gold class trong chu kỳ lưu trữ 1 tháng. Nếu bạn thực hiện tăng dung lượng quá 50 GB thì chi phí sẽ được tính bao gồm dung lượng lưu trữ ngoài 50GB này. Quy trình và phương thức tính giá tương tự như khi tăng giảm hạn mức project thông thường. Chi tiết tham khảo thêm tại [Cách tính phí](https://docs.vngcloud.vn/pages/viewpage.action?pageId=49648482).
+Chúng tôi chỉ miễn phí cho bạn dung lượng lưu trữ 50GB ở lớp lưu trữ Gold class trong chu kỳ lưu trữ 1 tháng. Nếu bạn thực hiện tăng dung lượng quá 50 GB thì chi phí sẽ được tính bao gồm dung lượng lưu trữ ngoài 50GB này. Quy trình và phương thức tính giá tương tự như khi tăng giảm hạn mức project thông thường. Chi tiết tham khảo thêm tại [Cách tính phí](https://docs.greennode.ai/pages/viewpage.action?pageId=49648482).
 
 </details>
 
@@ -41,7 +41,7 @@ Sau khi một backup project được khởi tạo lần đầu tiên, lúc này
 
 Sau khi bạn hoàn thành 5 bước được mô tả bên trên, backup roject của bạn đã được gia hạn.
 
-Chúng tôi chỉ miễn phí cho bạn dung lượng lưu trữ 50GB ở lớp lưu trữ Gold class trong chu kỳ lưu trữ 1 tháng. Nếu bạn thực hiện gia hạn thì chi phí sẽ được tính từ ngày kết thúc chu kỳ lưu trữ miễn phí tới ngày hết hạn theo chu kỳ mới mà bạn gia hạn. Quy trình và phương thức tính giá tương tự như khi gia hạn project thông thường. Chi tiết tham khảo thêm tại [Cách tính phí](https://docs.vngcloud.vn/pages/viewpage.action?pageId=49648482).
+Chúng tôi chỉ miễn phí cho bạn dung lượng lưu trữ 50GB ở lớp lưu trữ Gold class trong chu kỳ lưu trữ 1 tháng. Nếu bạn thực hiện gia hạn thì chi phí sẽ được tính từ ngày kết thúc chu kỳ lưu trữ miễn phí tới ngày hết hạn theo chu kỳ mới mà bạn gia hạn. Quy trình và phương thức tính giá tương tự như khi gia hạn project thông thường. Chi tiết tham khảo thêm tại [Cách tính phí](https://docs.greennode.ai/pages/viewpage.action?pageId=49648482).
 
 <br>
 
@@ -58,7 +58,7 @@ Lúc này **backup project** bị xóa sẽ nằm trong **Thùng rác**, bạn c
 * **Xóa** **hoàn toàn** backup project khỏi vStorage bằng cách chọn **Xóa**.
 * **Khôi phục** lại backup project sử dụng theo hướng dẫn ngay bên dưới.
 
-Đối với khách hàng trả trước, nếu bạn đã phát sinh chi phí cho việc gia hạn hay tăng hạn mức backup project này thì khi bạn thực hiện xóa backup project còn thời hạn sử dụng, chúng tôi sẽ thực hiện bồi hoàn lại cho bạn số tiền thực tế mà bạn chưa sử dụng tương ứng trong chu kỳ lưu trữ còn lại. Chi tiết cách vStorage tính phí bồi hoàn và khôi phục project, hãy xem [Cách tính phí](https://docs.vngcloud.vn/pages/viewpage.action?pageId=49648482).
+Đối với khách hàng trả trước, nếu bạn đã phát sinh chi phí cho việc gia hạn hay tăng hạn mức backup project này thì khi bạn thực hiện xóa backup project còn thời hạn sử dụng, chúng tôi sẽ thực hiện bồi hoàn lại cho bạn số tiền thực tế mà bạn chưa sử dụng tương ứng trong chu kỳ lưu trữ còn lại. Chi tiết cách vStorage tính phí bồi hoàn và khôi phục project, hãy xem [Cách tính phí](https://docs.greennode.ai/pages/viewpage.action?pageId=49648482).
 
 Do hành động xóa project tiềm ẩn nhiều rủi ro nên chúng tôi khuyến cáo bạn hãy xem xét cẩn thận cũng như tạo một phiên bản dự phòng của project trước khi thực hiện xóa.
 

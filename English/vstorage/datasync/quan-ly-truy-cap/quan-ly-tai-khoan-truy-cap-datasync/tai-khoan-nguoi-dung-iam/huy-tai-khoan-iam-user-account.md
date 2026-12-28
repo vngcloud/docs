@@ -7,4 +7,4 @@ To delete a previously created IAM User Account, follow the guide below:
 3. From the list of existing IAM User Accounts, select one or more accounts you want to delete.
 4. Select **Delete**.
 
-From the moment an IAM User Account is successfully deleted, you can no longer use it to access DataSync. Be careful when deleting an IAM User Account, because you cannot recover a deleted account. For details, refer [here](https://docs.vngcloud.vn/pages/viewpage.action?pageId=59805240).
+From the moment an IAM User Account is successfully deleted, you can no longer use it to access DataSync. Be careful when deleting an IAM User Account, because you cannot recover a deleted account. For details, refer [here](https://docs.greennode.ai/pages/viewpage.action?pageId=59805240).

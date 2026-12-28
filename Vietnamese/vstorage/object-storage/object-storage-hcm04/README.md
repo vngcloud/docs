@@ -6,7 +6,7 @@ GreenNode giới thiệu tới bạn **Region HCM04** mới cho dịch vụ vSto
 * **Bảo mật nâng cao**: Region HCM04 cung cấp các cơ chế mã hóa như SSE-S3, SSE-C đảm bảo an toàn tuyệt đối cho dữ liệu của khách hàng.
 * **Gói cước mới - Instant Archive:** Đặc biệt, tại region HCM04, chúng tôi giới thiệu gói cước mới Instant Archive với chi phí thấp hơn, giúp khách hàng tiết kiệm chi phí lưu trữ dữ liệu dài hạn mà không phát sinh chi phí ẩn và vẫn đáp ứng đầy đủ tiêu chí cho việc lưu trữ backup.
 
-Bắt đầu với vStorage tại Region HCM04 theo hướng dẫn tại [đây](https://docs.vngcloud.vn/vng-cloud-document/v/vn/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage).
+Bắt đầu với vStorage tại Region HCM04 theo hướng dẫn tại [đây](https://docs.greennode.ai/vn/vstorage/object-storage/object-storage-hcm04/bat-dau-voi-object-storage).
 
 ***
 
@@ -32,13 +32,13 @@ Các bảng sau đây liệt kê các giá trị tối đa cho tài nguyên lưu
 
 ### Request per limit
 
-* Per IP
+* Per IP: số request đồng thời (concurrent, tương tự CCU), không phải số request mỗi giây
 
-<table data-full-width="true"><thead><tr><th width="167">Storage Class</th><th width="229">Put + Delete request</th><th>Get request</th></tr></thead><tbody><tr><td>Gold</td><td>200 request/s/IP</td><td>500 request/s/IP</td></tr><tr><td>Instant Archive</td><td>200 request/s/IP</td><td>500 request/s/IP</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th width="167">Storage Class</th><th width="229">Put + Delete request</th><th>Get request</th></tr></thead><tbody><tr><td>Gold</td><td>200 concurrent/IP</td><td>500 concurrent/IP</td></tr><tr><td>Instant Archive</td><td>200 concurrent/IP</td><td>500 concurrent/IP</td></tr></tbody></table>
 
-* Per path
+* Per bucket
 
-<table data-full-width="true"><thead><tr><th width="171">Storage Class</th><th width="199.727294921875">Request all types</th><th width="229">Put request</th><th>Get request</th><th>Delete request</th></tr></thead><tbody><tr><td>Gold</td><td>4000 request/s/path</td><td>1500 request/s/path</td><td>2500 request/s/path</td><td>1000 request/s/path</td></tr><tr><td>Instant Archive</td><td>2000 request/s/path</td><td>800 request/s/path</td><td>1500 request/s/path</td><td>400 request/s/path</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th width="171">Storage Class</th><th width="199.727294921875">Request all types</th><th width="229">Put request</th><th>Get request</th><th>Delete request</th></tr></thead><tbody><tr><td>Gold</td><td>4000 request/s/bucket</td><td>1500 request/s/bucket</td><td>2500 request/s/bucket</td><td>1000 request/s/bucket</td></tr><tr><td>Instant Archive</td><td>2000 request/s/bucket</td><td>800 request/s/bucket</td><td>1500 request/s/bucket</td><td>400 request/s/bucket</td></tr></tbody></table>
 
 ### Các hạn mức khác
 

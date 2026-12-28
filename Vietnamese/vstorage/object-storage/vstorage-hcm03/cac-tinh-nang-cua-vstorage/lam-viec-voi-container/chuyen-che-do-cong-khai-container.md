@@ -12,7 +12,7 @@ Trước khi có thể thực hiện chuyển chế độ công khai container, 
 
 2\. Chọn **project** và chọn **container** bạn muốn chuyển chế độ công khai.
 
-3\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648685/image2023-3-6\_10-20-30.png?version=1\&modificationDate=1678072831000\&api=v2)hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648685/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1675653656000\&api=v2)tại **container** bạn muốn thực hiện sử dụng tính năng chuyển chế độ công khai và chọn![](https://docs.vngcloud.vn/download/thumbnails/49648685/image2023-3-6\_10-21-8.png?version=1\&modificationDate=1678072869000\&api=v2)**.**
+3\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648685/image2023-3-6\_10-20-30.png?version=1\&modificationDate=1678072831000\&api=v2)hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648685/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1675653656000\&api=v2)tại **container** bạn muốn thực hiện sử dụng tính năng chuyển chế độ công khai và chọn![](https://docs.greennode.ai/download/thumbnails/49648685/image2023-3-6\_10-21-8.png?version=1\&modificationDate=1678072869000\&api=v2)**.**
 
 4\. Màn hình **Chuyển chế độ công khai** được hiển thị. Chọn **Chuyển chế độ công khai.**
 

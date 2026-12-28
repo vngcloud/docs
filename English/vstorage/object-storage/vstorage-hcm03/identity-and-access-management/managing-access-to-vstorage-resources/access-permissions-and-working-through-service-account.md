@@ -2,8 +2,8 @@
 
 To access your resources on the vStorage storage service, you can use various channels such as vStorage Portal, vStorage API, Swift Rest API, S3 Rest API, and 3rd party softwares. For the vStorage API, Swift Rest API, S3 Rest API, or 3rd party softwares, you will use a Service Account to access. If you don't have a Service Account, please refer to Service Account.
 
-* To use the Service Account to access vStorage resources through vStorage API, S3 Rest API, Swift Rest API, see details in [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
-* To use the Service Account to access vStorage resources through 3rd party softwares, see details in [3rd Party Softwares](https://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+* To use the Service Account to access vStorage resources through vStorage API, S3 Rest API, Swift Rest API, see details in [API developers](https://docs.greennode.ai/display/VSEN/API+developers).
+* To use the Service Account to access vStorage resources through 3rd party softwares, see details in [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).
 
 #### Below is an example illustrating the use of a Service Account to access vStorage resources through the S3cmd tool: <a href="#accesspermissionsandworkingthroughserviceaccount-belowisanexampleillustratingtheuseofaserviceaccount" id="accesspermissionsandworkingthroughserviceaccount-belowisanexampleillustratingtheuseofaserviceaccount"></a>
 
@@ -35,4 +35,4 @@ To access your resources on the vStorage storage service, you can use various ch
 7. In **Command Prompt**, **navigate** to the **s3cmd** folder you just **extracted**. The syntax for navigating to the folder is as follows: cd \<path to the s3cmd folder>
 8. Now, you can use commands to retrieve a **list of containers**, **upload objects**, as well as perform other operations as specified in 3rd party softwares.
 
-For more information on how to integrate and use other tools, please refer to [3rd Party Softwares](https://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+For more information on how to integrate and use other tools, please refer to [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).

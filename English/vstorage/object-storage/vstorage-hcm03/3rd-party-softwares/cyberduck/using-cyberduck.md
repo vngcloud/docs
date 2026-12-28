@@ -9,7 +9,7 @@
 
 ![](https://contabo.com/blog/wp-content/uploads/2022/12/image-7.png)
 
-![](https://docs.vngcloud.vn/download/attachments/69468442/image2023-7-14_14-15-57.png?version=1\&modificationDate=1703485380000\&api=v2)
+![](https://docs.greennode.ai/download/attachments/69468442/image2023-7-14_14-15-57.png?version=1\&modificationDate=1703485380000\&api=v2)
 
 **Upload an object into a container**
 

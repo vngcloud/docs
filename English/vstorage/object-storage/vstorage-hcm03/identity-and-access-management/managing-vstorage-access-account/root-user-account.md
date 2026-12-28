@@ -8,17 +8,17 @@ The Root User Account is the account that users initiate on their first day of a
 
 #### Create a Root User Account <a href="#rootuseraccount-createarootuseraccount" id="rootuseraccount-createarootuseraccount"></a>
 
-To initialize the Root User Account, please register an account at the registration page: [https://register.vngcloud.vn/signup](https://register.vngcloud.vn/signup]\(https://register.vngcloud.vn/signup\)).
+To initialize the Root User Account, please register an account at the registration page: [https://register.greennode.ai/signup](https://register.greennode.ai/signup]\(https://register.greennode.ai/signup\)).
 
 After initializing the Root User Account, gather the following information to access and work with resources using the Root User Account:
 
 * The email address used to create the Root User Account.
 * The password for the Root User Account.
 
-To log in using vStorage with the Root User Account, please refer to the [Access Permissions and Working Through Root User Account](https://docs.vngcloud.vn/display/VSEN/Access+Permissions+and+Working+Through+Root+User+Account).
+To log in using vStorage with the Root User Account, please refer to the [Access Permissions and Working Through Root User Account](https://docs.greennode.ai/display/VSEN/Access+Permissions+and+Working+Through+Root+User+Account).
 
 ***
 
 #### Terminate the Root User Account <a href="#rootuseraccount-terminatetherootuseraccount" id="rootuseraccount-terminatetherootuseraccount"></a>
 
-To terminate the Root account, you need to contact us by creating a ticket requesting account termination. For details, refer to the [Hướng dẫn hủy tài khoản](https://docs.vngcloud.vn/pages/viewpage.action?pageId=22938103).
+To terminate the Root account, you need to contact us by creating a ticket requesting account termination. For details, refer to the [Hướng dẫn hủy tài khoản](https://docs.greennode.ai/pages/viewpage.action?pageId=22938103).

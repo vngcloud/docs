@@ -1,6 +1,6 @@
 # Create an IAM User Account
 
-To create an IAM user account, first refer to the step-by-step guide [here](https://docs.vngcloud.vn/pages/viewpage.action?pageId=59805240). Below is our detailed guide to help you create an IAM user account for accessing DataSync resources:
+To create an IAM user account, first refer to the step-by-step guide [here](https://docs.greennode.ai/pages/viewpage.action?pageId=59805240). Below is our detailed guide to help you create an IAM user account for accessing DataSync resources:
 
 1. Log in to [https://iam.console.greennode.ai/](https://iam.console.greennode.ai/) with your Root User Account.
 2. Select **User Account**.

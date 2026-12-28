@@ -27,7 +27,7 @@ At this point, your files are being uploaded, and their status is Uploading. Whe
 
 During the upload process, you cannot perform other actions on the container. Once the object upload is complete, you can continue to use other features as usual.
 
-All data you upload belongs to you, and GreenNode cannot interfere with or recover data deleted or overwritten by user errors. To prevent accidents related to overwriting or accidental deletion, it is recommended to back up container versions using the versioning feature. For details on the versioning feature, refer to Using the [Versioning container](https://docs.vngcloud.vn/display/VSEN/Versioning+container).
+All data you upload belongs to you, and GreenNode cannot interfere with or recover data deleted or overwritten by user errors. To prevent accidents related to overwriting or accidental deletion, it is recommended to back up container versions using the versioning feature. For details on the versioning feature, refer to Using the [Versioning container](https://docs.greennode.ai/display/VSEN/Versioning+container).
 
 ***
 
@@ -35,7 +35,7 @@ All data you upload belongs to you, and GreenNode cannot interfere with or recov
 
 In addition to the traditional management interface, we also provide an API that allows you to integrate with your user-facing applications and tools with vStorage for data storage.
 
-To upload an object to a container via the vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
+To upload an object to a container via the vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).
 
 ***
 
@@ -43,4 +43,4 @@ To upload an object to a container via the vStorage API, please refer to the [AP
 
 vStorage is also compatible with user-facing tools using the S3 protocol. You can easily use familiar tools such as Rclone, s3cmd, Cyberduck, and more. Check out the \[3rd party software]\(link\_to\_3rd\_party\_software) section to learn how to integrate and use these tools.
 
-To upload an object to a container via 3rd party software, please refer to the [3rd Party Softwares](https://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+To upload an object to a container via 3rd party software, please refer to the [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).

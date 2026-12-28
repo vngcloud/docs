@@ -15,7 +15,7 @@ To share an object within a container, you can follow the steps below:
 
 1. Log in to [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
 2. Select the **project** and **container**, then choose one or more **objects** you want to share.
-3. Choose ![](http://docs.vngcloud.vn/download/thumbnails/67994213/image2023-3-6_10-50-12.png?version=1\&modificationDate=1701065525000\&api=v2) or select the icon ![](http://docs.vngcloud.vn/download/thumbnails/67994213/image2023-2-6_10-20-54.png?version=1\&modificationDate=1701065525000\&api=v2) at the object you want to share and select ![](http://docs.vngcloud.vn/download/thumbnails/67994213/image2023-11-27_13-17-4.png?version=1\&modificationDate=1701065827000\&api=v2).
+3. Choose ![](https://docs.greennode.ai/download/thumbnails/67994213/image2023-3-6_10-50-12.png?version=1\&modificationDate=1701065525000\&api=v2) or select the icon ![](https://docs.greennode.ai/download/thumbnails/67994213/image2023-2-6_10-20-54.png?version=1\&modificationDate=1701065525000\&api=v2) at the object you want to share and select ![](https://docs.greennode.ai/download/thumbnails/67994213/image2023-11-27_13-17-4.png?version=1\&modificationDate=1701065827000\&api=v2).
 4. Choose the **Protocol** as:
 5. **OpenStack Swift** if you want to create a **Temporary URL**.
 6. **S3** if you want to create a **Presigned URL**.
@@ -31,7 +31,7 @@ To share an object within a container, you can follow the steps below:
 
 8\. Choose **Generate**.
 
-9\. Choose ![](http://docs.vngcloud.vn/download/thumbnails/67994213/image2023-3-6_10-51-24.png?version=1\&modificationDate=1701065525000\&api=v2) to copy each URL for each object. We generate a separate URL for each object.
+9\. Choose ![](https://docs.greennode.ai/download/thumbnails/67994213/image2023-3-6_10-51-24.png?version=1\&modificationDate=1701065525000\&api=v2) to copy each URL for each object. We generate a separate URL for each object.
 
 If you share an object through Temporary URL or Presigned URL in View mode, you will receive a URL. Copy this URL and paste it into any browser you are using. When you paste the URL and open it:
 
@@ -39,7 +39,7 @@ If you share an object through Temporary URL or Presigned URL in View mode, you 
 * If your browser does not support directly opening this type of object, we automatically switch the object sharing mechanism to Download, and the system will automatically download this object to your personal device.
 * For details on which browsers support directly opening this type of object, refer to: [![](https://fileinfo.com/svg/favicon.svg)FileInfo.com - The File Format Database](https://fileinfo.com/) .
 
-To share the entire object in a container, instead of creating multiple URLs for each object, you can share the entire container using the Turn container public feature. For details, see [Make container public](http://docs.vngcloud.vn/display/VSEN/Make+container+public).
+To share the entire object in a container, instead of creating multiple URLs for each object, you can share the entire container using the Turn container public feature. For details, see [Make container public](https://docs.greennode.ai/display/VSEN/Make+container+public).
 {% endtab %}
 
 {% tab title="Using vStorage API" %}
@@ -92,7 +92,7 @@ Response:
 {% tab title="Using 3rd party softwares" %}
 vStorage is also compatible with tools using the S3 protocol on your end. You can easily use familiar tools such as Rclone, s3cmd, Cyberduck, etc.
 
-To obtain Temporary URL or Presigned URL for sharing objects through 3rd party software, please refer to the [3rd Party Softwares](http://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+To obtain Temporary URL or Presigned URL for sharing objects through 3rd party software, please refer to the [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).
 {% endtab %}
 {% endtabs %}
 

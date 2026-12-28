@@ -233,7 +233,7 @@ Tương tự ta có thể tạo đường dẫn tạm để cho user upload bằ
 
 **Thiết lập ACLs cho một container**
 
-Để thiết lập ACLs cho một container, chúng tôi khuyến nghị bạn nên thực hiện tính năng này thông qua vStorage portal. Để thiết lập ACLs cho container qua vStorage portal, vui lòng tham khảo ở [đây](https://docs.vngcloud.vn/pages/viewpage.action?pageId=59803945). Tuy nhiên, bạn có thể sử dụng công cụ người dùng SwiftClient để thiết lập ACLs cho một container sử dụng lệnh sau của SwiftClient:
+Để thiết lập ACLs cho một container, chúng tôi khuyến nghị bạn nên thực hiện tính năng này thông qua vStorage portal. Để thiết lập ACLs cho container qua vStorage portal, vui lòng tham khảo ở [đây](https://docs.greennode.ai/pages/viewpage.action?pageId=59803945). Tuy nhiên, bạn có thể sử dụng công cụ người dùng SwiftClient để thiết lập ACLs cho một container sử dụng lệnh sau của SwiftClient:
 
 > swift post \<container> -H “\<X-Container-Write| X-Container-Read>:\<value>”
 

@@ -14,7 +14,7 @@ To share CORS container resources, you can follow the instructions below:
 
 2\. Select the **project** and choose the **container** you want to share CORS resources.
 
-3\. Click on ![](https://docs.vngcloud.vn/download/thumbnails/67994125/image2023-3-6\_10-29-22.png?version=1\&modificationDate=1700792972000\&api=v2)or select the icon ![](https://docs.vngcloud.vn/download/thumbnails/67994125/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1700792972000\&api=v2) at the **container** where you want to use the CORS resource sharing feature and click ![](https://docs.vngcloud.vn/download/thumbnails/67994125/image2023-11-24\_9-34-46.png?version=1\&modificationDate=1700793287000\&api=v2).
+3\. Click on ![](https://docs.greennode.ai/download/thumbnails/67994125/image2023-3-6\_10-29-22.png?version=1\&modificationDate=1700792972000\&api=v2)or select the icon ![](https://docs.greennode.ai/download/thumbnails/67994125/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1700792972000\&api=v2) at the **container** where you want to use the CORS resource sharing feature and click ![](https://docs.greennode.ai/download/thumbnails/67994125/image2023-11-24\_9-34-46.png?version=1\&modificationDate=1700793287000\&api=v2).
 
 4\. The **Set CORS Screen** appears. Choose the **Header** and corresponding **Value** for that Header. Click **Update**.
 
@@ -26,4 +26,4 @@ CORS allows configuration based on a specific domain, for example, [https://abc.
 
 In addition to the traditional management interface portal, we also provide APIs that allows you to integrate vStorage with your user-facing applications and tools using for data storage.
 
-To set ACLS via the vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
+To set ACLS via the vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).

@@ -4,13 +4,13 @@ After you created the desired S3 keys and Swift users and set up **Restriction b
 
 1. Log in to [https://iam.console.greennode.ai/](https://iam.console.greennode.ai/]\(https://iam.console.greennode.ai/\)) using your Root User Account.
 2. Navigate to the vStorage credentials menu.
-   1. For S3 keys: Select the S3 tab and ensure the toggle is switched on ![](https://docs.vngcloud.vn/download/thumbnails/69468389/image2023-6-30\_9-44-16.png?version=1\&modificationDate=1703473020000\&api=v2) to successfully enable IAM control.
+   1. For S3 keys: Select the S3 tab and ensure the toggle is switched on ![](https://docs.greennode.ai/download/thumbnails/69468389/image2023-6-30\_9-44-16.png?version=1\&modificationDate=1703473020000\&api=v2) to successfully enable IAM control.
 3.
-   1. For Swift users: Select the Swift tab and ensure the toggle is switched on ![](https://docs.vngcloud.vn/download/thumbnails/69468389/image2023-6-30\_9-44-16.png?version=1\&modificationDate=1703473020000\&api=v2) to successfully enable IAM control.
+   1. For Swift users: Select the Swift tab and ensure the toggle is switched on ![](https://docs.greennode.ai/download/thumbnails/69468389/image2023-6-30\_9-44-16.png?version=1\&modificationDate=1703473020000\&api=v2) to successfully enable IAM control.
 4. Go to the **Service Account** section.
 5. Choose the specific **Service Account** where you want to link S3 keys and Swift users.
 6. Select **Security credential**.
 7. Under **vStorage credential**, click **Attach**.
 8. Choose the **S3** **keys** and **Swift users** you want to link to the selected Service Account. The vIAM system supports linking multiple S3 keys and Swift users to one Service Account. However, each S3 key or Swift user can only be linked to one Service Account.
 
-After completing these steps, you can now use the Service Account to access vStorage resources. For more information, please refer to [Access Permissions and Working Through Service Account](https://docs.vngcloud.vn/display/VSEN/Access+Permissions+and+Working+Through+Service+Account).
+After completing these steps, you can now use the Service Account to access vStorage resources. For more information, please refer to [Access Permissions and Working Through Service Account](https://docs.greennode.ai/display/VSEN/Access+Permissions+and+Working+Through+Service+Account).

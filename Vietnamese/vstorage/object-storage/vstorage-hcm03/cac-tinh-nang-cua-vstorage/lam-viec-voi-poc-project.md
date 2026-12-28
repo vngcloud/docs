@@ -40,7 +40,7 @@ Quota là kích thước gói lưu trữ tối đa bạn có thể tạo. Đối
 
 Sau khi bạn hoàn thành 10 bước được mô tả bên trên, project của bạn đã được tạo thông qua phương thức thanh toán là ví POC. **Project** này có tiền tố là **\[POC]. Mặc định project này sẽ có ngày bắt đầu là thời gian tạo project và ngày kết thúc là thời gian hết hạn sử dụng ví POC mà bạn được cung cấp.**
 
-Thời gian sử dụng tài nguyên POC mặc định trùng với thời gian kết thúc ví POC. Chúng tôi chỉ hỗ trợ bạn sử dụng ví POC để thanh toán tài nguyên POC. Đối với tài nguyên POC, cách tính giá sử dụng tài nguyên POC tương tự như tài nguyên thường. Chi tiết tham khảo thêm tại [Cách tính phí](https://docs.vngcloud.vn/pages/viewpage.action?pageId=49648482).
+Thời gian sử dụng tài nguyên POC mặc định trùng với thời gian kết thúc ví POC. Chúng tôi chỉ hỗ trợ bạn sử dụng ví POC để thanh toán tài nguyên POC. Đối với tài nguyên POC, cách tính giá sử dụng tài nguyên POC tương tự như tài nguyên thường. Chi tiết tham khảo thêm tại [Cách tính phí](https://docs.greennode.ai/pages/viewpage.action?pageId=49648482).
 
 </details>
 
@@ -52,7 +52,7 @@ Sau khi bạn khởi tạo một project sử dụng ví POC, lúc này bạn c�
 
 1\. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
 
-2\. Chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49649751/image2023-3-6\_10-6-56.png?version=1\&modificationDate=1678788462000\&api=v2)tại **project** bạn muốn thực hiện gia hạn. Chọn **Gia hạn**.
+2\. Chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49649751/image2023-3-6\_10-6-56.png?version=1\&modificationDate=1678788462000\&api=v2)tại **project** bạn muốn thực hiện gia hạn. Chọn **Gia hạn**.
 
 3\. **Bạn có thể gia hạn project sử dụng ví POC nếu bạn đã gia hạn thời gian sử dụng ví POC. Sau khi bạn gia hạn thời gian sử dụng ví POC thì thời gian bạn có thể gia hạn project là quãng thời gian từ ngày kết thúc hiện tại tới ngày hết hạn mới của ví POC**. Để tăng thời gian sử dụng ví POC, bạn hãy liên hệ với nhân viên Sale hoặc nhân viên hỗ trợ trực tiếp cho bạn hoặc mở một ticket support trên hệ thống của chúng tôi. Chọn **Gia hạn**.
 
@@ -87,7 +87,7 @@ DBạn có thể khôi phục project sau khi xóa theo hướng dẫn bên trê
 
 2\. Chọn menu **Thùng rác.**
 
-3\. Chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49649751/image2023-2-2\_16-30-26.png?version=1\&modificationDate=1678788702000\&api=v2) trên **project** muốn thực hiện khôi phục.
+3\. Chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49649751/image2023-2-2\_16-30-26.png?version=1\&modificationDate=1678788702000\&api=v2) trên **project** muốn thực hiện khôi phục.
 
 4\. **Bạn có thể gia hạn project sử dụng ví POC với khoảng thời gian gia hạn tính từ ngày thực hiện xóa project tới ngày kết thúc thời gian sử dụng ví POC.** Để tăng thời gian sử dụng ví POC, bạn hãy liên hệ với nhân viên Sale hoặc nhân viên hỗ trợ trực tiếp cho bạn hoặc mở một ticket support trên hệ thống của chúng tôi. Chọn **Khôi phục.**
 
@@ -107,7 +107,7 @@ Quy trình và phương thức tính giá tương tự như khi khôi phục pro
 
 1\. Đăng nhập vào [https://vstorage.console.greennode.ai](https://vstorage.console.greennode.ai/storage/list).
 
-2\. Chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49649751/image2023-3-6\_10-2-51.png?version=1\&modificationDate=1678788252000\&api=v2)tại **project** bạn muốn thực hiện dừng POC. Chọn **Dừng POC**.
+2\. Chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49649751/image2023-3-6\_10-2-51.png?version=1\&modificationDate=1678788252000\&api=v2)tại **project** bạn muốn thực hiện dừng POC. Chọn **Dừng POC**.
 
 3\. Chọn **Dừng POC**.&#x20;
 

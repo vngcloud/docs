@@ -10,7 +10,7 @@ Bạn cũng có thể sao chép object mà bạn đã tải lên qua các contai
 
 2\. Chọn **project, container** sau đó chọn các **object** bạn muốn thực hiện sao chép.
 
-3\. Chọn ![](https://docs.vngcloud.vn/download/thumbnails/49648526/image2023-3-6\_10-55-13.png?version=1\&modificationDate=1678074914000\&api=v2)hoặc chọn biểu tượng ![](https://docs.vngcloud.vn/download/thumbnails/49648526/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1678074922000\&api=v2)tại **object** bạn muốn thực hiện sao chép và chọn![](https://docs.vngcloud.vn/download/thumbnails/49648526/image2023-3-6\_10-55-35.png?version=1\&modificationDate=1678074936000\&api=v2)**.**
+3\. Chọn ![](https://docs.greennode.ai/download/thumbnails/49648526/image2023-3-6\_10-55-13.png?version=1\&modificationDate=1678074914000\&api=v2)hoặc chọn biểu tượng ![](https://docs.greennode.ai/download/thumbnails/49648526/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1678074922000\&api=v2)tại **object** bạn muốn thực hiện sao chép và chọn![](https://docs.greennode.ai/download/thumbnails/49648526/image2023-3-6\_10-55-35.png?version=1\&modificationDate=1678074936000\&api=v2)**.**
 
 4\. Chọn container và directory nếu có mà bạn muốn sao chép object tới. Chúng tôi cũng hỗ trợ bạn tạo directory mới nếu directory bạn muốn sao chép tới chưa tồn tại.&#x20;
 

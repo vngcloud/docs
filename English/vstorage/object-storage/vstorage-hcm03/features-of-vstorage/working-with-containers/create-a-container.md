@@ -12,7 +12,7 @@ Container is a data-holding object (Object) in vStorage that can be understood a
 
 4\. The **Create a container** screen is displayed. Enter the **Container Name**, making sure to adhere to our naming conventions for your container.
 
-Once the container is created, you cannot change its name. For more information on naming conventions, please refer to [Containers naming rule](https://docs.vngcloud.vn/display/VSEN/Containers+naming+rule).
+Once the container is created, you cannot change its name. For more information on naming conventions, please refer to [Containers naming rule](https://docs.greennode.ai/display/VSEN/Containers+naming+rule).
 
 5\. Select **Create**.
 
@@ -24,7 +24,7 @@ After successfully completing the above 5 steps, the container is created. Conti
 
 In addition to the traditional management interface portal, we also provide APIs that allows you to integrate vStorage with your user-facing applications and tools using for data storage.
 
-To create a new container through the vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
+To create a new container through the vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).
 
 ***
 
@@ -32,4 +32,4 @@ To create a new container through the vStorage API, please refer to the [API dev
 
 vStorage is also compatible with user-side tools using the S3 protocol. You can easily use familiar tools such as Rclone, s3cmd, Cyberduck, and more. Check out 3rd party softwares to learn how to integrate and use these tools.
 
-To create a new container via 3rd party software, please refer to the [3rd Party Softwares](https://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+To create a new container via 3rd party software, please refer to the [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).

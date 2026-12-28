@@ -13,7 +13,7 @@ To set up metadata for an object, you can follow the instructions below:
 
 2\. Choose the **project** and **container**, then select the **objects** for which you want to set up metadata.
 
-3\. Click ![](https://docs.vngcloud.vn/download/thumbnails/67994253/image2023-3-6\_11-0-2.png?version=1\&modificationDate=1701073582000\&api=v2)or select the icon ![](https://docs.vngcloud.vn/download/thumbnails/67994253/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1701073582000\&api=v2) at the object you want to set up metadata for and choose ![](https://docs.vngcloud.vn/download/thumbnails/67994253/image2023-3-6\_11-0-24.png?version=1\&modificationDate=1701073582000\&api=v2)**.**
+3\. Click ![](https://docs.greennode.ai/download/thumbnails/67994253/image2023-3-6\_11-0-2.png?version=1\&modificationDate=1701073582000\&api=v2)or select the icon ![](https://docs.greennode.ai/download/thumbnails/67994253/image2023-2-6\_10-20-54.png?version=1\&modificationDate=1701073582000\&api=v2) at the object you want to set up metadata for and choose ![](https://docs.greennode.ai/download/thumbnails/67994253/image2023-3-6\_11-0-24.png?version=1\&modificationDate=1701073582000\&api=v2)**.**
 
 The set up **Metadata** screen will appear.
 
@@ -28,7 +28,7 @@ After completing these 5 steps, metadata has been successfully set up for your o
 
 Currently, we support 8 types of default metadata keys, including: X-Robots-Tag, Cache-Control, X-Delete-At, Content-Disposition, Content-Encoding, Expires, Content-Language, Content-Type.
 
-We have a limit on the total number of characters for all metadata of an object (see the section [Objects naming rule](https://docs.vngcloud.vn/display/VSEN/Objects+naming+rule)), so we encourage you to carefully consider which metadata to set for an object and the total number of metadata that can be set for that object.
+We have a limit on the total number of characters for all metadata of an object (see the section [Objects naming rule](https://docs.greennode.ai/display/VSEN/Objects+naming+rule)), so we encourage you to carefully consider which metadata to set for an object and the total number of metadata that can be set for that object.
 
 ***
 
@@ -36,7 +36,7 @@ We have a limit on the total number of characters for all metadata of an object 
 
 In addition to the traditional management interface, we also provide an API that allows you to integrate with your user-facing applications and tools using vStorage for data storage.
 
-To set metadatas for objects through vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
+To set metadatas for objects through vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).
 
 ***
 
@@ -44,4 +44,4 @@ To set metadatas for objects through vStorage API, please refer to the [API deve
 
 vStorage is also compatible with user-side tools using the S3 protocol. You can easily use familiar tools such as Rclone, s3cmd, Cyberduck, and more.
 
-To set metadatas for objects through 3rd party software, please refer to the [3rd Party Softwares](https://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+To set metadatas for objects through 3rd party software, please refer to the [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).

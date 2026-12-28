@@ -4,7 +4,7 @@ To access your resources on the DataSync storage service, use the DataSync Porta
 
 Follow the steps below to log in to DataSync with an IAM user account:
 
-1. Go to the DataSync sign-in page: [https://signin.vngcloud.vn](https://signin.vngcloud.vn).
+1. Go to the DataSync sign-in page: [https://signin.greennode.ai](https://signin.greennode.ai).
 2. On the main sign-in page, select **LOG IN WITH IAM USER ACCOUNT**.
 3. Enter the **email** address of the Root user used when registering the GreenNode account.
 4. Enter the **username** and **password** of the IAM user account created in the vIAM system.

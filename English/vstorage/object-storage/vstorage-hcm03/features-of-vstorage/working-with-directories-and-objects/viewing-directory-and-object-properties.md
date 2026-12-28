@@ -17,7 +17,7 @@ To view the information of an object/directory, you can:
 * **Storage class**: Storage class on the container containing the object/directory.
 * **Last modified**: The most recent modification time of the object/directory.
 
-4\. You can click on the icon ![](https://docs.vngcloud.vn/download/thumbnails/67994200/image2023-7-13\_12-22-47.png?version=1\&modificationDate=1701054161000\&api=v2) at the object/directory you want to view in detail. When you select:
+4\. You can click on the icon ![](https://docs.greennode.ai/download/thumbnails/67994200/image2023-7-13\_12-22-47.png?version=1\&modificationDate=1701054161000\&api=v2) at the object/directory you want to view in detail. When you select:
 
 * **Object**: The screen displays detailed information for the selected object, including **Name, Size, Content type, Last modified, Path, Checksum information, Version information.**
 * **Directory**: The screen displays detailed information for the selected directory, including **Name, Content type, Path, Version information.**
@@ -26,7 +26,7 @@ To view the information of an object/directory, you can:
 
 In addition to the traditional management interface, we also provide an API that allows you to integrate with your user-facing applications and tools using vStorage for data storage.
 
-To view information about an object/directory through the vStorage API, please refer to the [API developers](https://docs.vngcloud.vn/display/VSEN/API+developers).
+To view information about an object/directory through the vStorage API, please refer to the [API developers](https://docs.greennode.ai/display/VSEN/API+developers).
 
 ***
 
@@ -34,4 +34,4 @@ To view information about an object/directory through the vStorage API, please r
 
 vStorage is also compatible with user-facing tools that use the S3 protocol. You can easily use familiar tools such as Rclone, s3cmd, Cyberduck, and more. Please refer to the 3rd party softwares documentation to learn how to integrate and use these tools.
 
-To view information about an object/directory through 3rd party software, please refer to the [3rd Party Softwares](https://docs.vngcloud.vn/display/VSEN/3rd+Party+Softwares).
+To view information about an object/directory through 3rd party software, please refer to the [3rd Party Softwares](https://docs.greennode.ai/display/VSEN/3rd+Party+Softwares).

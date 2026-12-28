@@ -11,12 +11,12 @@ The IP Range ACLs feature supports both the S3 and HTTP protocols.
 To set up IP Range ACLs for a container, you can follow the instructions below via the vStorage Portal:
 
 1\. Log in to https://vstorage.console.greennode.ai.\
-2\. Choose the **project** and then select ![](https://docs.vngcloud.vn/download/thumbnails/67994184/image2023-5-24\_9-5-19.png?version=1\&modificationDate=1701052880000\&api=v2)at the container which you want to set up IP Range ACLs.\
+2\. Choose the **project** and then select ![](https://docs.greennode.ai/download/thumbnails/67994184/image2023-5-24\_9-5-19.png?version=1\&modificationDate=1701052880000\&api=v2)at the container which you want to set up IP Range ACLs.\
 3\. In the IP Range ACLs section, choose **Set IP Range ACLs**. To find out the number of IP/ Subnet you can set up for a container, please refer to Resource Limits.\
 4\. By default, the selected container will have the access status set to **All IP/Subnets**. If you want to limit the number of IP addresses that can access your resources, choose **Specific IP/Subnets**.\
 5\. If you choose **Specific IP/Subnets**, enter the **IP address** or **Subnet** (CIDR) (e.g., 125.212.100.101 or 125.212.100.0/24) and then choose **Add**. For more details, refer to IP address and CIDR ([https://en.wikipedia.org/wiki/Classless\_Inter-Domain\_Routing](https://en.wikipedia.org/wiki/Classless\_Inter-Domain\_Routing))
 
-6\. The added **IP/Subnet** will be displayed in the list. If you want to remove this **IP/Subnet** from the list, choose ![](https://docs.vngcloud.vn/download/thumbnails/67994184/image2023-5-9\_13-17-46.png?version=1\&modificationDate=1701052880000\&api=v2)**.**\
+6\. The added **IP/Subnet** will be displayed in the list. If you want to remove this **IP/Subnet** from the list, choose ![](https://docs.greennode.ai/download/thumbnails/67994184/image2023-5-9\_13-17-46.png?version=1\&modificationDate=1701052880000\&api=v2)**.**\
 7\. Choose **Update**.
 
 After completing the 7 steps above, you have successfully set up IP Range ACLs for a container. If you use the Portal IP address or an IP within the IP/ Subnet list added to the container, you will have access to all resources of the container (including the container and the directories and objects within that container). **The container will inherit the IP range ACLs of the project to which it belongs.**
