@@ -44,6 +44,25 @@ The system reserves CIDR blocks for the following services:
   * HCM: up to three `/24` subnets across three zones.
   * HAN: up to two `/24` subnets across two zones.
 
+#### Platform Service Subnet <a href="#platform-service-subnet" id="platform-service-subnet"></a>
+
+Starting **December 15, 2026**, when you create a new VPC, GreenNode automatically adds a **Platform Service Subnet** at the end of the VPC's CIDR block. This subnet hosts network service resources managed by GreenNode, currently **VIP** and **Private Endpoint**. It will also be used for other network services, such as NAT and VPN, in the future.
+
+| Item                              | Value                                                          |
+| --------------------------------- | -------------------------------------------------------------- |
+| Applies to                        | New VPCs created on or after December 15, 2026, with a `/16` CIDR |
+| Platform Service Subnet           | `x.y.248.0/23`, for example `10.1.248.0/23` in VPC `10.1.0.0/16` |
+| Range reserved for the platform   | `x.y.240.0` – `x.y.249.255`, for example `10.1.240.0` – `10.1.249.255` |
+| Subnet quota                      | The Platform Service Subnet counts as 1 subnet toward your quota |
+
+{% hint style="info" %}
+Currently, this applies only to VPCs with a `/16` CIDR. VPCs created before December 15, 2026 are not affected.
+{% endhint %}
+
+{% hint style="warning" %}
+When you create a subnet in the VPC, you cannot use the range reserved for the platform (`x.y.240.0` – `x.y.249.255`). Choose a subnet CIDR outside this range.
+{% endhint %}
+
 ### Route table <a href="#virtualprivatecloud-vpc-routetable" id="virtualprivatecloud-vpc-routetable"></a>
 
 Your VPC has an implicit router with one main route table. All subnets in VPC is automatically routed to each others. You only use Route Table to control static routes where network traffic is directed as your needed.
@@ -58,6 +77,8 @@ Follow the steps in this section to create a VPC:
 
 1. Go to GreenNode console and navigate to VPC page
 2. Create VPC and define CIDR/16 block
+
+A new VPC automatically gets a Platform Service Subnet. For example, for VPC `10.0.0.0/16`, the system creates subnet `10.0.248.0/23` and reserves the range `10.0.240.0` – `10.0.249.255` for the platform. See [Platform Service Subnet](#platform-service-subnet).
 
 ### View VPC detail and create or delete Subnet for VPC <a href="#virtualprivatecloud-vpc-viewvpcdetailandcreateordeletesubnetforvpc" id="virtualprivatecloud-vpc-viewvpcdetailandcreateordeletesubnetforvpc"></a>
 
