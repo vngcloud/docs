@@ -24,6 +24,7 @@ For users in the **HCM Region**, if you need to enable IP Whitelisting for secur
 49.213.71.0/24
 49.213.83.0/24
 49.213.86.0/23
+49.213.88.0/24
 49.213.89.0/24
 61.28.224.0/20
 61.28.250.0/24
@@ -37,6 +38,7 @@ For users in the **HCM Region**, if you need to enable IP Whitelisting for secur
 122.201.15.0/24
 103.196.238.0/23
 103.245.254.0/23
+157.119.249.0/24
 210.245.38.93/32
 ```
 
@@ -47,6 +49,7 @@ For users in the **HAN Region**, if you need to enable IP Whitelisting for secur
 157.20.201.0/24
 157.20.200.96/27  
 157.20.200.128/25
+59.153.246.0/24
 ```
 
 ***
