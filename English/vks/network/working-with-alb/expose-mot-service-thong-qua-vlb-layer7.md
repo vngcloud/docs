@@ -268,7 +268,7 @@ You can get Load Balancer Public Endpoint information at the vLB interface. Spec
 
 For example, below I have successfully accessed the nginx app with the address: [http://180.93.181.129/](http://180.93.181.129/)
 
-<figure><img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FA0m2HnZCZDt45tSSBcU1%2Fimage.png?alt=media&#x26;token=8531eccd-bbe2-4ba3-a1f9-2e69e7258118" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FA0m2HnZCZDt45tSSBcU1%2Fimage.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 You can see more about ALB at [Working with Application Load Balancer (ALB](https://docs-vngcloud-vn.translate.goog/vng-cloud-document/v/vn/vks/network/lam-viec-voi-application-load-balancer-alb) ).
 

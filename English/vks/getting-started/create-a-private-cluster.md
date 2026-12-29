@@ -314,7 +314,7 @@ You can get Load Balancer Public Endpoint information at the vLB interface. Spec
 
 For example, below I have successfully accessed the nginx app with the address: [http://116.118.88.236/](http://116.118.88.236/)
 
-<figure><img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F8W2DNtIT9yNuMusAMIjC%2Fimage.png?alt=media&#x26;token=7168ca69-64b8-47bc-8bc2-684fc32f22bd" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F8W2DNtIT9yNuMusAMIjC%2Fimage.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **A few other notes:**
