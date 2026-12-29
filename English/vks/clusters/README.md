@@ -30,9 +30,11 @@ To initialize a Cluster, follow the steps below:
     * **Kubernetes Version:** The version of Kubernetes that will be used for your Cluster. We recommend that you choose the latest version, unless you need an older version.
     * **Description:** Enter the information you want to note for the Cluster to create a separate mark for easier management in the future.
   * Network Setting:
-    * **Network type, Encapsulation Mode** are selected by default by the system and you cannot change them, however you can re-enter **Calico CIDR** parameters (note that IP must be private and can be selected according to the following options ( 10.0.0.0 - 10.255.0.0 / 172.16.0.0 - 172.24.0.0 / 192.168.0.0)
+    * **Network type:** the network type for your Cluster. VKS provides 3 network types: Calico Overlay, Cilium Overlay, Cilium VPC Native Routing. The new VKS infrastructure supports only **Cilium Overlay** and **Cilium VPC Native Routing**.
+      * For Calico Overlay and Cilium Overlay, **Encapsulation Mode** is set by the system and cannot be changed. You can change the **CIDR**, the virtual network range used by pods (it must be a private range: 10.0.0.0 - 10.255.0.0 / 172.16.0.0 - 172.24.0.0 / 192.168.0.0).
+      * For Cilium VPC Native Routing, select the **Default Pod IP range** and **Node CIDR mask size**, see [Using CNI Cilium VPC Native Routing](../network/cni/using-cni-cilium-vpc-native-routing.md).
     * **VPC:** Select an existing VPC that meets K8S requirements to create your Cluster. Before choosing a VPC, we recommend that you familiarize yourself with all VPC requirements and considerations as well as Subnet requirements and considerations. You cannot change which VPC you want to use after creating the Cluster. If no VPC is listed, you need to create one first. For more information, see [**Create a VPC**](https://github.com/vngcloud/docs/blob/main/English/vserver/compute-hcm03-1a/network/virtual-private-cloud-vpc.md) **.**
-    * **Subnet:** By default, all available subnets in the VPC specified in the previous field will be randomly selected in the first order, you can choose another Subnet again, but only 1 can be selected.
+    * **Subnet:** By default, all available subnets in the VPC specified in the previous field will be randomly selected in the first order, you can choose another Subnet. A Single-AZ cluster uses only 1 subnet; a Multi-AZ cluster needs at least 2 subnets in 2 different AZs, see [Create a Multi-AZ Cluster](../getting-started/create-a-multi-az-cluster.md).
 * Default Node group Configuration:
   * Node Group Information:
     * **Node Group Name** : A memorable name for your Node Group.
@@ -68,7 +70,7 @@ To initialize a Cluster, follow the steps below:
 
 **Step 2: At the Overview** screen , select the **Kubernetes Cluster menu.**
 
-**Step 3:** In the successfully created **Cluster , select the icon and** select **Download Config File.**![](https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2Fdocs-admin.vngcloud.vn%2Fdownload%2Fthumbnails%2F71729305%2Fimage2024-4-16_16-41-12.png%3Fversion%3D1%26modificationDate%3D1713260474000%26api%3Dv2\&width=40\&dpr=4\&quality=100\&sign=95404067\&sv=1)
+**Step 3:** In the successfully created **Cluster**, select the 3-dot icon and select **Download Config File.**
 
 **Step 4:** The config file will be saved to your computer, now you can use Kubectl to manage your Cluster on your personal device.
 

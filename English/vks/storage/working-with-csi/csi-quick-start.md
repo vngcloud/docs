@@ -105,7 +105,7 @@ helm install vngcloud-blockstorage-csi-driver vks-helm-charts/vngcloud-blockstor
 kubectl get pods -n kube-system | grep vngcloud-ingress-controller
 ```
 
-For example, in the image below you have successfully installed vngcloud-controller-manager:
+The following result means you have successfully installed vngcloud-controller-manager:
 
 ```
 NAME                                           READY   STATUS    RESTARTS       AGE
@@ -249,9 +249,7 @@ spec:
 kubectl apply -f persistent-volume.yaml
 ```
 
-At this time, the vServer system will automatically create a Volume corresponding to the yaml file above, for example:
-
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252F2RVCZQAJhjhzc9qOqmbj%252Fimage.png%3Falt%3Dmedia%26token%3D224b485d-4329-4e9f-9985-d2497487b6b8&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=e1d45b44&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+At this time, the vServer system will automatically create a Volume corresponding to the yaml file above.
 
 ***
 
@@ -266,10 +264,6 @@ To be able to create Snapshots, you need to perform Activate Snapshot Service. Y
 **Step 1:** Visit [https://hcm-3.console.greennode.ai/vserver/block-store/snapshot/overview](https://hcm-3.console.greennode.ai/vserver/block-store/snapshot/overview)
 
 **Step 2:** Select **Activate Snapshot Service** .
-
-For example:
-
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252Fx41j2x2uwsgwWzbbwR7B%252Fimage.png%3Falt%3Dmedia%26token%3D305b5f52-1046-44c0-8e89-60bd841bdc9a&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=c3002c37&#x26;sv=1" alt=""><figcaption></figcaption></figure>
 
 #### **Install GreenNode Snapshot Controller**
 
@@ -294,7 +288,7 @@ helm install vngcloud-snapshot-controller vks-helm-charts/vngcloud-snapshot-cont
 kubectl get pods -n kube-system
 ```
 
-For example, in the image below you have successfully installed vngcloud-controller-manager:
+The following result means you have successfully installed vngcloud-controller-manager:
 
 ```
 NAME                                           READY   STATUS              RESTARTS       AGE

@@ -33,15 +33,11 @@ Sử dụng hướng dẫn bên dưới dể làm việc với Private Node grou
 
 **Bước 1:** Sau khi khởi tạo Pfsense từ vMarketPlace theo hướng dẫn bên trên, bạn có thể truy cập vào giao diện vServer tại [đây](https://hcm-3.console.greennode.ai/vserver/v-server/cloud-server) để kiểm tra server chạy Pfsense đã được khởi tạo xong chưa. <mark style="color:red;">**Tiếp theo, bạn mở rule Any trên Security Group cho server Pfsense vừa tạo. Việc mở rule Any trên Security Group sẽ cho phép tất cả lưu lượng truy cập đến server Pfsense.**</mark>
 
-<figure><img src="../../../../.gitbook/assets/pfsense_1.png" alt=""><figcaption></figcaption></figure>
-
 **Bước 2: Sau khi server chạy Pfsense được khởi tạo thành công**. Để vào GUI của Pfsense, bạn cần sử dụng địa chỉ IP của External Interface đăng nhập với Tên đăng nhập và mật khẩu mặc định là **admin/pfsense.**
 
 <figure><img src="../../../../.gitbook/assets/p1.png" alt=""><figcaption></figcaption></figure>
 
 * Để lấy thông tin IP này, bạn vào phần **Network Interface** của **Pfsense** để xem thông tin
-
-<figure><img src="../../../../.gitbook/assets/pfsense_3.png" alt=""><figcaption></figcaption></figure>
 
 **Bước 3**: Mở **rule** trên **firewall**
 
@@ -116,9 +112,7 @@ Sử dụng hướng dẫn bên dưới dể làm việc với Private Node grou
 
 <figure><img src="../../../../.gitbook/assets/image (35).png" alt=""><figcaption></figcaption></figure>
 
-* Để lấy thông tin IP này, bạn vào mục **Network Interface** của server Pfsense để xem thông tin:
-
-<figure><img src="../../../../.gitbook/assets/image (36).png" alt=""><figcaption></figcaption></figure>
+* Để lấy thông tin IP này, bạn vào mục **Network Interface** của server Pfsense để xem thông tin
 
 * Tiến hành **Save** lại
 
@@ -172,16 +166,12 @@ Sau khi Pfsense được khởi tạo và cấu hình thành công, bạn cần 
 
 **Bước 6**: Chọn **Create** để tạo mới Route table.
 
-**Bước 7:** Chọn <img src="https://docs-admin.vngcloud.vn/download/thumbnails/73762068/image2024-4-16_15-40-3.png?version=1&#x26;modificationDate=1713256805000&#x26;api=v2" alt="" data-size="line">tại Route table vừa tạo sau đó chọn **Edit Routes.**
+**Bước 7:** Tại Route table vừa tạo, chọn **Edit Routes.**
 
 **Bước 8:** Tại phần thêm mới **Route** hãy nhập vào các thông tin:
 
 * Đối với Destination, hãy nhập **Destination CIDR là 0.0.0.0/0**
 * Đối với Target, hãy nhập **Target CIDR là địa chỉ IP Network Interface 2 của Pfsense.**
-
-Ví dụ:
-
-<figure><img src="../../../../.gitbook/assets/6.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

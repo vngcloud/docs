@@ -30,13 +30,13 @@
     * **Kubernetes Version:** Phiên bản Kubernetes sẽ sử dụng cho Cluster của bạn. Chúng tôi khuyên bạn nên chọn phiên bản mới nhất, trừ khi bạn cần phiên bản cũ hơn.
     * **Description:** Nhập vào thông tin bạn muốn ghi chú cho Cluster nhằm tạo dấu hiệu riêng cho việc quản lý chúng dễ dàng hơn trong tương lai.
   * Network Setting:
-    * **Network type:** lựa chọn loại network mà bạn mong muốn sử dụng cho Cluster của bạn. Hiện tại, VKS cung cấp cho bạn chọn sử dụng 1 trong 3 loại network Calico Overlay, Cilium Overlay, Cilium VPC Native Routing.
-      * Đối với loại network Calico Overlay, Cilium Overlay, **Encapsulation Mode** được tự chọn mặc định bởi hệ thống và bạn không thể thay đổi chúng, tuy nhiên bạn có thể nhập lại thông số **Calico CIDR:** Dải mạng ảo mà các pod sẽ sử dụng (lưu ý IP phải là riêng tư và có thể chọn theo các tùy chọn sau (10.0.0.0 - 10.255.0.0 / 172.16.0.0 - 172.24.0.0 / 192.168.0.0)
+    * **Network type:** lựa chọn loại network mà bạn mong muốn sử dụng cho Cluster của bạn. VKS cung cấp 3 loại network: Calico Overlay, Cilium Overlay, Cilium VPC Native Routing. Hạ tầng VKS mới chỉ hỗ trợ **Cilium Overlay** và **Cilium VPC Native Routing**.
+      * Đối với loại network Calico Overlay, Cilium Overlay, **Encapsulation Mode** được tự chọn mặc định bởi hệ thống và bạn không thể thay đổi chúng, tuy nhiên bạn có thể nhập lại thông số **CIDR:** Dải mạng ảo mà các pod sẽ sử dụng (lưu ý IP phải là riêng tư và có thể chọn theo các tùy chọn sau (10.0.0.0 - 10.255.0.0 / 172.16.0.0 - 172.24.0.0 / 192.168.0.0)
       * Đối với loại network Cilium VPC Native Routing:
         * **Default Pod IP range** là dải địa chỉ IP thứ cấp được sử dụng cho các pod. Nó được gọi là **Secondary IP range** vì nó không trùng với dải IP chính của node (Primary IP range). Các pod trong Cluster sẽ được gán IP từ dải này. Bạn cần lựa chọn ít nhất 1 dải Secondary IP range đã tạo từ vServer.
         * **Node CIDR mask size:** Kích thước của CIDR dành cho các node. Thông số này cho biết mỗi node sẽ được gán bao nhiêu địa chỉ IP từ dải pod IP range. Kích thước này cần được chọn sao cho đảm bảo có đủ địa chỉ IP cho tất cả các pod trên mỗi node. Bạn có thể tham khảo bảng bên dưới để hiểu các tính số lượng IP có thể sử dụng để cấp phát cho node, pod trong cluster của bạn. Bạn cần lựa chọn một giá trị trong danh sách mà chúng tôi cung cấp phù hợp với nhu cầu của bạn.
     * **VPC:** Chọn một VPC hiện có đáp ứng các yêu cầu của K8S để tạo Cluster của bạn. Trước khi chọn một VPC, chúng tôi khuyên bạn nên làm quen với tất cả các yêu cầu và cân nhắc trong VPC cũng như các yêu cầu và cân nhắc về Subnet. Bạn không thể thay đổi VPC nào bạn muốn sử dụng sau khi tạo Cluster. Nếu không có VPC nào được liệt kê, trước tiên bạn cần tạo một VPC. Để biết thêm thông tin, hãy xem [**Tạo VPC**](../../vserver/compute/network/virtual-private-cloud-vpc/)**.**
-    * **Subnet:** Theo mặc định, tất cả các mạng con khả dụng trong VPC được chỉ định trong trường trước đó sẽ được chọn ngẫu nhiên ở thứ tự đầu tiên, bạn có thể chọn lại Subnet khác, tuy nhiên chỉ được chọn duy nhất 1.
+    * **Subnet:** Theo mặc định, tất cả các mạng con khả dụng trong VPC được chỉ định trong trường trước đó sẽ được chọn ngẫu nhiên ở thứ tự đầu tiên, bạn có thể chọn lại Subnet khác. Cluster Single-AZ chỉ chọn 1 subnet; cluster Multi-AZ cần tối thiểu 2 subnet thuộc 2 AZ khác nhau, xem [Khởi tạo một Multi-AZ Cluster](../getting-started/khoi-tao-mot-multi-az-cluster.md).
 * Default Node group Configuration:
   * Node Group Information:
     * **Node Group Name**: Tên gợi nhớ cho Node Group của bạn.
@@ -74,7 +74,7 @@
 
 **Bước 2:** Tại màn hình **Overview**, chọn menu **Kubernetes Cluster.**
 
-**Bước 3:** Tại **Cluster** đã tạo thành công, chọn biểu tượng <img src="https://docs-admin.vngcloud.vn/download/thumbnails/71729305/image2024-4-16_16-41-12.png?version=1&#x26;modificationDate=1713260474000&#x26;api=v2" alt="" data-size="line">**và** chọn **Download Config File.**
+**Bước 3:** Tại **Cluster** đã tạo thành công, chọn biểu tượng 3 chấm và chọn **Download Config File.**
 
 **Bước 4:** File config sẽ được lưu về máy, lúc này bạn có thể sử dụng Kubectl để quản lý Cluster của bạn trên thiết bị cá nhân của mình.
 

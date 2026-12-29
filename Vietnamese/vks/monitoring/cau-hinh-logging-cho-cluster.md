@@ -58,8 +58,6 @@ Chỉ những **Kafka User** có quyền produce (`produceAll` hoặc `produceCo
 
 **Bước 3:** Tại bước **Logging configuration (optional)**, bật công tắc **Enable control plane logging**.
 
-<figure><img src="../../.gitbook/assets/Logging-config-cluster/create-cluster-enable-log.png" alt="Bước Logging configuration khi tạo Cluster"><figcaption><p>Bật Logging ngay tại bước tạo Cluster</p></figcaption></figure>
-
 **Bước 4:** Tại khối **Log Sources**, chọn các thành phần Control Plane cần thu thập log: **Audit**, **API Server**, **Controller Manager**, **Scheduler**. Bạn có thể chọn một hoặc nhiều nguồn.
 
 **Bước 5:** Tại khối **Log Destination**, chọn **Sink type** là **OpenSearch** hoặc **Kafka**, sau đó điền thông tin kết nối tương ứng (xem chi tiết từng trường tại mục 6 bên dưới).
@@ -82,15 +80,9 @@ Bước **Logging configuration** là tùy chọn. Nếu bạn bỏ qua, Cluster
 
 **Bước 3:** Bật hoặc tắt công tắc **Enable control plane logging**.
 
-<figure><img src="../../.gitbook/assets/Logging-config-cluster/edit-cluster-turn-on-log.png" alt="Hộp thoại Logging configuration với công tắc đang tắt"><figcaption><p>Khi công tắc tắt, toàn bộ phần cấu hình sink được ẩn đi</p></figcaption></figure>
-
 **Bước 4:** Khi bật, chọn lại các nguồn log tại **Log Sources** và cấu hình đích nhận log tại **Log Destination**.
 
-<figure><img src="../../.gitbook/assets/Logging-config-cluster/detail-edit-log-2.png" alt="Cấu hình Log Sources và Log Destination với sink type Kafka"><figcaption><p>Chọn nguồn log và đích nhận log — ví dụ với Sink type là Kafka</p></figcaption></figure>
-
 **Bước 5:** Nhập thông tin xác thực tại khối **Authentication**. Nếu **Sink type** là **OpenSearch**, nhấn thêm **Test connection** để xác nhận kết nối trước khi lưu.
-
-<figure><img src="../../.gitbook/assets/Logging-config-cluster/detail-edit-log.png" alt="Khối Log Destination với sink type OpenSearch"><figcaption><p>Với Sink type là OpenSearch, bạn cần nhập Username và Password của OpenSearch Cluster</p></figcaption></figure>
 
 **Bước 6:** Nhấn **Save** để lưu cấu hình.
 

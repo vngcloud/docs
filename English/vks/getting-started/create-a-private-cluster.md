@@ -19,8 +19,6 @@ Previously, public clusters on VKS were using Public IP addresses to communicate
 
 You can view information about the 4 private service endpoints through the vServer portal by following the link [here](https://hcm-3.console.greennode.ai/vserver/vnetwork/endpoint/list) .
 
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FOdI0xwO1gNS0GDkVkxbl%252Fimage.png%3Falt%3Dmedia%26token%3D010cc2be-311d-48d0-8005-c0ca67536fd3&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=4d3f8c2d&#x26;sv=1" alt=""><figcaption></figcaption></figure>
-
 {% hint style="info" %}
 **Warning:**
 
@@ -67,13 +65,9 @@ To initialize a Cluster, follow the steps below:
 
 **Step 4:** At the Cluster initialization screen, we have set up information for the Cluster and a **Default Node Group** for you. You can keep these default values ​​or adjust the desired parameters for the Cluster and Node Group at Cluster Configuration, Default Node Group Configuration, Plugin.
 
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252Fk4TCpipxdEvY9kVAQ8gd%252Fimage.png%3Falt%3Dmedia%26token%3D1c7c2cd2-174a-49de-af92-677017044547&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=776c0c18&#x26;sv=1" alt=""><figcaption></figcaption></figure>
-
 {% hint style="warning" %}
 **Note on selecting the VPC and Subnet:** the VPC must have a **Platform Service Subnet** before you can select Subnets for a Private Cluster. If it does not, an error appears under the **Subnet** field. In that case, select **Create one for the VPC** to create a Platform Service Subnet, or choose another VPC.
 {% endhint %}
-
-<figure><img src="../../.gitbook/assets/vks-create-cluster-platform-service-subnet-required.png" alt="Missing Platform Service Subnet error on the Subnet field"><figcaption></figcaption></figure>
 
 **Step 5:** Select **Create Kubernetes cluster.** Please wait a few minutes for us to initialize your Cluster, the Cluster's status is now **Creating** .
 
@@ -176,11 +170,7 @@ Because Private Cluster can only connect privately to the vContainer Registry (v
 **Step 2: Initialize Public Repository and Repository User on vContainer Registry Portal:**
 
 * Log in to the vCR portal at the link: [https://vcr.console.greennode.ai/list](https://vcr.console.greennode.ai/list)
-* Perform Repository and Repository initialization according to instructions [here](https://docs-vngcloud-vn.translate.goog/vng-cloud-document/v/vn/vcontainer-registry/repository) . For example in the image below, I have initialized demo\_repo with demo\_user who can pull/push images:
-
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FldaY7D8dz9T0h70dePRs%252Fimage.png%3Falt%3Dmedia%26token%3D75575e6c-c13f-4d72-a6d3-f8be61eb527b&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=8e092c75&#x26;sv=1" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FT7EiVWsVTgFyxkMueW1X%252Fimage.png%3Falt%3Dmedia%26token%3Dbef87be7-4e12-431e-8eb7-779c9e4cc813&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=937194ae&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+* Perform Repository and Repository initialization according to instructions [here](https://docs-vngcloud-vn.translate.goog/vng-cloud-document/v/vn/vcontainer-registry/repository) . For example, I have initialized demo\_repo with demo\_user who can pull/push images.
 
 {% hint style="info" %}
 **Warning:**
@@ -314,8 +304,6 @@ pod/nginx-app-56bbc8fdd8-4pz68   1/1     Running   0          3m32s   172.16.4.2
 
 At this time, the vLB system will initialize a Network Load Balancer, you can view this LB information through the vLB portal [here](https://hcm-3.console.greennode.ai/vserver/load-balancer/vlb) .
 
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FLPLkTsdXXDMLkLwIafyq%252Fimage.png%3Falt%3Dmedia%26token%3Dfd8288ed-2324-4974-92af-61f0983ae6de&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b48c6767&#x26;sv=1" alt=""><figcaption></figcaption></figure>
-
 **Step 3: To access the just exported nginx app, you can use the Endpoint of Load Balancer URL with the format:**
 
 ```
@@ -326,7 +314,7 @@ You can get Load Balancer Public Endpoint information at the vLB interface. Spec
 
 For example, below I have successfully accessed the nginx app with the address: [http://116.118.88.236/](http://116.118.88.236/)
 
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252F8W2DNtIT9yNuMusAMIjC%252Fimage.png%3Falt%3Dmedia%26token%3D7168ca69-64b8-47bc-8bc2-684fc32f22bd&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=c50443ac&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2F8W2DNtIT9yNuMusAMIjC%2Fimage.png?alt=media&#x26;token=7168ca69-64b8-47bc-8bc2-684fc32f22bd" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **A few other notes:**

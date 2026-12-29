@@ -77,13 +77,18 @@ resource "vngcloud_vks_cluster" "primary" {
 **Attention:**
 
 * We recommend that you create and manage Clusters and Node Groups as separate resources, as in the example below. This allows you to add or remove Node Groups without recreating the entire Cluster. If you declare Node Group Default directly in the vngcloud\_vks\_cluster resource, you cannot delete them without recreating the Cluster itself.
-*   In the main.tf file, to successfully create a cluster with a node group, you must enter information in the following 4 fields:
+*   In the main.tf file, to successfully create a cluster with a node group, you must enter information in the following fields:
 
     ```
-      vpc_id    = "net-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
-      subnet_id = "sub-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
-      ssh_key_id= "ssh-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
+      vpc_id          = "net-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
+      subnet_id       = "sub-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"   # Single-AZ clusters and every Node Group
+      list_subnet_ids = ["sub-xxxxxxxxxx","sub-yyyyyyyyyy"]          # Multi-AZ clusters, with az_strategy = "MULTI"
+      ssh_key_id      = "ssh-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
     ```
+{% endhint %}
+
+{% hint style="info" %}
+The HCM examples create a Multi-AZ 1.37 cluster on the new VKS infrastructure. Enable vDNS and the **Platform Service Subnet** on the VPC first, see the [Multi-AZ Cluster prerequisites](getting-started/create-a-multi-az-cluster.md). If 1.37 is not available to your account, choose another version from the [Kubernetes versions](reference/phien-ban-ho-tro-kubernetes.md) page.
 {% endhint %}
 
 **Example 1:**
@@ -91,7 +96,7 @@ resource "vngcloud_vks_cluster" "primary" {
 Below is the main.tf file I used to initialize the Cluster with the following parameters:
 
 * Cluster name: cluster-demo
-* K8S Version: v1.29.1
+* K8S Version: v1.37.4
 * Mode: Public Cluster and Public Node Group
 * Node Group name: nodegroup1
 * Initial Node: 3
@@ -102,7 +107,7 @@ terraform {
   required_providers {
     vngcloud = {
       source  = "vngcloud/vngcloud"
-      version = "1.2.2"
+      version = "1.3.25"
     }
   }
 }
@@ -118,12 +123,13 @@ provider "vngcloud" {
 resource "vngcloud_vks_cluster" "primary" {
   name      = "cluster-demo"
   description = "Cluster create via terraform"
-  version = "v1.29.1"
+  version = "v1.37.4-vks.1797822000"
   cidr      = "172.16.0.0/16"
   enable_private_cluster = false
-  network_type = "CALICO"
+  network_type = "CILIUM_OVERLAY"
   vpc_id    = "net-70ef12d4-d619-43fc-88f0-1c1511683123"
-  subnet_id = "sub-0725ef54-a32e-404c-96f2-34745239c123"
+  az_strategy = "MULTI"
+  list_subnet_ids = ["sub-0725ef54-a32e-404c-96f2-34745239c123","sub-yyyyyyyyyy"]
   enabled_load_balancer_plugin = true
   enabled_block_store_csi_plugin = true
 }
@@ -141,7 +147,7 @@ resource "vngcloud_vks_cluster_node_group" "primary" {
     max_surge = 1
     max_unavailable = 0
   }
-  image_id = "img-108b3a77-ab58-4000-9b3e-190d0b4b07fc"
+  subnet_id = "sub-0725ef54-a32e-404c-96f2-34745239c123"
   flavor_id = "flav-9e88cfb4-ec31-4ad4-8ba5-243459f6d123"
   disk_size = 50
   disk_type = "vtype-61c3fc5b-f4e9-45b4-8957-8aa7b6029018"
@@ -164,7 +170,7 @@ resource "vngcloud_vks_cluster_node_group" "primary" {
 Below is the main.tf file I used to initialize the Cluster with the following parameters:
 
 * Cluster name: my-cluster
-* K8S Version: v1.29.1
+* K8S Version: v1.37.4
 * Mode: Public Cluster and Private Node Group
 * Node Group name: my-nodegroup
 * Initial Node: 3 nodes
@@ -177,7 +183,7 @@ terraform {
   required_providers {
     vngcloud = {
       source  = "vngcloud/vngcloud"
-      version = "1.2.2"
+      version = "1.3.25"
     }
   }
 }
@@ -193,12 +199,13 @@ provider "vngcloud" {
 resource "vngcloud_vks_cluster" "primary" {
   name      = "my-cluster"
   description = "VNGCLOUD uses terraform"
-  version = "v1.29.1"
+  version = "v1.37.4-vks.1797822000"
   cidr      = "172.16.0.0/16"
   enable_private_cluster = false
-  network_type = "CALICO"
+  network_type = "CILIUM_OVERLAY"
   vpc_id    = "net-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
-  subnet_id = "sub-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
+  az_strategy = "MULTI"
+  list_subnet_ids = ["sub-xxxxxxxxxx","sub-yyyyyyyyyy"]
   enabled_load_balancer_plugin = true
   enabled_block_store_csi_plugin = true
 }
@@ -216,7 +223,7 @@ resource "vngcloud_vks_cluster_node_group" "primary" {
     max_surge = 1
 	max_unavailable = 0
   }
-  image_id = "img-108b3a77-ab58-4000-9b3e-190d0b4b07fc"
+  subnet_id = "sub-xxxxxxxxxx"
   flavor_id = "flav-9e88cfb4-ec31-4ad4-8ba5-243459f6dc4b"
   disk_size = 20
   disk_type = "vtype-61c3fc5b-f4e9-45b4-8957-8aa7b6029018"
@@ -240,7 +247,7 @@ terraform {
   required_providers {
     vngcloud = {
       source  = "vngcloud/vngcloud"
-      version = "1.2.2"
+      version = "1.3.25"
     }
   }
 }
@@ -256,13 +263,14 @@ provider "vngcloud" {
 resource "vngcloud_vks_cluster" "primary" {
   name      = "my-cluster"
   description = "VNGCLOUD uses terraform"
-  version = "v1.29.1"
+  version = "v1.37.4-vks.1797822000"
   cidr      = "172.16.0.0/16"
   white_list_node_cidr = "172.25.32.1/16"
   enable_private_cluster = false
-  network_type = "CALICO"
+  network_type = "CILIUM_OVERLAY"
   vpc_id    = "net-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
-  subnet_id = "sub-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
+  az_strategy = "MULTI"
+  list_subnet_ids = ["sub-xxxxxxxxxx","sub-yyyyyyyyyy"]
   enabled_load_balancer_plugin = true
   enabled_block_store_csi_plugin = true
 }
@@ -280,7 +288,7 @@ resource "vngcloud_vks_cluster_node_group" "primary" {
     max_surge = 1
 	max_unavailable = 0
   }
-  image_id = "img-108b3a77-ab58-4000-9b3e-190d0b4b07fc"
+  subnet_id = "sub-xxxxxxxxxx"
   flavor_id = "flav-9e88cfb4-ec31-4ad4-8ba5-243459f6dc4b"
   disk_size = 20
   disk_type = "vtype-61c3fc5b-f4e9-45b4-8957-8aa7b6029018"
@@ -300,7 +308,7 @@ resource "vngcloud_vks_cluster_node_group" "primary" {
 {% hint style="info" %}
 **Attention:**
 
-* To get the image\_id you want to use, you can access VKS Portal, select System Image menu and get the ID you want or get this information [here](https://docs-vngcloud-vn.translate.goog/vng-cloud-document/v/vn/vks/reference/danh-sach-system-image-dang-ho-tro) .
+* With provider 1.3.25 you do not need to set `image_id`; the system selects the image that matches the Kubernetes version of the cluster.
 * To get the flavor\_id you want to use for your Node group, please get the ID [here](https://docs.vngcloud.vn/vng-cloud-document/vn/vks/reference/node-flavors/danh-sach-flavor-tai-zone-hcm03-c) .
 {% endhint %}
 

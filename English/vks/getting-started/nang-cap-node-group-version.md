@@ -10,7 +10,7 @@ Currently, our VKS system has supported you to upgrade Node Group Version, you c
 
 **Step 2: At the Overview** screen , select the **Kubernetes Cluster menu.** Select a **Cluster** where you want to upgrade **Node Group Version** .
 
-**Step 3:** Select the icon ![](https://docs.vngcloud.vn/\~gitbook/image?url=https%3A%2F%2Fdocs-admin.vngcloud.vn%2Fdownload%2Fthumbnails%2F73762196%2Fimage2024-4-16\_15-51-55.png%3Fversion%3D1%26modificationDate%3D1713258271000%26api%3Dv2\&width=40\&dpr=4\&quality=100\&sign=a9fb64df\&sv=1)and select **Upgrade Node Group Version** to upgrade the node group version.
+**Step 3:** Select the 3-dot icon and select **Upgrade Node Group Version** to upgrade the node group version.
 
 **Step 4:** You can select the new version for all Node Groups. The new version needs to be valid and compatible with the current version of the cluster. Specifically: you can choose:
 

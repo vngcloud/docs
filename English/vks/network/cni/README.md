@@ -23,7 +23,7 @@ This helps maintain a continuous, flexible, and secure network infrastructure in
 
 ## Comparison between CNI plugins <a href="#so-sanh-giua-cac-plugin-cni" id="so-sanh-giua-cac-plugin-cni"></a>
 
-Currently, VKS is providing 3 popular CNI plugins: Calico Overlay, Cilium Overlay, Cilium VPC Native Routing. In which:
+VKS provides 3 CNI plugins: Calico Overlay, Cilium Overlay, Cilium VPC Native Routing. The new VKS infrastructure (Kubernetes 1.35 and later) does not support Calico Overlay. In which:
 
 * **Calico Overlay** : Uses overlay model through tunneling ( **IP-in-IP** ). Compatible with many infrastructures but performance can be affected by tunnel **overhead .**
 * **Cilium Overlay** : Also uses the overlay model but has strong integration with **eBPF** , which improves performance, security, and scalability.

@@ -73,8 +73,6 @@ A Node Group in the **Error** state is not upgraded automatically.
   * **Time**: for example 20:00.
 * Clear **Enable Automatic Upgrade** to turn Regular Upgrade off.
 
-![Cluster Upgrade Policy when creating a cluster](../../.gitbook/assets/vks_autoupgrade1.png)
-
 **Step 3:** Select **Create Kubernetes cluster** and wait for the cluster to move from **Creating** to **Active**.
 
 ### For an existing cluster (VKS Portal)
@@ -82,8 +80,6 @@ A Node Group in the **Error** state is not upgraded automatically.
 **Step 1:** Open the cluster details and select the **Upgrade** tab. The first item shows the **Automatic upgrade** state (Enabled/Disabled) and the current **Upgrade window**. Click the **Edit** (pencil) icon to open the **Edit Maintenance policy** dialog. The cluster must be **Active**.
 
 **Step 2:** Turn **Enable Automatic Upgrade** on or off, then choose the days and time.
-
-![Turn Enable Automatic Upgrade on or off](../../.gitbook/assets/vks-enable-automatic-upgrade.png)
 
 **Step 3:** Click **Save**. The new schedule is recalculated from the save time (the first run is at least 6 days later).
 

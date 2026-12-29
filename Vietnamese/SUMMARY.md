@@ -852,7 +852,6 @@
   * [Tài nguyên VKS](vks/reference/README.md)
     * [Danh sách Flavor tại zone HCM03-C](vks/reference/node-flavors/danh-sach-flavor-tai-zone-hcm03-c.md)
     * [Danh sách K8S version đang hỗ trợ](vks/reference/danh-sach-k8s-version-dang-ho-tro.md)
-    * [Danh sách System Image đang hỗ trợ](vks/reference/danh-sach-system-image-dang-ho-tro.md)
     * [Danh sách Volume Type đang hỗ trợ](vks/reference/volume-types/README.md)
       * [Danh sách Volume Type tại zone HCM-1C](vks/reference/volume-types/danh-sach-volume-type-tai-zone-hcm-1c.md)
 * [AI Stack](ai-stack/README.md)

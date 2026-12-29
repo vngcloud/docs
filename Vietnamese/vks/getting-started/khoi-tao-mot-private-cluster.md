@@ -83,8 +83,6 @@ Bạn có thể xem thông tin 4 private service endpoint thông qua portal vSer
 **Lưu ý khi chọn VPC và Subnet:** VPC phải có **Platform Service Subnet** thì bạn mới chọn được Subnet cho Private Cluster. Nếu VPC chưa có, hệ thống báo lỗi ngay dưới trường **Subnet**. Khi đó, chọn **Create one for the VPC** để tạo Platform Service Subnet cho VPC, hoặc chọn một VPC khác.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/vks-create-cluster-platform-service-subnet-required.png" alt="Lỗi VPC chưa có Platform Service Subnet tại trường Subnet"><figcaption></figcaption></figure>
-
 **Bước 5:** Chọn **Create Kubernetes cluster.** Hãy chờ vài phút để chúng tôi khởi tạo Cluster của bạn, trạng thái của Cluster lúc này là **Creating**.
 
 **Bước 6:** Khi trạng thái **Cluster** là **Active**, bạn có thể xem thông tin Cluster, thông tin Node Group bằng cách chọn vào Cluster Name tại cột **Name**.
@@ -195,7 +193,7 @@ Do Private Cluster chỉ có thể kết nối private tới hệ thống vConta
 * Đăng nhập portal vCR tại đường dẫn:
   * Với `<mark style="color:red;background-color:red;">`**Region HCM**`</mark>`: [https://vcr.console.greennode.ai/list](https://vcr.console.greennode.ai/list)
   * Với `<mark style="color:red;background-color:red;">`**Region HN**`</mark>`: [https://han-1.console.greennode.ai/vcr/repository/list](https://han-1.console.greennode.ai/vcr/repository/list)
-* Thực hiện khởi tạo Repositoryvà Repository theo hướng dẫn tại [đây](../../vcontainer-registry/repository/). Ví dụ trong hình dưới, tôi đã khởi tạo demo\_repo với demo\_user có thể pull/ push image:
+* Thực hiện khởi tạo Repositoryvà Repository theo hướng dẫn tại [đây](../../vcontainer-registry/repository/). Ví dụ, tôi đã khởi tạo demo\_repo với demo\_user có thể pull/ push image.
 
 {% hint style="info" %}
 **Warning:**
@@ -487,8 +485,6 @@ kubectl apply -f nginx-ingress.yaml
 ```
 
 Lúc này, hệ thống vLB sẽ khởi tạo môt Application Load Balancer, bạn có thể xem thông tin LB này thông qua portal vLB tại [đây](https://hcm-3.console.greennode.ai/vserver/load-balancer/vlb).
-
-<figure><img src="../../.gitbook/assets/image (1083).png" alt=""><figcaption></figcaption></figure>
 
 **Bước 4: Để truy cập vào app nginx vừa expose, bạn có thể sử dụng Endpoint của Load Balancer với định dạng:**
 

@@ -68,7 +68,7 @@ Trên hệ thống VKS, bạn có thể bật Auto Scaling khi:
   * **Max surge:** giới hạn số lượng node được nâng cấp đồng thời (số lượng node mới (surge) có thể được tạo ra cùng một lúc). Mặc định **Max surge = 1** - chỉ nâng cấp một node tại một thời điểm.&#x20;
   * **Max unavailable**: giới hạn số lượng node không thể truy cập được trong quá trình nâng cấp (số lượng node hiện tại có thể bị gián đoạn cùng một lúc). Mặc định **Max unavailable = 0** - đảm bảo tất cả các node đều có thể truy cập được trong quá trình nâng cấp.
 
-Ví dụ như hình bên dưới: tôi đã khởi tạo một Node Group với:
+Ví dụ, tôi đã khởi tạo một Node Group với:
 
 * **Number of nodes: 3 nodes**
 * **Minimum node: 1 nodes**
@@ -78,5 +78,3 @@ Lúc này:&#x20;
 
 * Nếu có một hoặc nhiều pod không thể scheduling trên bất kỳ node trên cụm vì lý do thiếu resource và việc thêm 1 node giống với cấu hình node group này có thể xử lý vấn đề thì hệ thống sẽ thực hiện scale up. Với thiết lập này thì hệ thống có thể scale up tối đa lên tới **5 node**.
 * Nếu có 1 node có low utilization (khả dụng) thấp ở mức <mark style="color:red;">**< 50%**</mark> và tất cả các pod của node đó có thể scheduling trên node khác thì hệ thống sẽ thực hiện scale up. Với thiết lập này thì hệ thống có thể scale down xuống mức tối thiểu là **1 node.**
-
-<figure><img src="https://docs-admin.vngcloud.vn/download/attachments/73762025/image2024-4-17_11-45-7.png?version=1&#x26;modificationDate=1713329108000&#x26;api=v2" alt=""><figcaption></figcaption></figure>

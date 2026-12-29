@@ -22,7 +22,7 @@ To initialize a Cluster, follow the steps below:
 
 **Step 3:** Wait until we successfully create your VKS account. After Activate successfully, select **Create a Cluster**
 
-**Step 4:** At the Cluster initialization screen, we have set up information for the Cluster and a **Default Node Group** for you. You can keep these default values ​​or adjust the desired parameters for the Cluster and Node Group at Cluster Configuration, Default Node Group Configuration, Plugin. **When you choose to enable option**![](https://docs.vngcloud.vn/\~gitbook/image?url=https%3A%2F%2Fdocs-admin.vngcloud.vn%2Fdownload%2Fthumbnails%2F73762054%2Fimage2024-4-16\_14-18-22.png%3Fversion%3D1%26modificationDate%3D1713251905000%26api%3Dv2\&width=300\&dpr=4\&quality=100\&sign=8cf23091\&sv=1)**, by default we will pre-install this plugin into your Cluster.**
+**Step 4:** At the Cluster initialization screen, we have set up information for the Cluster and a **Default Node Group** for you. You can keep these default values ​​or adjust the desired parameters for the Cluster and Node Group at Cluster Configuration, Default Node Group Configuration, Plugin. **When you choose to enable the option Enable vLB Native Integration Driver, by default we will pre-install this plugin into your Cluster.**
 
 **Step 5:** Select **Create Kubernetes cluster.** Please wait a few minutes for us to initialize your Cluster, the Cluster's status is now **Creating** .
 
@@ -36,7 +36,7 @@ After the Cluster is successfully initialized, you can connect and check the new
 
 **Step 1:** Visit [https://vks.console.greennode.ai/k8s-cluster](https://vks.console-dev.vngcloud.tech/overview)
 
-**Step 2:** The Cluster list is displayed, select the icon![](https://docs.vngcloud.vn/\~gitbook/image?url=https%3A%2F%2Fdocs-admin.vngcloud.vn%2Fdownload%2Fthumbnails%2F73762054%2Fimage2024-4-4\_14-37-11.png%3Fversion%3D1%26modificationDate%3D1712222503000%26api%3Dv2\&width=300\&dpr=4\&quality=100\&sign=f64230d8\&sv=1)and select **Download Config File** to download the kubeconfig file. This file will give you full access to your Cluster.
+**Step 2:** The Cluster list is displayed, select the 3-dot icon and select **Download Config File** to download the kubeconfig file. This file will give you full access to your Cluster.
 
 **Step 3** : Rename this file to config and save it to the **\~/.kube/config directory**
 
@@ -121,7 +121,7 @@ helm install  vngcloud-controller-manager vks-helm-charts/vngcloud-controller-ma
 kubectl get pods -n kube-system | grep vngcloud-controller-manager
 ```
 
-For example, in the image below you have successfully installed vngcloud-controller-manager:
+The following result means you have successfully installed vngcloud-controller-manager:
 
 ```
 NAME                                          READY   STATUS    RESTARTS      AGE
@@ -205,9 +205,7 @@ NAME                             READY   STATUS              RESTARTS   AGE   IP
 pod/nginx-app-7f45b65946-bmrcf   0/1     ContainerCreating   0          2s    <none>   ng-e0fc7245-0c6e-4336-abcc-31a70eeed71d-46179   <none>           <non
 ```
 
-At this point, the vLB system will automatically create a corresponding LB for the deployed nginx app, for example:
-
-![](https://docs.vngcloud.vn/\~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FzD11c32iEIzE2hnbzbrv%252Fimage.png%3Falt%3Dmedia%26token%3D8010e3b8-fb5b-428a-9940-e7ff245895d2\&width=768\&dpr=4\&quality=100\&sign=58607080\&sv=1)
+At this point, the vLB system will automatically create a corresponding LB for the deployed nginx app.
 
 ### **Step 3: To access the just exported nginx app, you can use the URL with the format:**
 
@@ -219,7 +217,7 @@ You can get Load Balancer Public Endpoint information at the vLB interface. Spec
 
 For example, below I have successfully accessed the nginx app with the address: [http://180.93.181.20/](http://180.93.181.20/)
 
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FWRLfY9NlcRgvi7B2c3b7%252Fimage.png%3Falt%3Dmedia%26token%3D9aea9889-1f6f-478a-889e-8b936c2b3bb6&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b1f9d46b&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FWRLfY9NlcRgvi7B2c3b7%2Fimage.png?alt=media&#x26;token=9aea9889-1f6f-478a-889e-8b936c2b3bb6" alt=""><figcaption></figcaption></figure>
 
 You can see more about ALB at [Working with Network load balancing (NLB)](https://docs-vngcloud-vn.translate.goog/vng-cloud-document/v/vn/vks/network/lam-viec-voi-network-load-balancing-nlb) .
 

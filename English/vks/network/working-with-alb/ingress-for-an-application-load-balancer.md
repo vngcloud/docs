@@ -53,7 +53,7 @@ helm install vngcloud-load-balancer-controller oci://vcr.vngcloud.vn/81-vks-publ
 kubectl -n kube-system get pod -l app.kubernetes.io/name=vngcloud-load-balancer-controller
 ```
 
-For example, in the image below you have successfully installed:
+If the result looks like the following, the installation succeeded:
 
 ```
 NAME                                                              READY   STATUS    RESTARTS   AGE
@@ -185,10 +185,6 @@ Once you have deployed Ingress, we will automatically create an ALB on your clus
 | Listener       | 2            | <ul><li>1 listener with HTTP protocol and port 80</li><li>1 listener with HTTPS protocol and port 443</li></ul> |
 | Pool           | first        | <ul><li>1 pool default HTTP protocol and ROUND ROBIN algorithm</li></ul>                                        |
 | Health Check   | first        | <ul><li>Use TCP to check health of members.</li></ul>                                                           |
-
-For example:
-
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FgLlYv2XB4ILWcMpCCcMV%252Fimage.png%3Falt%3Dmedia%26token%3Da554fc67-7a6d-4199-b007-72a50e777a60&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=ef4760e7&#x26;sv=1" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Attention**:
@@ -409,4 +405,4 @@ You can get Load Balancer Public Endpoint information at the vLB interface. Spec
 
 For example, below I have successfully accessed the nginx app with the address: [http://180.93.181.129/](http://180.93.181.129/)
 
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FA0m2HnZCZDt45tSSBcU1%252Fimage.png%3Falt%3Dmedia%26token%3D8531eccd-bbe2-4ba3-a1f9-2e69e7258118&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=9e883d90&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FA0m2HnZCZDt45tSSBcU1%2Fimage.png?alt=media&#x26;token=8531eccd-bbe2-4ba3-a1f9-2e69e7258118" alt=""><figcaption></figcaption></figure>

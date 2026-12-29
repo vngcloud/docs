@@ -17,7 +17,7 @@ To create a Multi-AZ Cluster, you need to ensure the following prerequisites:
 {% hint style="warning" %}
 **Important:**
 
-Multi-AZ Control Plane **only supports VPCs with DNS enabled**. If a VPC does not have DNS enabled, it will **not appear** in the dropdown when creating a Multi-AZ Cluster.
+Multi-AZ Control Plane **only supports VPCs with DNS (vDNS) enabled**. If a VPC does not have DNS enabled, it will **not appear** in the dropdown when creating a Multi-AZ Cluster.
 {% endhint %}
 
 To enable DNS for your VPC, please do so in the vServer portal following the guide [here](https://github.com/vngcloud/docs/blob/main/English/vserver/compute-hcm03-1a/network/virtual-private-cloud-vpc/README.md).
@@ -44,7 +44,7 @@ Example of **invalid** subnet configuration:
 
 ### 3. VPC must have a Platform Service Subnet
 
-The VPC needs a **Platform Service Subnet** (a default subnet, provided as a VPC feature). This requirement applies to all Multi-AZ Clusters and Private Clusters.
+The VPC needs a **Platform Service Subnet** (a default subnet, provided as a VPC feature). This requirement applies to all Multi-AZ Clusters and Private Clusters. If your VPC does not have one, see [how to enable the Platform Service Subnet](../../vserver/compute/vpc/virtual-private-cloud-vpc.md#enable-platform-service-subnet).
 
 ### 4. Other prerequisites
 
@@ -74,20 +74,16 @@ To create a Multi-AZ Cluster, follow the steps below:
 
 * **Control Plane Availability:** Select **Multi-AZ** to deploy the Control Plane across multiple Availability Zones.
 
-<figure><img src="../../.gitbook/assets/multi-az-control-plane-availability-dropdown.png" alt=""><figcaption></figcaption></figure>
-
-There are 2 options:
+There are 2 options (on the new VKS infrastructure every cluster is Multi-AZ, so the Portal does not show this field):
 
 | Option                  | Description                                                                                              |
 | ----------------------- | -------------------------------------------------------------------------------------------------------- |
 | **Single-AZ** (default) | Deploy the cluster in a single Availability Zone. Suitable for development and testing environments.     |
 | **Multi-AZ**            | Deploy the cluster across multiple Availability Zones for High Availability. Recommended for production. |
 
-* **Network type:** Select the network type you want to use for your Cluster. Currently, VKS provides 3 network types: Calico Overlay, Cilium Overlay, Cilium VPC Native Routing.
+* **Network type:** Select the network type you want to use for your Cluster. VKS provides 3 network types: Calico Overlay, Cilium Overlay, Cilium VPC Native Routing. The new VKS infrastructure supports only **Cilium Overlay** and **Cilium VPC Native Routing**.
   * For **Calico Overlay, Cilium Overlay** network types: Encapsulation Mode is automatically set by the system and cannot be changed. You can modify the **CIDR** (the virtual network range that pods will use).
   * For **Cilium VPC Native Routing** network type: When selecting this network type, the **Node CIDR mask size** field will appear in the Network Setting section. This parameter specifies the CIDR size allocated to each node, determining the number of IP addresses from the Pod IP range that can be assigned to that node. You need to select a value that suits your needs.
-
-<figure><img src="../../.gitbook/assets/multi-az-network-setting-cilium-vpc-native-routing.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note about Cilium VPC Native Routing and Multi-AZ:**
@@ -101,8 +97,6 @@ When selecting **Cilium VPC Native Routing** combined with **Multi-AZ**, the **P
   * Selected subnets are displayed as **chip/tag**. Click the **(x)** button on a chip to remove that subnet from the selection.
   * You can add/remove subnets but must ensure **at least 2 subnets from 2 different AZs**.
 
-<figure><img src="../../.gitbook/assets/multi-az-network-setting.png" alt=""><figcaption></figcaption></figure>
-
 {% hint style="info" %}
 **Validation Rules:**
 
@@ -114,8 +108,6 @@ When selecting **Cilium VPC Native Routing** combined with **Multi-AZ**, the **P
 {% hint style="warning" %}
 **Platform Service Subnet:** the VPC must have this subnet before you can select Subnets for a Multi-AZ Cluster. If it does not, an error appears under the **Subnet** field. In that case, select **Create one for the VPC** to create a Platform Service Subnet, or choose another VPC.
 {% endhint %}
-
-<figure><img src="../../.gitbook/assets/vks-create-cluster-platform-service-subnet-required.png" alt="Missing Platform Service Subnet error on the Subnet field"><figcaption></figcaption></figure>
 
 **Step 6:** Configure the **Default Node Group Configuration**:
 
@@ -137,14 +129,10 @@ When selecting **Cilium VPC Native Routing** combined with **Multi-AZ**, the **P
 
 **Step 7:** Configure the **Node Group Network Setting** — this section differs from Single-AZ Cluster:
 
-<figure><img src="../../.gitbook/assets/multi-az-node-group-network-setting.png" alt=""><figcaption></figcaption></figure>
-
 * You can choose **Public Node Group** or **Private Node Group** based on your Cluster usage needs.
 * **VPC:** Inherited from Network Configuration (read-only, cannot be changed).
 * **Subnet:** Single-select dropdown, **only displays the subnets selected for the cluster in Step 5**. Each Node Group can only select **1 subnet** (corresponding to 1 AZ).
 * **Pod IP range** _(only displayed when Network type = Cilium VPC Native Routing)_: The secondary IP range used to allocate IP addresses for pods on this Node Group. You need to select at least 1 Secondary IP range created from vServer.
-
-<figure><img src="../../.gitbook/assets/multi-az-node-group-network-setting-pod-ip-range.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note:**
@@ -166,8 +154,6 @@ When selecting **Cilium VPC Native Routing** combined with **Multi-AZ**, the **P
 **Step 9:** Select **Create Kubernetes cluster.** Please wait a few minutes for us to initialize your Cluster. The Cluster status at this point is **Creating**.
 
 **Step 10:** When the **Cluster** status is **Active**, you can view Cluster information and Node Group information by clicking on the Cluster Name in the **Name** column. In the **Control Plane Availability** column, you will see the **Multi-AZ** badge confirming the cluster was created with the correct configuration.
-
-<figure><img src="../../.gitbook/assets/vks-multi-az-cluster-list-page.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

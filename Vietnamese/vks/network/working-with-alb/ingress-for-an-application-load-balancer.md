@@ -52,7 +52,7 @@ helm install vngcloud-load-balancer-controller oci://vcr.vngcloud.vn/81-vks-publ
 kubectl -n kube-system get pod -l app.kubernetes.io/name=vngcloud-load-balancer-controller
 ```
 
-Ví dụ như ảnh bên dưới là bạn đã cài đặt thành công vngcloud-controller-manager:
+Kết quả như sau là bạn đã cài đặt thành công vngcloud-controller-manager:
 
 ```bash
 NAME                                                              READY   STATUS    RESTARTS   AGE
@@ -179,8 +179,6 @@ kubectl apply -f nginx-ingress.yaml
 Sau khi bạn đã thực hiện triển khai Ingress , Chúng tôi sẽ tự động tạo 1 ALB trên cluster của bạn. ALB này sẽ hiển thị trên vLB Portal, chi tiết truy cập tại [đây.](https://hcm-3.console.greennode.ai/vserver/load-balancer/vlb) ALB này sẽ có thông tin mặc định:
 
 <table data-header-hidden><thead><tr><th width="177"></th><th width="120"></th><th></th></tr></thead><tbody><tr><td><strong>Thành phần</strong></td><td><strong>Số lượng</strong></td><td><strong>Thuộc tính</strong></td></tr><tr><td>ALB Package</td><td>1</td><td>VNG ALB_Small</td></tr><tr><td>Listener</td><td>2</td><td><ul><li>1 listener với protocol HTTP và port 80</li><li>1 listener với protocol HTTPS và port 443</li></ul></td></tr><tr><td>Pool</td><td>1</td><td><ul><li>1 pool default protocol HTTP và algorithm ROUND ROBIN</li></ul></td></tr><tr><td>Health Check</td><td>1</td><td><ul><li>Sử dụng TCP để health check các member.</li></ul></td></tr></tbody></table>
-
-Ví dụ:
 
 {% hint style="info" %}
 Chú ý:

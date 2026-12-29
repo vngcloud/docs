@@ -781,7 +781,6 @@
   * [Charging Fee](vks/cach-tinh-gia.md)
   * [Reference](vks/reference/README.md)
     * [Kubernetes versions](vks/reference/phien-ban-ho-tro-kubernetes.md)
-    * [System Image](vks/reference/danh-sach-system-image-dang-ho-tro.md)
     * [Volume Types](vks/reference/volume-types/README.md)
       * [Volume Types at zone HCM-1C](vks/reference/volume-types/volume-types-at-zone-hcm-1c.md)
 * [AI Stack](ai-stack/README.md)

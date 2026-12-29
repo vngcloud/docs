@@ -49,7 +49,7 @@ helm install vngcloud-load-balancer-controller oci://vcr.vngcloud.vn/81-vks-publ
 kubectl -n kube-system get pod -l app.kubernetes.io/name=vngcloud-load-balancer-controller
 ```
 
-Ví dụ, trong hình dưới đây bạn đã cài đặt thành công vngcloud-controller-manager:
+Kết quả như sau là bạn đã cài đặt thành công vngcloud-controller-manager:
 
 ```bash
 NAME                                                              READY   STATUS    RESTARTS   AGE

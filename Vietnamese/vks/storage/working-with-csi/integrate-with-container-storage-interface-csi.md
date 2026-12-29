@@ -105,7 +105,7 @@ helm install vngcloud-blockstorage-csi-driver vks-helm-charts/vngcloud-blockstor
 kubectl get pods -n kube-system | grep vngcloud-csi-controller
 ```
 
-Ví dụ như ảnh bên dưới là bạn đã cài đặt thành công vngcloud-controller-manager:
+Kết quả như sau là bạn đã cài đặt thành công vngcloud-controller-manager:
 
 ```bash
 NAME                                           READY   STATUS    RESTARTS       AGE
@@ -220,8 +220,6 @@ Snapshot là phương pháp sao lưu giữ liệu với chi phí thấp, thuận
 
 **Bước 2:** Chọn **Activate Snapshot Service**.
 
-Ví dụ:
-
 #### **Cài đặt GreenNode Snapshot Controller**
 
 * Cài đặt Helm phiên bản từ 3.0 trở lên. Tham khảo tại [https://helm.sh/docs/intro/install/](https://helm.sh/docs/intro/install/) để biết cách cài đặt.
@@ -245,7 +243,7 @@ helm install vngcloud-snapshot-controller vks-helm-charts/vngcloud-snapshot-cont
 kubectl get pods -n kube-system
 ```
 
-Ví dụ như ảnh bên dưới là bạn đã cài đặt thành công vngcloud-controller-manager:
+Kết quả như sau là bạn đã cài đặt thành công vngcloud-controller-manager:
 
 ```
 NAME                                           READY   STATUS              RESTARTS       AGE

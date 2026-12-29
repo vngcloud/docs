@@ -51,7 +51,7 @@ To integrate CSI with Kubernetes cluster, follow these steps:
     ```
     kubectl get pods -n kube-system | grep vngcloud-csi-
     ```
-*   For example, in the image below you have successfully installed vngcloud-blockstorage-csi-driver:
+*   The following result means you have successfully installed vngcloud-blockstorage-csi-driver:
 
     ```
     NAME                                           READY   STATUS    RESTARTS       AGE
@@ -196,9 +196,7 @@ The following is a guide for you to deploy the nginx service on Kubernetes.
     kubectl apply -f persistent-volume.yaml
     ```
 
-At this time, the vServer system will automatically create a Volume corresponding to the yaml file above, for example:
-
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252F8svzf7rbhsyezgepb2x1%252Fimage.png%3Falt%3Dmedia%26token%3Dbdb7092a-4130-48a2-a86b-879b7a2f53e2&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=2952fe1e&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+At this time, the vServer system will automatically create a Volume corresponding to the yaml file above.
 
 ***
 
@@ -213,10 +211,6 @@ To be able to create Snapshots, you need to perform Activate Snapshot Service. Y
 **Step 1:** Visit [https://hcm-3.console.greennode.ai/vserver/block-store/snapshot/overview](https://hcm-3.console.greennode.ai/vserver/block-store/snapshot/overview)
 
 **Step 2:** Select **Activate Snapshot Service** .
-
-For example:
-
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FicsrvGVI2RNcZHyA3r8e%252Fimage.png%3Falt%3Dmedia%26token%3D7a126a23-ea0e-451b-82f3-b601ba34b652&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b652b4a3&#x26;sv=1" alt=""><figcaption></figcaption></figure>
 
 #### **Install GreenNode Snapshot Controller**
 
@@ -239,7 +233,7 @@ For example:
     kubectl get pods -n kube-system | grep snapshot-controller
     ```
 
-For example, in the image below you have successfully installed vngcloud-snapshot-controller:
+The following result means you have successfully installed vngcloud-snapshot-controller:
 
 ```
 NAME                                           READY   STATUS              RESTARTS       AGE

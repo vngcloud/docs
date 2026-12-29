@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Danh sách System Image đang hỗ trợ
 
 Danh sách System Image (dùng chung cho các zone) mà hệ thống VKS đang hỗ trợ:&#x20;
