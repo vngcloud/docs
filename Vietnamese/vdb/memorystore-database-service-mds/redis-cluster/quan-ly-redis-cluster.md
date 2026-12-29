@@ -213,6 +213,10 @@ Mỗi lần chỉnh sửa, bạn có thể thay đổi một hoặc nhiều para
 
 ## Giám sát cluster (Monitoring)
 
+{% hint style="info" %}
+Metric của Redis Cluster hiện khả dụng tại region HCM.
+{% endhint %}
+
 Khi bạn tạo Redis Cluster, hệ thống tự động thu thập metric của cluster qua vMonitor Platform và hiển thị ở tab **Monitor** trong trang chi tiết. Một số metric được bật sẵn, bạn không cần cấu hình thêm.
 
 Để xem metric:
@@ -238,6 +242,29 @@ Các biểu đồ chính có sẵn ở tab Monitor:
 
 * [Giám sát hoạt động vDB bằng vMonitor Platform](../../relational-database-service-rds/working-with-rds/giam-sat-hoat-dong-vdb-bang-vmonitor-platform.md)
 * [Danh sách metrics của vDB](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/metrics/danh-sach-metrics-ho-tro/danh-sach-metrics-cua-vdb.md#redis-cluster)
+
+---
+
+## Xem log của cluster
+
+Log của Redis Cluster được lưu trong một **log project** trên vMonitor Platform. Log chưa được bật sẵn, bạn cần gắn cluster với một log project trước khi xem.
+
+Để bật log:
+
+1. Truy cập [vMonitor Platform](https://vmonitor.console.greennode.ai/infrastructure/vdb-log), chọn **Infrastructure list** > **vDB - Log**.
+2. Tìm cluster trong danh sách, bật nút ở cột **Detailed monitoring**.
+3. Trong hộp thoại **Enable vDB monitoring**, chọn log project để lưu log của cluster. Nếu chưa có, chọn **Create a log project** để tạo mới.
+4. Chọn **Enable**. Cột **Monitoring status** của cluster chuyển sang **ACTIVE**.
+
+Để xem log:
+
+1. Trên vMonitor Platform, chọn **Log** > **Log search**.
+2. Chọn log project đã gắn với cluster ở ô **Project**, rồi chọn khoảng thời gian cần xem.
+
+Tham khảo thêm:
+
+* [Làm việc với Log Project](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/logs/lam-viec-voi-log-project/README.md)
+* [Search logs](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/logs/lam-viec-voi-log-search/search-logs.md)
 
 ---
 

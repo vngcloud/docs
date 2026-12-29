@@ -16,6 +16,16 @@ GreenNode adds **PostgreSQL 18** to PostgreSQL Cluster (RDS) and lets you view c
 
 ---
 
+## December 2026 - vDB Redis Cluster (MDS) — metric and log monitoring
+
+GreenNode lets you view the metrics and logs of Redis Cluster (MDS) through vMonitor Platform.
+
+* **Metrics in HCM:** the **Monitor** tab of the cluster detail page includes charts for connections, commands, CPU, memory, replication, and node status. You can build your own dashboards and create alarms on vMonitor Platform. Metrics are currently available in the HCM region only.
+* **Logs in HCM and HAN:** assign the cluster to a log project on vMonitor Platform to search its logs.
+* Learn more at [Manage a Redis Cluster](../memorystore-database-service-mds/redis-cluster/manage-redis-cluster.md).
+
+---
+
 ## November 2026 - vDB PostgreSQL Cluster (RDS) — Resize Instance Type and Multi-AZ in HAN
 
 GreenNode adds **Resize Instance Type** to PostgreSQL Cluster (RDS) and makes the **Multi-AZ** mode available in the HAN region.
