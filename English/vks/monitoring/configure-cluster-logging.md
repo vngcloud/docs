@@ -58,8 +58,6 @@ Only **Kafka Users** with produce permission (`produceAll` or `produceConsumeAll
 
 **Step 3:** At the **Logging configuration (optional)** step, turn on the **Enable control plane logging** toggle.
 
-<figure><img src="../../.gitbook/assets/Logging-config-cluster/create-cluster-enable-log.png" alt="Logging configuration step during Cluster creation"><figcaption><p>Enable Logging directly in the Cluster creation flow</p></figcaption></figure>
-
 **Step 4:** In the **Log Sources** block, select the Control Plane components to collect logs from: **Audit**, **API Server**, **Controller Manager**, **Scheduler**. You can select one or several sources.
 
 **Step 5:** In the **Log Destination** block, set **Sink type** to **OpenSearch** or **Kafka**, then fill in the matching connection details (see each field in section 6 below).
@@ -82,15 +80,9 @@ The **Logging configuration** step is optional. If you skip it, the Cluster is c
 
 **Step 3:** Turn the **Enable control plane logging** toggle on or off.
 
-<figure><img src="../../.gitbook/assets/Logging-config-cluster/edit-cluster-turn-on-log.png" alt="Logging configuration dialog with the toggle off"><figcaption><p>When the toggle is off, the whole sink configuration area is hidden</p></figcaption></figure>
-
 **Step 4:** With the toggle on, select your sources under **Log Sources** and configure the destination under **Log Destination**.
 
-<figure><img src="../../.gitbook/assets/Logging-config-cluster/detail-edit-log-2.png" alt="Log Sources and Log Destination configuration with Kafka sink type"><figcaption><p>Select log sources and destination — shown here with Kafka as the Sink type</p></figcaption></figure>
-
 **Step 5:** Enter the authentication details in the **Authentication** block. If **Sink type** is **OpenSearch**, also click **Test connection** to confirm connectivity before saving.
-
-<figure><img src="../../.gitbook/assets/Logging-config-cluster/detail-edit-log.png" alt="Log Destination block with OpenSearch sink type"><figcaption><p>With OpenSearch as the Sink type, enter the Username and Password of the OpenSearch Cluster</p></figcaption></figure>
 
 **Step 6:** Click **Save** to apply the configuration.
 

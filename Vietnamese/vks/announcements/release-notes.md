@@ -1,5 +1,16 @@
 # Release notes
 
+## Dec 29, 2026
+
+**Hỗ trợ Kubernetes 1.35.12, 1.36.8 và 1.37.4 tại region HCM**
+
+VKS đã hỗ trợ tạo cluster với các version Kubernetes 1.35.12, 1.36.8 và 1.37.4 trên hạ tầng VKS tại region HCM.
+
+Lưu ý:
+
+* Các cluster mới tạo chỉ hỗ trợ [Multi-AZ](../getting-started/khoi-tao-mot-multi-az-cluster.md). Bạn cần bật tính năng vDNS và **Platform Service Subnet** trên VPC của mình trước khi tạo cluster.
+* Cluster đang chạy trên hạ tầng hiện tại vẫn hoạt động bình thường, nhưng chưa thể nâng cấp lên Kubernetes 1.35 trở lên.
+
 ## Dec 23, 2026
 
 VKS cập nhật: hỗ trợ Kubernetes 1.34.13 và thay đổi khi tạo cluster.

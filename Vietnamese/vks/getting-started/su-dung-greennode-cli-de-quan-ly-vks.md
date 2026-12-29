@@ -108,13 +108,15 @@ Tuỳ chọn toàn cục (`--profile`, `--region`, `--output`, `--query`, `--end
 ```bash
 # 1. Tạo control plane
 grn vks create-cluster --name my-cluster \
-  --k8s-version v1.30.10-vks.1746550800 \
+  --k8s-version v1.37.4-vks.1797822000 \
   --network-type CILIUM_OVERLAY --cidr 192.168.0.0/16 \
-  --vpc-id <net-...> --subnet-id <sub-...>
+  --az-strategy MULTI \
+  --vpc-id <net-...> --list-subnet-ids <sub-1a-...>,<sub-1b-...>
 grn vks wait cluster-active --cluster-id <cls-...>
 
 # 2. Thêm node group
 grn vks create-nodegroup --cluster-id <cls-...> --name default \
+  --subnet-id <sub-1a-...> \
   --flavor-id <flv-...> --disk-type SSD --ssh-key-id <ssh-...> --num-nodes 2
 grn vks wait nodegroup-active --cluster-id <cls-...> --nodegroup-id <ng-...>
 
@@ -124,7 +126,7 @@ grn vks update-kubeconfig --cluster-id <cls-...>   # sau khi kubeconfig ACTIVE
 kubectl get nodes
 ```
 
-Xem `grn vks list-cluster-versions` để lấy `--k8s-version`; các ID còn lại (VPC, subnet, flavor, SSH key) lấy trên Console.
+Ví dụ trên tạo cluster Multi-AZ 1.37.4 tại region HCM, cần 2 subnet thuộc 2 AZ khác nhau. VPC cần bật vDNS và **Platform Service Subnet** trước, xem [điều kiện tạo Multi-AZ Cluster](khoi-tao-mot-multi-az-cluster.md). Xem `grn vks list-cluster-versions` để lấy `--k8s-version` mà tài khoản của bạn dùng được; các ID còn lại (VPC, subnet, flavor, SSH key) lấy trên Console.
 
 ***
 

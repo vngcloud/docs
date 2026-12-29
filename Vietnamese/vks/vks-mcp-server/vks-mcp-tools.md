@@ -49,7 +49,7 @@ VKS MCP Server cung cấp bộ tool để quản lý và tự động hóa tài 
     * `body` (required, object `CreateClusterComboDto`): Cấu hình cluster.
       * `name` (required, string): Tên cluster (5–20 ký tự: chữ thường + số + gạch nối; đầu/cuối là chữ/số).
       * `version` (required, string): Kubernetes version (từ `list_cluster_versions`).
-      * `networkType` (required, enum `CILIUM_OVERLAY`|`CILIUM_NATIVE_ROUTING`|`TIGERA`): Network type.
+      * `networkType` (required, enum `CILIUM_OVERLAY`|`CILIUM_NATIVE_ROUTING`): Network type.
       * `vpcId` (required, string): VPC ID (từ `list_vpcs`).
       * `releaseChannel` (optional, enum `RAPID`|`STABLE`, default `STABLE`): Release channel.
       * `enablePrivateCluster` (optional, bool, default `false`): Cluster private hay không.
@@ -59,7 +59,7 @@ VKS MCP Server cung cấp bộ tool để quản lý và tự động hóa tài 
       * `azStrategy` (optional, enum `SINGLE`|`MULTI`, default `SINGLE`): Availability-zone strategy. `MULTI` cần VPC đã bật vDNS.
       * `description` (optional, string ≤255): Mô tả — ASCII only (chữ, số, khoảng trắng và `-_.@`; không dấu tiếng Việt).
       * `subnetId` (optional, string): Subnet ID (từ `list_subnets`).
-      * `cidr` (optional, string): Bắt buộc khi networkType là `CILIUM_OVERLAY` hoặc `TIGERA`.
+      * `cidr` (optional, string): Bắt buộc khi networkType là `CILIUM_OVERLAY`.
       * `listSubnetIds` (optional, string\[]): Danh sách subnet ID cho cluster.
       * `nodeNetmaskSize` (optional, int): Node netmask size.
       * `autoUpgradeConfig` (optional, object): Lịch auto-upgrade.

@@ -10,7 +10,7 @@ description: "A model must be enabled for your account before your API keys can 
 | --- | --- |
 | An API key | Create at least one key first. See [API keys](api-keys.md). |
 | Billing is activated | Prepaid accounts must also add quota before enabling; postpaid accounts can enable and use models right away. See [Billing & pricing](../pricing.md). |
-| The model is still offered | A retired model cannot be enabled. |
+| The model is still offered | A retired model cannot be enabled. See [Model lifecycle](../model-lifecycle.md). |
 
 ## Enable or disable
 

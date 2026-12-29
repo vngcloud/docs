@@ -186,8 +186,6 @@ Cluster of 20 nodes, `Unhealthy Range = [2-5]`:
 | **Max Unhealthy** | `40%`         | Stop replacement when more than 40% of nodes are faulty |
 | **Timeout**       | `5`           | Wait 5 minutes before marking a node as unhealthy       |
 
-<figure><img src="../../.gitbook/assets/vks-auto-healing-create.png" alt="Auto Healing configuration form when creating cluster"><figcaption></figcaption></figure>
-
 4. Click **Create** to create the cluster
 
 {% hint style="info" %}
@@ -203,16 +201,12 @@ If you skip the Auto Healing section, the system automatically enables it with d
 1. Select **VKS** → **Clusters**
 2. Click the name of the cluster you want to update
 
-<figure><img src="../../.gitbook/assets/vks-auto-healing-edit-1.png" alt="Cluster detail page showing Auto Healing row with Edit button"><figcaption></figcaption></figure>
-
 **Step 2: Edit the Auto Healing configuration**
 
 > _IAM-user accounts require the `UpdateAutoHealingConfig` permission — see **Note for IAM-user accounts** at the top of this page._
 
 1. Locate the **Auto Healing** row on the Cluster details page → click **Edit**
 2. Update the parameters as needed
-
-<figure><img src="../../.gitbook/assets/vks-auto-healing-edit-2.png" alt="Edit Auto Healing dialog"><figcaption></figcaption></figure>
 
 3. Click **Save** to apply the changes
 

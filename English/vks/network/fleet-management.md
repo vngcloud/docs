@@ -35,7 +35,7 @@ Follow these instructions to create a Fleet and manage traffic distribution with
 
 **Step 6:** Select the cluster list you want to add to the fleet and select **Register** .
 
-**Step 7:** In the list of added **Clusters , you need to specify a cluster** as **host** . The remaining **Clusters will be members** . For example, in the picture, I specify the cluster named demo-fleet-03 as host and the cluster named demo-cluster-04 as member.
+**Step 7:** In the list of added **Clusters , you need to specify a cluster** as **host** . The remaining **Clusters will be members** . For example, I specify the cluster named demo-fleet-03 as host and the cluster named demo-cluster-04 as member.
 
 **Step 8:** Select the type of **Traffic flow** you want, depending on the **Network type** of the **cluster** you have selected, the type of **Traffic flow** you can choose will be displayed accordingly.
 

@@ -11,7 +11,7 @@ Currently, our VKS system has supported you to upgrade Control Plane Version, yo
 
 **Step 2: At the Overview** screen , select the **Kubernetes Cluster menu.**
 
-**Step 3:** Select the icon ![](https://docs.vngcloud.vn/\~gitbook/image?url=https%3A%2F%2Fdocs-admin.vngcloud.vn%2Fdownload%2Fthumbnails%2F73762076%2Fimage2024-4-16\_15-51-55.png%3Fversion%3D1%26modificationDate%3D1713257518000%26api%3Dv2\&width=40\&dpr=4\&quality=100\&sign=25aa6095\&sv=1)and select **Upgrade control plane version** to upgrade the control plane version.
+**Step 3:** Select the 3-dot icon and select **Upgrade control plane version** to upgrade the control plane version.
 
 **Step 4:** You can select a new version for the control plane. The new version needs to be valid and compatible with the current version of the cluster. Specifically: you can choose:
 

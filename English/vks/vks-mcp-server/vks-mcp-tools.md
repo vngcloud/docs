@@ -47,7 +47,7 @@ VKS MCP Server provides tools to manage and automate **VKS — GreenNode Kuberne
     * `body` (required, object `CreateClusterComboDto`): Cluster configuration.
       * `name` (required, string): Cluster name (5–20 chars: lowercase letters + digits + hyphens; letter/digit at both ends).
       * `version` (required, string): Kubernetes version (from `list_cluster_versions`).
-      * `networkType` (required, enum `CILIUM_OVERLAY`|`CILIUM_NATIVE_ROUTING`|`TIGERA`): Network type.
+      * `networkType` (required, enum `CILIUM_OVERLAY`|`CILIUM_NATIVE_ROUTING`): Network type.
       * `vpcId` (required, string): VPC ID (from `list_vpcs`).
       * `releaseChannel` (optional, enum `RAPID`|`STABLE`, default `STABLE`): Release channel.
       * `enablePrivateCluster` (optional, bool, default `false`): Whether the cluster is private.
@@ -57,7 +57,7 @@ VKS MCP Server provides tools to manage and automate **VKS — GreenNode Kuberne
       * `azStrategy` (optional, enum `SINGLE`|`MULTI`, default `SINGLE`): Availability-zone strategy. `MULTI` requires a vDNS-enabled VPC.
       * `description` (optional, string ≤255): Description — ASCII only (letters, digits, spaces and `-_.@`; no accented characters).
       * `subnetId` (optional, string): Subnet ID (from `list_subnets`).
-      * `cidr` (optional, string): Required when networkType is `CILIUM_OVERLAY` or `TIGERA`.
+      * `cidr` (optional, string): Required when networkType is `CILIUM_OVERLAY`.
       * `listSubnetIds` (optional, string\[]): Subnet IDs for the cluster.
       * `nodeNetmaskSize` (optional, int): Node netmask size.
       * `autoUpgradeConfig` (optional, object): Auto-upgrade schedule.

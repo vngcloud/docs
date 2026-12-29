@@ -186,8 +186,6 @@ Cluster 20 node, `Unhealthy Range = [2-5]`:
 | **Max Unhealthy** | `40%` | Tối đa 40% Node unhealthy trước khi dừng thay thế |
 | **Timeout** | `5` | Chờ 5 phút trước khi coi Node là unhealthy |
 
-<figure><img src="../../.gitbook/assets/vks-auto-healing-create.png" alt="Auto Healing configuration form when creating cluster"><figcaption></figcaption></figure>
-
 4. Nhấn **Create** để tạo cluster
 
 {% hint style="info" %}
@@ -203,16 +201,12 @@ Nếu bỏ qua mục Auto Healing, hệ thống tự động bật với cấu h
 1. Chọn **VKS** → **Clusters**
 2. Nhấn vào tên cluster cần cập nhật
 
-<figure><img src="../../.gitbook/assets/vks-auto-healing-edit-1.png" alt="Cluster detail page showing Auto Healing row with Edit button"><figcaption></figcaption></figure>
-
 **Bước 2: Chỉnh sửa cấu hình Auto Healing**
 
 > _Account **IAM-user** cần quyền `UpdateAutoHealingConfig` — xem **Lưu ý cho account IAM-user** ở đầu trang._
 
 1. Tìm mục **Auto Healing** trong trang chi tiết Cluster → nhấn **Edit**
 2. Cập nhật các tham số theo nhu cầu
-
-<figure><img src="../../.gitbook/assets/vks-auto-healing-edit-2.png" alt="Edit Auto Healing dialog"><figcaption></figcaption></figure>
 
 3. Nhấn **Save** để lưu thay đổi
 

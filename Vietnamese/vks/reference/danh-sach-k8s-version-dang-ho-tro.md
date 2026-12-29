@@ -1,6 +1,25 @@
 # Danh sách K8S version đang hỗ trợ
 
-Danh sách K8S version mà VKS đang hỗ trợ:
+## Phiên bản dùng để tạo cluster mới
 
-<table><thead><tr><th width="148.0909423828125">Release channel</th><th width="264.4547119140625">K8S version</th><th>Image type</th></tr></thead><tbody><tr><td>Rapid</td><td>v1.29.1-vks.1724605200</td><td><ul><li>Container-Optimized OS with containerd beta.</li><li>Ubuntu with containerd.</li></ul></td></tr><tr><td>Stable</td><td>v1.30.10-vks.1746550800</td><td><ul><li>Container-Optimized OS with containerd beta.</li></ul><ul><li>Ubuntu with containerd.</li></ul></td></tr><tr><td>Stable</td><td>v1.29.13-vks.1740045600</td><td><p></p><ul><li>Container-Optimized OS with containerd beta.</li></ul><ul><li>Ubuntu with containerd.</li></ul></td></tr><tr><td>Stable</td><td>v1.29.1-vks.1724605200</td><td><ul><li>Container-Optimized OS with containerd beta.</li></ul><ul><li>Ubuntu with containerd.</li></ul></td></tr></tbody></table>
+| K8S version | Region HCM | Region HAN | Ghi chú |
+|---|---|---|---|
+| `v1.37.4-vks.1797822000` | Có | Chưa hỗ trợ | Chỉ trên hạ tầng VKS mới, chỉ Multi-AZ |
+| `v1.36.8-vks.1797822000` | Có | Chưa hỗ trợ | Chỉ trên hạ tầng VKS mới, chỉ Multi-AZ |
+| `v1.35.12-vks.1797822000` | Có | Chưa hỗ trợ | Chỉ trên hạ tầng VKS mới, chỉ Multi-AZ |
+| `v1.34.13` | Có | Có | |
+| `v1.33.13-vks.1796983200` | Có | Có | |
+| `v1.32.9-vks.1779266460` | Có | Có | |
 
+Phiên bản bạn chọn được phụ thuộc vào hạ tầng mà tài khoản được cấp. Để xem đúng danh sách của tài khoản, mở màn hình tạo cluster trên VKS Portal hoặc chạy `grn vks list-cluster-versions`.
+
+## Phiên bản đã ngừng tạo mới
+
+Cluster đang chạy các phiên bản này vẫn hoạt động bình thường.
+
+| K8S version | Ngừng tạo mới từ |
+|---|---|
+| `v1.31.13-vks.1779266460` | 23/12/2026 |
+| `v1.30.10-vks.1746550800` | 14/12/2026 |
+
+Để chuyển sang phiên bản mới hơn, xem [Upgrade Kubernetes Version](../upgrade-kubernetes-version/).

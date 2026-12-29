@@ -38,9 +38,13 @@ variable "client_secret" {
 }
 ```
 
+{% hint style="info" %}
+The HCM examples create a Multi-AZ 1.37.4 cluster on the new VKS infrastructure. Enable vDNS and the **Platform Service Subnet** on the VPC first, see the [Multi-AZ Cluster prerequisites](create-a-multi-az-cluster.md). If 1.37.4 is not available to your account, choose another version from the [Kubernetes versions](../reference/phien-ban-ho-tro-kubernetes.md) page.
+{% endhint %}
+
 * The file `main.tf:`in this example I initialize a Cluster and a Node Group has the following information:
   * Cluster name: my-cluster
-  * K8S Version: v1.28.8
+  * K8S Version: v1.37.4
   * Mode: Public Cluster and Public Node Group
   * Node Group name: my-nodegroup
   * Turn on AutoScaling: scale from 0 to 5 nodes
@@ -50,9 +54,10 @@ variable "client_secret" {
 * In the main.tf file, to initialize a cluster with a node group, you must pass in the following parameters:
 
 ```
-  vpc_id    = "net-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
-  subnet_id = "sub-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
-  ssh_key_id= "ssh-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
+  vpc_id          = "net-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
+  subnet_id       = "sub-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"   # Single-AZ clusters and every Node Group
+  list_subnet_ids = ["sub-xxxxxxxxxx","sub-yyyyyyyyyy"]          # Multi-AZ clusters, with az_strategy = "MULTI"
+  ssh_key_id      = "ssh-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
 ```
 
 * The sample file `main.tf`helps you create Cluster and Node Group according to the configuration above:
@@ -62,7 +67,7 @@ terraform {
   required_providers {
     vngcloud = {
       source  = "vngcloud/vngcloud"
-      version = "1.2.2"
+      version = "1.3.25"
     }
   }
 }
@@ -78,12 +83,13 @@ provider "vngcloud" {
 resource "vngcloud_vks_cluster" "primary" {
   name      = "my-cluster"
   description = "VNGCLOUD uses terraform"
-  version = "v1.28.8"
+  version = "v1.37.4-vks.1797822000"
   cidr      = "172.16.0.0/16"
   enable_private_cluster = false
-  network_type = "CALICO"
+  network_type = "CILIUM_OVERLAY"
   vpc_id    = "net-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
-  subnet_id = "sub-xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"
+  az_strategy = "MULTI"
+  list_subnet_ids = ["sub-xxxxxxxxxx","sub-yyyyyyyyyy"]
   enabled_load_balancer_plugin = true
   enabled_block_store_csi_plugin = true
 }
@@ -91,7 +97,7 @@ resource "vngcloud_vks_cluster" "primary" {
 resource "vngcloud_vks_cluster_node_group" "primary" {
   cluster_id= vngcloud_vks_cluster.primary.id
   name= "my-nodegroup"
-  num_nodes
+  num_nodes = 3
   auto_scale_config {
     min_size = 0
     max_size = 5
@@ -99,9 +105,9 @@ resource "vngcloud_vks_cluster_node_group" "primary" {
   upgrade_config {
     strategy = "SURGE"
     max_surge = 1
- max_unavailable = 0
+    max_unavailable = 0
   }
-  image_id = "img-983d55cf-9b5b-44cf-aa72-23f3b25d43ce"
+  subnet_id = "sub-xxxxxxxxxx"
   flavor_id = "flav-9e88cfb4-ec31-4ad4-8ba5-243459f6dc4b"
   disk_size = 20
   disk_type = "vtype-61c3fc5b-f4e9-45b4-8957-8aa7b6029018"

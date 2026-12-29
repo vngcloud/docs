@@ -52,6 +52,7 @@ Các quy tắc sau áp dụng cho cả nâng cấp thủ công và tự động:
    Ví dụ: Control Plane 1.32, Node Group 1.31 → phải nâng Node Group lên 1.32 trước khi nâng Control Plane lên 1.33.
 4. **Không hạ cấp.** Sau khi nâng cấp thành công, không thể quay về phiên bản cũ. Hãy thử trên cluster test trước khi nâng cấp cluster production.
 5. Trong cùng một phiên bản Kubernetes (cùng `x.y.z`), chỉ có thể chuyển sang **bản build VKS mới hơn**.
+6. **Cluster 1.34 trở xuống chưa nâng cấp được lên 1.35.12, 1.36.8, 1.37.4.** GreenNode sẽ thông báo khi có kế hoạch nâng cấp. Cluster 1.35.12 nâng được lên 1.36.8 rồi 1.37.4.
 
 ***
 

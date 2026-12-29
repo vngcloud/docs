@@ -108,13 +108,15 @@ Global options (`--profile`, `--region`, `--output`, `--query`, `--endpoint-url`
 ```bash
 # 1. Create the control plane
 grn vks create-cluster --name my-cluster \
-  --k8s-version v1.30.10-vks.1746550800 \
+  --k8s-version v1.37.4-vks.1797822000 \
   --network-type CILIUM_OVERLAY --cidr 192.168.0.0/16 \
-  --vpc-id <net-...> --subnet-id <sub-...>
+  --az-strategy MULTI \
+  --vpc-id <net-...> --list-subnet-ids <sub-1a-...>,<sub-1b-...>
 grn vks wait cluster-active --cluster-id <cls-...>
 
 # 2. Add a node group
 grn vks create-nodegroup --cluster-id <cls-...> --name default \
+  --subnet-id <sub-1a-...> \
   --flavor-id <flv-...> --disk-type SSD --ssh-key-id <ssh-...> --num-nodes 2
 grn vks wait nodegroup-active --cluster-id <cls-...> --nodegroup-id <ng-...>
 
@@ -124,7 +126,7 @@ grn vks update-kubeconfig --cluster-id <cls-...>   # after the kubeconfig is ACT
 kubectl get nodes
 ```
 
-Use `grn vks list-cluster-versions` to get `--k8s-version`; the remaining IDs (VPC, subnet, flavor, SSH key) come from the Console.
+The example creates a Multi-AZ 1.37.4 cluster in the HCM region and needs 2 subnets in 2 different AZs. Enable vDNS and the **Platform Service Subnet** on the VPC first, see the [Multi-AZ Cluster prerequisites](create-a-multi-az-cluster.md). Use `grn vks list-cluster-versions` to get a `--k8s-version` available to your account; the remaining IDs (VPC, subnet, flavor, SSH key) come from the Console.
 
 ***
 
