@@ -126,7 +126,7 @@ grn vks update-kubeconfig --cluster-id <cls-...>   # after the kubeconfig is ACT
 kubectl get nodes
 ```
 
-The example creates a Multi-AZ 1.37 cluster in the HCM region and needs 2 subnets in 2 different AZs. Enable vDNS and the **Platform Service Subnet** on the VPC first, see the [Multi-AZ Cluster prerequisites](create-a-multi-az-cluster.md). Use `grn vks list-cluster-versions` to get a `--k8s-version` available to your account; the remaining IDs (VPC, subnet, flavor, SSH key) come from the Console.
+The example creates a Multi-AZ 1.37.4 cluster in the HCM region and needs 2 subnets in 2 different AZs. Enable vDNS and the **Platform Service Subnet** on the VPC first, see the [Multi-AZ Cluster prerequisites](create-a-multi-az-cluster.md). Use `grn vks list-cluster-versions` to get a `--k8s-version` available to your account; the remaining IDs (VPC, subnet, flavor, SSH key) come from the Console.
 
 ***
 

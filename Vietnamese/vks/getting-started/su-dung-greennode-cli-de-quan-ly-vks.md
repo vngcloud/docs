@@ -126,7 +126,7 @@ grn vks update-kubeconfig --cluster-id <cls-...>   # sau khi kubeconfig ACTIVE
 kubectl get nodes
 ```
 
-Ví dụ trên tạo cluster Multi-AZ 1.37 tại region HCM, cần 2 subnet thuộc 2 AZ khác nhau. VPC cần bật vDNS và **Platform Service Subnet** trước, xem [điều kiện tạo Multi-AZ Cluster](khoi-tao-mot-multi-az-cluster.md). Xem `grn vks list-cluster-versions` để lấy `--k8s-version` mà tài khoản của bạn dùng được; các ID còn lại (VPC, subnet, flavor, SSH key) lấy trên Console.
+Ví dụ trên tạo cluster Multi-AZ 1.37.4 tại region HCM, cần 2 subnet thuộc 2 AZ khác nhau. VPC cần bật vDNS và **Platform Service Subnet** trước, xem [điều kiện tạo Multi-AZ Cluster](khoi-tao-mot-multi-az-cluster.md). Xem `grn vks list-cluster-versions` để lấy `--k8s-version` mà tài khoản của bạn dùng được; các ID còn lại (VPC, subnet, flavor, SSH key) lấy trên Console.
 
 ***
 

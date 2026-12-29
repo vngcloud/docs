@@ -2,7 +2,7 @@
 
 ## Dec 29, 2026
 
-**Hỗ trợ Kubernetes 1.35, 1.36 và 1.37 tại region HCM**
+**Hỗ trợ Kubernetes 1.35.12, 1.36.8 và 1.37.4 tại region HCM**
 
 VKS đã hỗ trợ tạo cluster với các version Kubernetes 1.35.12, 1.36.8 và 1.37.4 trên hạ tầng VKS tại region HCM.
 
