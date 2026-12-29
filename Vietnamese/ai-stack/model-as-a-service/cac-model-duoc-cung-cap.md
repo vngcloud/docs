@@ -3,7 +3,7 @@
 MaaS API cung cấp quyền truy cập vào các họ mô hình như Qwen, DeepSeek, GLM, Kimi, MiniMax, Gemma… Danh sách đầy đủ ở bên dưới.
 
 {% hint style="info" %}
-Danh mục model bên dưới gồm model do GreenNode self-host và model third-party đã ký hợp đồng chính thức. Xem các lần thay đổi danh mục tại [Release Notes](../release-notes.md) và nguyên tắc tính phí tại [Cách tính phí](cach-tinh-phi.md).
+Danh mục model bên dưới gồm model do GreenNode self-host và model third-party đã ký hợp đồng chính thức. Xem các lần thay đổi danh mục tại [Release Notes](../release-notes.md), chính sách ngừng cung cấp tại [Vòng đời model](vong-doi-model.md) và nguyên tắc tính phí tại [Cách tính phí](cach-tinh-phi.md).
 {% endhint %}
 
 ### Rate limit

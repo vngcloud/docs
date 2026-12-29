@@ -3,7 +3,7 @@
 The MaaS API provides access to model families such as Qwen, DeepSeek, GLM, Kimi, MiniMax, Gemma and more. See the full list below.
 
 {% hint style="info" %}
-The model catalog below covers models self-hosted by GreenNode and third-party models under official contracts. See catalog changes in [Release Notes](../release-notes.md) and the billing rules in [Pricing](pricing.md).
+The model catalog below covers models self-hosted by GreenNode and third-party models under official contracts. See catalog changes in [Release Notes](../release-notes.md), the retirement policy in [Model lifecycle](model-lifecycle.md) and the billing rules in [Pricing](pricing.md).
 {% endhint %}
 
 ### Rate limits

@@ -10,7 +10,7 @@ description: "Model phải được bật cho tài khoản thì API key mới g�
 | --- | --- |
 | Có API key | Tạo ít nhất một key trước. Xem [API key](api-keys.md). |
 | Đã kích hoạt billing | Tài khoản trả trước phải nạp thêm quota trước khi bật; tài khoản trả sau bật và dùng được ngay. Xem [Billing & giá](../cach-tinh-phi.md). |
-| Model còn được cung cấp | Model đã ngừng cung cấp không bật được. |
+| Model còn được cung cấp | Model đã ngừng cung cấp không bật được. Xem [Vòng đời model](../vong-doi-model.md). |
 
 ## Cách bật / tắt
 
