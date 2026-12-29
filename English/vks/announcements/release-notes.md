@@ -2,7 +2,7 @@
 
 ## Dec 29, 2026
 
-**Kubernetes 1.35, 1.36 and 1.37 support in the HCM region**
+**Kubernetes 1.35.12, 1.36.8 and 1.37.4 support in the HCM region**
 
 VKS now supports creating clusters with Kubernetes 1.35.12, 1.36.8 and 1.37.4 on VKS infrastructure in the HCM region.
 

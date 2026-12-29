@@ -88,7 +88,7 @@ resource "vngcloud_vks_cluster" "primary" {
 {% endhint %}
 
 {% hint style="info" %}
-The HCM examples create a Multi-AZ 1.37 cluster on the new VKS infrastructure. Enable vDNS and the **Platform Service Subnet** on the VPC first, see the [Multi-AZ Cluster prerequisites](getting-started/create-a-multi-az-cluster.md). If 1.37 is not available to your account, choose another version from the [Kubernetes versions](reference/phien-ban-ho-tro-kubernetes.md) page.
+The HCM examples create a Multi-AZ 1.37.4 cluster on the new VKS infrastructure. Enable vDNS and the **Platform Service Subnet** on the VPC first, see the [Multi-AZ Cluster prerequisites](getting-started/create-a-multi-az-cluster.md). If 1.37.4 is not available to your account, choose another version from the [Kubernetes versions](reference/phien-ban-ho-tro-kubernetes.md) page.
 {% endhint %}
 
 **Example 1:**

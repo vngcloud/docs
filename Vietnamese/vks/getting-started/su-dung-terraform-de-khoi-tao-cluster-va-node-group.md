@@ -54,7 +54,7 @@ variable "client_secret" {
 {% endhint %}
 
 {% hint style="info" %}
-Ví dụ cho region HCM tạo cluster Multi-AZ 1.37 trên hạ tầng VKS mới. VPC cần bật vDNS và **Platform Service Subnet** trước, xem [điều kiện tạo Multi-AZ Cluster](khoi-tao-mot-multi-az-cluster.md). Nếu tài khoản của bạn chưa dùng được 1.37, hãy chọn một phiên bản khác trong [danh sách K8S version đang hỗ trợ](../reference/danh-sach-k8s-version-dang-ho-tro.md).
+Ví dụ cho region HCM tạo cluster Multi-AZ 1.37.4 trên hạ tầng VKS mới. VPC cần bật vDNS và **Platform Service Subnet** trước, xem [điều kiện tạo Multi-AZ Cluster](khoi-tao-mot-multi-az-cluster.md). Nếu tài khoản của bạn chưa dùng được 1.37.4, hãy chọn một phiên bản khác trong [danh sách K8S version đang hỗ trợ](../reference/danh-sach-k8s-version-dang-ho-tro.md).
 {% endhint %}
 
 * Với **Region HCM:**

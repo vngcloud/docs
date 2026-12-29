@@ -39,7 +39,7 @@ variable "client_secret" {
 ```
 
 {% hint style="info" %}
-The HCM examples create a Multi-AZ 1.37 cluster on the new VKS infrastructure. Enable vDNS and the **Platform Service Subnet** on the VPC first, see the [Multi-AZ Cluster prerequisites](create-a-multi-az-cluster.md). If 1.37 is not available to your account, choose another version from the [Kubernetes versions](../reference/phien-ban-ho-tro-kubernetes.md) page.
+The HCM examples create a Multi-AZ 1.37.4 cluster on the new VKS infrastructure. Enable vDNS and the **Platform Service Subnet** on the VPC first, see the [Multi-AZ Cluster prerequisites](create-a-multi-az-cluster.md). If 1.37.4 is not available to your account, choose another version from the [Kubernetes versions](../reference/phien-ban-ho-tro-kubernetes.md) page.
 {% endhint %}
 
 * The file `main.tf:`in this example I initialize a Cluster and a Node Group has the following information:
