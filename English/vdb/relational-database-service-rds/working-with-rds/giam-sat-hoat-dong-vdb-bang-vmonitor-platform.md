@@ -20,6 +20,15 @@ The vDB metrics support the following dimensions to filter metrics by specific v
 * **version**: Version of the engine.
 * **zone**: Zone of the resource (e.g., HCM-03).
 
+For PostgreSQL Cluster and Redis Cluster, metric names start with `vdb.pg.` and `vdb.rd.`, and the metrics support the following dimensions:
+
+* **cluster\_id**: ID of the cluster.
+* **cluster\_name**: Name of the cluster.
+* **node\_name**: Name of a node in the cluster, available on node-level metrics.
+* **region**, **zone**: Region and zone of the cluster.
+
+See the dimensions of each metric in [List vDB's metrics](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/metrics/danh-sach-metrics-ho-tro/danh-sach-metrics-cua-vdb.md).
+
 You can also create alarms based on these metrics. **Set Alarms for Metrics**
 
 For critical vDB instances, GreenNode recommends creating at least the following alarms:

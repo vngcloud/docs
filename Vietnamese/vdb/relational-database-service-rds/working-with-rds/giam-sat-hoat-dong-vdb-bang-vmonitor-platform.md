@@ -22,6 +22,15 @@ Các metric của vDB hỗ trợ tập dimension sau giúp bạn filter metric c
 * version: phiên bản của Engine.
 * zone: Zone của resource như HCM-03.
 
+Với PostgreSQL Cluster và Redis Cluster, tên metric bắt đầu bằng `vdb.pg.` và `vdb.rd.`, và dùng tập dimension sau:
+
+* cluster\_id: ID của cluster.
+* cluster\_name: Tên của cluster.
+* node\_name: Tên node trong cluster, có ở các metric theo node.
+* region, zone: Region và Zone của cluster.
+
+Xem dimension của từng metric tại [Danh sách metrics của vDB](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/metrics/danh-sach-metrics-ho-tro/danh-sach-metrics-cua-vdb.md).
+
 <br>
 
 Bạn cũng có thể tạo các alarm với các metric này. [Thiết lập cảnh báo cho Metric](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/alarm/metric-alarm.md)
