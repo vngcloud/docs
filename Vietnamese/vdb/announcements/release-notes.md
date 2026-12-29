@@ -4,6 +4,18 @@ Tổng hợp các bản cập nhật và tính năng mới của tất cả các
 
 ***
 
+## Tháng 12, 2026 - vDB PostgreSQL Cluster (RDS) — PostgreSQL 18, giám sát metric và log
+
+GreenNode bổ sung **PostgreSQL 18** cho PostgreSQL Cluster (RDS), đồng thời cho phép xem metric và log của cluster qua vMonitor Platform. Các tính năng khả dụng tại cả hai region **HCM** và **HAN**.
+
+* **PostgreSQL 18:** chọn PostgreSQL 18 tại trường **Engine Version** khi khởi tạo cluster. Các cluster đang chạy version cũ vẫn hoạt động như trước.
+* **Metric:** tab **Monitor** trong trang chi tiết cluster có sẵn biểu đồ về kết nối, bộ nhớ, cache, replication và tài nguyên của từng node. Bạn có thể tự vẽ dashboard và tạo cảnh báo trên vMonitor Platform.
+* **Log:** gắn cluster với một log project trên vMonitor Platform để tìm kiếm log của cluster, gồm log lỗi và log đăng nhập thất bại.
+* **pg_cron tại HAN:** extension pg_cron khả dụng tại cả region HCM và HAN.
+* Tìm hiểu thêm tại [Khởi tạo và Quản lý PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-va-quan-ly-postgresql-cluster.md) và [PostgreSQL Cluster Extensions](../relational-database-service-rds/postgresql/postgresql-cluster/cac-extension-duoc-ho-tro-cho-cluster.md).
+
+---
+
 ## Tháng 11, 2026 - vDB PostgreSQL Cluster (RDS) — Resize Instance Type và Multi-AZ tại HAN
 
 GreenNode bổ sung tính năng **Resize Instance Type** cho PostgreSQL Cluster (RDS) và mở chế độ **Multi-AZ** tại region HAN.
