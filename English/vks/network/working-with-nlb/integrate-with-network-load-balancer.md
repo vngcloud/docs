@@ -74,7 +74,7 @@ helm install  vngcloud-controller-manager vks-helm-charts/vngcloud-controller-ma
 kubectl get pods -n kube-system | grep vngcloud-controller-manager
 ```
 
-For example, in the image below you have successfully installed vngcloud-controller-manager:
+The following result means you have successfully installed vngcloud-controller-manager:
 
 ```
 NAME                                          READY   STATUS    RESTARTS      AGE
@@ -391,9 +391,7 @@ NAME                             READY   STATUS              RESTARTS   AGE   IP
 pod/nginx-app-7f45b65946-bmrcf   0/1     ContainerCreating   0          2s    <none>   ng-e0fc7245-0c6e-4336-abcc-31a70eeed71d-46179   <none>           <non
 ```
 
-At this point, the vLB system will automatically create a corresponding LB for the deployed nginx app, for example:
-
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FzD11c32iEIzE2hnbzbrv%252Fimage.png%3Falt%3Dmedia%26token%3D8010e3b8-fb5b-428a-9940-e7ff245895d2&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=58607080&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+At this point, the vLB system will automatically create a corresponding LB for the deployed nginx app.
 
 ### **Step 3: To access the just exported nginx app, you can use the URL with the format:**
 
@@ -405,4 +403,4 @@ You can get Load Balancer Public Endpoint information at the vLB interface. Spec
 
 For example, below I have successfully accessed the nginx app with the address: [http://180.93.181.20/](http://180.93.181.20/)
 
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FWRLfY9NlcRgvi7B2c3b7%252Fimage.png%3Falt%3Dmedia%26token%3D9aea9889-1f6f-478a-889e-8b936c2b3bb6&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b1f9d46b&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FWRLfY9NlcRgvi7B2c3b7%2Fimage.png?alt=media" alt=""><figcaption></figcaption></figure>

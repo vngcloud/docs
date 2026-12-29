@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # System Image
 
 Below is a list of System Images that the VKS system currently supports:

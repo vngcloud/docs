@@ -52,6 +52,7 @@ The following rules apply to both manual and automatic upgrades:
    Example: Control Plane 1.32, Node Group 1.31 → upgrade the Node Group to 1.32 before upgrading the Control Plane to 1.33.
 4. **No downgrade.** Once an upgrade succeeds, you cannot go back to the old version. Try it on a test cluster before upgrading a production cluster.
 5. Within the same Kubernetes version (same `x.y.z`), you can only move to a **newer VKS build**.
+6. **Clusters on 1.34 or earlier cannot be upgraded to 1.35, 1.36, or 1.37 yet.** GreenNode will announce the upgrade plan when it is available. A 1.35 cluster can be upgraded to 1.36, then to 1.37.
 
 ***
 

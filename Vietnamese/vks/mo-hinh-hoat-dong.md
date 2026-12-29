@@ -25,6 +25,7 @@ Khi bạn khởi tạo một **Private Cluster với Public/ Private Node Group*
 **Multi-AZ Cluster** là tùy chọn triển khai Control Plane trên **nhiều Availability Zone (AZ)**, đảm bảo **High Availability (HA)** cho cluster của bạn. Khi một AZ gặp sự cố, Control Plane vẫn tiếp tục hoạt động bình thường nhờ các instance dự phòng tại các AZ khác.
 
 * Multi-AZ **không phải** là một loại cluster riêng biệt — đây là tùy chọn về **Control Plane Availability** (Single-AZ hoặc Multi-AZ) có thể kết hợp với cả **Public Cluster** và **Private Cluster**.
+* Trên hạ tầng VKS mới, mọi cluster đều là Multi-AZ, không có tùy chọn Single-AZ.
 * Khi chọn Multi-AZ, VPC phải bật DNS và bạn cần chọn tối thiểu 2 subnet thuộc 2 AZ khác nhau cho Control Plane.
 * Tham khảo chi tiết tại [Multi-AZ Control Plane](clusters/multi-az-control-plane.md).
 
@@ -41,7 +42,7 @@ Kết hợp các lựa chọn này để phù hợp với nhu cầu của bạn:
 
 | Kết hợp                               | Phù hợp cho                          |
 | ------------------------------------- | ------------------------------------ |
-| Public Cluster + Single-AZ (mặc định) | Dev/Test, ứng dụng không yêu cầu HA  |
+| Public Cluster + Single-AZ            | Dev/Test, ứng dụng không yêu cầu HA  |
 | Public Cluster + Multi-AZ             | Production cần HA + dễ truy cập      |
 | Private Cluster + Single-AZ           | Bảo mật cao, Dev/Test                |
 | Private Cluster + Multi-AZ            | Production bảo mật cao + HA cao nhất |

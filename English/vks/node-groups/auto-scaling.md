@@ -68,7 +68,7 @@ To enable Auto Scaling for your Kubernetes Cluster please enable the **Enable Au
   * **Max surge:** limits the number of nodes that can be upgraded simultaneously (the number of new nodes (surge) that can be created at the same time). Default **Max surge = 1** - upgrade only one node at a time.
   * **Max unavailable** : limits the number of nodes that cannot be reached during the upgrade (the number of existing nodes that can be offline at the same time). Default **Max unavailable = 0** - ensures all nodes are accessible during the upgrade.
 
-For example, as shown below: I have initialized a Node Group with:
+For example, I have initialized a Node Group with:
 
 * **Number of nodes: 3 nodes**
 * **Minimum nodes: 1 nodes**

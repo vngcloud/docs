@@ -47,7 +47,7 @@ After Palo Alto, Pfsense is successfully initialized, you need to create a Route
 
 **Step 6** : Select **Create** to create a new Route table.
 
-**Step 7:** Select ![](https://docs.vngcloud.vn/\~gitbook/image?url=https%3A%2F%2Fdocs-admin.vngcloud.vn%2Fdownload%2Fthumbnails%2F73762068%2Fimage2024-4-16\_15-40-3.png%3Fversion%3D1%26modificationDate%3D1713256805000%26api%3Dv2\&width=40\&dpr=4\&quality=100\&sign=7bf6e57b\&sv=1)the newly created Route table then select **Edit Routes.**
+**Step 7:** On the newly created Route table, select **Edit Routes.**
 
 **Step 8:** In the add new **Route** section , enter the following information:
 
@@ -82,7 +82,7 @@ After the Cluster is successfully initialized, you can connect and check the new
 
 **Step 1:** Visit [https://vks.console.greennode.ai/k8s-cluster](https://vks.console-dev.vngcloud.tech/overview)
 
-**Step 2:** The Cluster list is displayed, select the icon![](https://docs.vngcloud.vn/\~gitbook/image?url=https%3A%2F%2Fdocs-admin.vngcloud.vn%2Fdownload%2Fthumbnails%2F73762068%2Fimage2024-4-4\_14-37-11.png%3Fversion%3D1%26modificationDate%3D1712223012000%26api%3Dv2\&width=300\&dpr=4\&quality=100\&sign=57dcd547\&sv=1)and select **Download config file** to download the kubeconfig file. This file will give you full access to your Cluster.
+**Step 2:** The Cluster list is displayed, select the 3-dot icon and select **Download config file** to download the kubeconfig file. This file will give you full access to your Cluster.
 
 **Step 3** : Rename this file to config and save it to the **\~/.kube/config directory**
 
@@ -154,8 +154,6 @@ The following is a guide for you to deploy the nginx service on Kubernetes.
     kubectl apply -f nginx-service-lb4.yaml
     ```
 
-
-
 ### **Step 2: Check Deployment and Service information before exposing it to the Internet.**
 
 * Run the following command to test **Deployment**
@@ -191,4 +189,4 @@ You can get Load Balancer Public Endpoint information at the vLB interface. Spec
 
 For example, below I have successfully accessed the nginx app with the address: [http://180.93.181.20/](http://180.93.181.20/)
 
-<figure><img src="https://docs.vngcloud.vn/~gitbook/image?url=https%3A%2F%2F3672463924-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FB0NrrrdJdpYOYzRkbWp5%252Fuploads%252FWRLfY9NlcRgvi7B2c3b7%252Fimage.png%3Falt%3Dmedia%26token%3D9aea9889-1f6f-478a-889e-8b936c2b3bb6&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b1f9d46b&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://3672463924-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FB0NrrrdJdpYOYzRkbWp5%2Fuploads%2FWRLfY9NlcRgvi7B2c3b7%2Fimage.png?alt=media" alt=""><figcaption></figcaption></figure>

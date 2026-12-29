@@ -18,7 +18,7 @@
 * `helm` command-line tool installed on your machine. For more information, see [Installing Helm](https://helm.sh/docs/intro/install/).
 * (Optional) Other tools and libraries that you can use to monitor and manage your Kubernetes resources:
   * `kubectl-view-allocations` plugin for monitoring cluster resources. For more information, see [kubectl-view-allocations](https://github.com/davidB/kubectl-view-allocations).
-*   The image below shows my machine setup, it will be used in this guide:
+*   Check the versions installed on your machine:
 
     ```bash
     # Check kubectl CLI version
@@ -57,8 +57,8 @@
     kubectl get node -o json | jq '.items[].metadata.labels' | grep "nvidia.com"
     ```
 
-    > * For the above result, the single node in the cluster has the `nvidia.com/gpu` label, which means that the node has GPUs.
-    > * These labels also tell that this node is using 1 card of RTX 2080Ti GPU, number of available GPUs, the GPU Memory and other information.
+    > * If a node has the `nvidia.com/gpu` label, that node has GPUs.
+    > * These labels also show the GPU card type (for example, RTX 2080Ti), the number of available GPUs, the GPU memory, and other information.
 *   On the pod `nvidia-device-plugin-daemonset` in the `gpu-operator` namespace, you can execute `nvidia-smi` command to check the GPU information of the node:
 
     ```bash

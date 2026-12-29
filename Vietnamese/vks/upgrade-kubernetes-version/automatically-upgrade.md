@@ -73,8 +73,6 @@ Node Group ở trạng thái **Error** không được nâng cấp tự động.
   * **Giờ**: ví dụ 20:00.
 * Bỏ chọn **Enable Automatic Upgrade** để tắt Regular Upgrade.
 
-![Cấu hình Cluster Upgrade Policy khi tạo cluster](../../.gitbook/assets/vks_autoupgrade1.png)
-
 **Bước 3:** Chọn **Create Kubernetes cluster**, chờ cluster chuyển từ **Creating** sang **Active**.
 
 ### Với cluster đã có (VKS Portal)
@@ -82,8 +80,6 @@ Node Group ở trạng thái **Error** không được nâng cấp tự động.
 **Bước 1:** Mở chi tiết cluster, chọn tab **Upgrade**. Mục đầu tiên hiển thị trạng thái **Automatic upgrade** (Enabled/Disabled) và **Upgrade window** hiện tại. Bấm biểu tượng **Edit** (bút chì) để mở hộp thoại **Edit Maintenance policy**. Cluster phải ở trạng thái **Active**.
 
 **Bước 2:** Bật/tắt **Enable Automatic Upgrade**, chọn ngày và giờ.
-
-![Bật/tắt Enable Automatic Upgrade](../../.gitbook/assets/vks-enable-automatic-upgrade.png)
 
 **Bước 3:** Bấm **Save**. Lịch mới được tính lại từ thời điểm lưu (lần chạy đầu ít nhất sau 6 ngày).
 

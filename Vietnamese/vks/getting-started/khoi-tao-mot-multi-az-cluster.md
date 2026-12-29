@@ -17,7 +17,7 @@ Ngoài việc tạo qua Portal, bạn cũng có thể tạo Multi-AZ Cluster qua
 {% hint style="warning" %}
 **Quan trọng:**
 
-Multi-AZ Control Plane **chỉ hỗ trợ VPC đã bật DNS**. Nếu VPC chưa bật DNS, VPC đó sẽ **không hiển thị** trong dropdown khi tạo Multi-AZ Cluster.
+Multi-AZ Control Plane **chỉ hỗ trợ VPC đã bật DNS (vDNS)**. Nếu VPC chưa bật DNS, VPC đó sẽ **không hiển thị** trong dropdown khi tạo Multi-AZ Cluster.
 {% endhint %}
 
 Để bật DNS cho VPC, vui lòng thực hiện tại portal vServer theo hướng dẫn tại [đây](../../vserver/compute/network/virtual-private-cloud-vpc/).
@@ -44,7 +44,7 @@ Ví dụ cấu hình subnets **không** hợp lệ:
 
 ### 3. VPC phải có Platform Service Subnet
 
-VPC cần có **Platform Service Subnet** (subnet mặc định, là tính năng phía VPC). Yêu cầu này áp dụng cho mọi Multi-AZ Cluster và Private Cluster.
+VPC cần có **Platform Service Subnet** (subnet mặc định, là tính năng phía VPC). Yêu cầu này áp dụng cho mọi Multi-AZ Cluster và Private Cluster. Nếu VPC của bạn chưa có, xem [cách kích hoạt Platform Service Subnet](../../vserver/compute/network/virtual-private-cloud-vpc/README.md#kich-hoat-platform-service-subnet).
 
 ### 4. Các điều kiện khác
 
@@ -74,20 +74,16 @@ VPC cần có **Platform Service Subnet** (subnet mặc định, là tính năng
 
 * **Control Plane Availability:** Chọn **Multi-AZ** để triển khai Control Plane trên nhiều Availability Zone.
 
-<figure><img src="../../.gitbook/assets/multi-az-control-plane-availability-dropdown.png" alt=""><figcaption></figcaption></figure>
-
-Có 2 lựa chọn:
+Có 2 lựa chọn (trên hạ tầng VKS mới, mọi cluster đều là Multi-AZ nên Portal không hiển thị trường này):
 
 | Option                   | Mô tả                                                                                                      |
 | ------------------------ | ---------------------------------------------------------------------------------------------------------- |
 | **Single-AZ** (mặc định) | Triển khai cluster trong một Availability Zone. Phù hợp cho môi trường development và testing.             |
 | **Multi-AZ**             | Triển khai cluster trên nhiều Availability Zones để đảm bảo High Availability. Khuyến nghị cho production. |
 
-* **Network type:** Lựa chọn loại network mà bạn mong muốn sử dụng cho Cluster. Hiện tại, VKS cung cấp cho bạn chọn sử dụng 1 trong 3 loại network Calico Overlay, Cilium Overlay, Cilium VPC Native Routing.
+* **Network type:** Lựa chọn loại network mà bạn mong muốn sử dụng cho Cluster. VKS cung cấp 3 loại network: Calico Overlay, Cilium Overlay, Cilium VPC Native Routing. Hạ tầng VKS mới chỉ hỗ trợ **Cilium Overlay** và **Cilium VPC Native Routing**.
   * Đối với loại network **Calico Overlay, Cilium Overlay**: Encapsulation Mode được tự chọn mặc định bởi hệ thống và bạn không thể thay đổi. Bạn có thể nhập lại thông số **CIDR** (dải mạng ảo mà các pod sẽ sử dụng).
   * Đối với loại network **Cilium VPC Native Routing**: Khi chọn loại network này, trường **Node CIDR mask size** sẽ xuất hiện ngay tại phần Network Setting. Thông số này cho biết kích thước CIDR dành cho mỗi node, quyết định số lượng địa chỉ IP từ dải Pod IP range có thể cấp phát cho node đó. Bạn cần lựa chọn một giá trị phù hợp với nhu cầu của bạn.
-
-<figure><img src="../../.gitbook/assets/multi-az-network-setting-cilium-vpc-native-routing.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Lưu ý về Cilium VPC Native Routing và Multi-AZ:**
@@ -101,8 +97,6 @@ Khi chọn **Cilium VPC Native Routing** kết hợp với **Multi-AZ**, trườ
   * Các subnet đã chọn hiển thị dạng **chip/tag**. Click nút **(x)** trên chip để xóa subnet khỏi danh sách đã chọn.
   * Bạn có thể thêm/bớt subnet nhưng phải đảm bảo **tối thiểu 2 subnets từ 2 AZ khác nhau**.
 
-<figure><img src="../../.gitbook/assets/multi-az-network-setting.png" alt=""><figcaption></figcaption></figure>
-
 {% hint style="info" %}
 **Validation Rules:**
 
@@ -114,8 +108,6 @@ Khi chọn **Cilium VPC Native Routing** kết hợp với **Multi-AZ**, trườ
 {% hint style="warning" %}
 **Platform Service Subnet:** VPC phải có subnet này thì bạn mới chọn được Subnet cho Multi-AZ Cluster. Nếu VPC chưa có, hệ thống báo lỗi ngay dưới trường **Subnet**. Khi đó, chọn **Create one for the VPC** để tạo Platform Service Subnet cho VPC, hoặc chọn một VPC khác.
 {% endhint %}
-
-<figure><img src="../../.gitbook/assets/vks-create-cluster-platform-service-subnet-required.png" alt="Lỗi VPC chưa có Platform Service Subnet tại trường Subnet"><figcaption></figcaption></figure>
 
 **Bước 6:** Cấu hình **Default Node Group Configuration**:
 
@@ -137,14 +129,10 @@ Khi chọn **Cilium VPC Native Routing** kết hợp với **Multi-AZ**, trườ
 
 **Bước 7:** Cấu hình **Node Group Network Setting** — đây là phần khác biệt so với Single-AZ Cluster:
 
-<figure><img src="../../.gitbook/assets/multi-az-node-group-network-setting.png" alt=""><figcaption></figcaption></figure>
-
 * Bạn có thể lựa chọn **Public Node Group** hoặc **Private Node Group** tùy theo nhu cầu sử dụng Cluster của bạn.
 * **VPC:** Kế thừa từ Network Configuration (read-only, không thể thay đổi).
 * **Subnet:** Dropdown single-select, **chỉ hiển thị các subnets đã chọn cho cluster ở Bước 5**. Mỗi Node Group chỉ được chọn **1 subnet** (tương ứng với 1 AZ).
 * **Pod IP range** _(chỉ hiển thị khi Network type = Cilium VPC Native Routing)_: Dải địa chỉ IP thứ cấp (Secondary IP range) được sử dụng để cấp phát IP cho các pod trên Node Group này. Bạn cần lựa chọn ít nhất 1 dải Secondary IP range đã tạo từ vServer.
-
-<figure><img src="../../.gitbook/assets/multi-az-node-group-network-setting-pod-ip-range.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Lưu ý:**
@@ -166,8 +154,6 @@ Khi chọn **Cilium VPC Native Routing** kết hợp với **Multi-AZ**, trườ
 **Bước 9:** Chọn **Create Kubernetes cluster.** Hãy chờ vài phút để chúng tôi khởi tạo Cluster của bạn, trạng thái của Cluster lúc này là **Creating**.
 
 **Bước 10:** Khi trạng thái **Cluster** là **Active**, bạn có thể xem thông tin Cluster, thông tin Node Group bằng cách chọn vào Cluster Name tại cột **Name**. Tại cột **Control Plane Availability**, bạn sẽ thấy badge **Multi-AZ** xác nhận cluster đã được tạo đúng cấu hình.
-
-<figure><img src="../../.gitbook/assets/vks-multi-az-cluster-list-page.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

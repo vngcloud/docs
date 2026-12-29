@@ -100,4 +100,13 @@ spec:
 ```
 
 * Then I use IP 103.245.252.75 to curl to host kkk.example.com as follows:
-* The recorded log result has this Client IP information as shown:
+
+```bash
+curl -H 'Host: kkk.example.com' http://103.245.250.142/metrics
+```
+
+* The recorded log result has this Client IP information:
+
+```
+103.245.252.75 - - [11/Jun/2024:10:04:10 +0000] "GET /metrics HTTP/1.1" 400 59 "-" "curl/7.81.0" "-"
+```

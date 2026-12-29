@@ -1,5 +1,16 @@
 # Release notes
 
+## Dec 29, 2026
+
+**Kubernetes 1.35, 1.36 and 1.37 support in the HCM region**
+
+VKS now supports creating clusters with Kubernetes 1.35.12, 1.36.8 and 1.37.4 on VKS infrastructure in the HCM region.
+
+Note:
+
+* New clusters support [Multi-AZ](../getting-started/create-a-multi-az-cluster.md) only. Enable vDNS and the **Platform Service Subnet** on your VPC before you create a cluster.
+* Clusters on the current infrastructure keep running normally, but cannot be upgraded to Kubernetes 1.35 or later yet.
+
 ## Dec 23, 2026
 
 VKS update: Kubernetes 1.34.13 support and changes to cluster creation.

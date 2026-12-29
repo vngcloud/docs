@@ -27,6 +27,7 @@ When you create a **Public Cluster with Public/Private Node Group** , the VKS sy
 A **Multi-AZ Cluster** deploys the Control Plane across **multiple Availability Zones (AZs)**, ensuring **High Availability (HA)** for your cluster. If one AZ experiences an outage, the Control Plane continues to operate normally thanks to redundant instances in other AZs.
 
 * Multi-AZ is **not** a separate cluster type — it is a **Control Plane Availability** option (Single-AZ or Multi-AZ) that can be combined with both **Public Cluster** and **Private Cluster**.
+* On the new VKS infrastructure every cluster is Multi-AZ; there is no Single-AZ option.
 * When choosing Multi-AZ, the VPC must have DNS enabled and you need to select at least 2 subnets from 2 different AZs for the Control Plane.
 * See details at [Multi-AZ Control Plane](clusters/multi-az-control-plane.md).
 
@@ -43,7 +44,7 @@ Combine these options to suit your needs:
 
 | Combination                          | Suitable for                          |
 | ------------------------------------ | ------------------------------------- |
-| Public Cluster + Single-AZ (default) | Dev/Test, apps that don't require HA  |
+| Public Cluster + Single-AZ           | Dev/Test, apps that don't require HA  |
 | Public Cluster + Multi-AZ            | Production needing HA + easy access   |
 | Private Cluster + Single-AZ          | High security, Dev/Test               |
 | Private Cluster + Multi-AZ           | Production with highest security + HA |
