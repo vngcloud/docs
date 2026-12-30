@@ -1,6 +1,6 @@
 # Manage a Redis Cluster
 
-After creating a Redis Cluster, you can manage its topology, change the number of replicas, change the instance type, trigger manual backups, and delete the cluster directly from the cluster detail page.
+After creating a Redis Cluster, you can manage its topology, change the number of replicas, change the instance type, trigger manual backups, monitor metrics, and delete the cluster directly from the cluster detail page.
 
 ***
 
@@ -210,6 +210,71 @@ In the **Preview changes and apply** dialog: review the changes in the **Current
 
 Each time you edit, you can change one or more parameters. Parameters that you do not change on the portal keep their current values.
 {% endhint %}
+
+***
+
+## Monitor a Redis Cluster (Monitoring)
+
+{% hint style="info" %}
+Redis Cluster metrics are currently available in the HCM region.
+{% endhint %}
+
+When you create a Redis Cluster, the system automatically collects the cluster's metrics through vMonitor Platform and displays them in the **Monitor** tab of the cluster detail page. Some metrics are enabled by default, with no extra configuration needed.
+
+To view metrics:
+
+1. Go to the Redis Cluster detail page.
+2. Select the **Monitor** tab.
+3. Select **Cluster metric** to view metrics for the whole cluster, or **Node metric** to view metrics for each node.
+4. Select the time range in the top-right corner, from 15 minutes to 1 day.
+
+<figure><img src="../../../.gitbook/assets/vdb-redis-cluster-monitor-cluster-metric.png" alt="Monitor tab of a Redis Cluster, Cluster metric view"><figcaption><p>Monitor tab of a Redis Cluster, Cluster metric view</p></figcaption></figure>
+
+Main charts available in the Monitor tab:
+
+| View | Group | Charts |
+| --- | --- | --- |
+| Cluster metric | Connections and commands | Connection Usage, Executed Commands, Top Commands by Calls, Slow Commands |
+| Cluster metric | CPU and memory | Redis CPU Saturation (Main Thread), Redis Max Memory, Redis Used Memory, Redis Memory Fragmentation Ratio |
+| Cluster metric | Replication and cache | Master/Replica Offset, Cache Hit Rate |
+| Node metric | Node status | Online Nodes, Master Node, Replica Nodes |
+| Node metric | Resources | Instance CPU Usage, Instance Memory Usage (Percent) |
+
+To view more metrics beyond the default set, build your own dashboards, or create alarms, select **Monitored by vMonitor Platform** to go to vMonitor Platform and enable Detailed Monitoring. See also:
+
+* [Monitoring vDB with vMonitor Platform](../../relational-database-service-rds/working-with-rds/giam-sat-hoat-dong-vdb-bang-vmonitor-platform.md)
+* [List vDB's metrics](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/metrics/danh-sach-metrics-ho-tro/danh-sach-metrics-cua-vdb.md#redis-cluster)
+
+***
+
+## View cluster logs
+
+Logs of a Redis Cluster are stored in a **log project** on vMonitor Platform. Logs are not enabled by default; you need to assign the cluster to a log project before you can view them.
+
+To enable logs:
+
+1. Go to [vMonitor Platform](https://vmonitor.console.greennode.ai/infrastructure/vdb-log) and select **Infrastructure list** > **vDB - Log**.
+2. Find the cluster in the list and turn on the toggle in the **Detailed monitoring** column.
+3. In the **Enable vDB monitoring** dialog, select the log project that stores the cluster's logs. If you don't have one, select **Create a log project**.
+4. Select **Enable**. The cluster's **Monitoring status** changes to **ACTIVE**.
+
+To quickly view logs on vDB:
+
+1. Go to the Redis Cluster detail page and select the **Monitor** tab.
+2. Select **Log** > **Access log**.
+3. Select the time range in the upper-right corner.
+
+The list loads 500 log lines at a time. Scroll to the end of the list to load more.
+
+To view and search all logs on vMonitor Platform:
+
+1. On vMonitor Platform, select **Log** > **Log search**.
+2. In the **Project** field, select the log project assigned to the cluster, then select the time range.
+
+See also:
+
+* [Working with Log Project](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/logs/lam-viec-voi-log-project/README.md)
+* [Search logs](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/logs/lam-viec-voi-log-search/search-logs.md)
 
 ***
 

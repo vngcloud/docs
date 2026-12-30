@@ -152,7 +152,7 @@ Khi click vào một cluster trong danh sách, trang chi tiết hiển thị cá
 | **Connectivity & Security** | Connection endpoints và cài đặt bảo mật                                         |
 | **Backup**                  | Lịch sử backup, tạo manual backup, xem backup information                       |
 | **History**                 | Activity logs                                                                   |
-| **Monitor**                 | Metrics và biểu đồ giám sát |
+| **Monitor**                 | Biểu đồ metric và log của cluster, xem mục **Giám sát cluster (Monitoring)** và **Xem log của cluster** bên dưới |
 
 ***
 
@@ -239,6 +239,69 @@ Nếu resize gặp lỗi, hệ thống tự đưa cluster về instance type cũ
 
 1. Tại trang chi tiết cluster, click **Reboot** trên thanh action.
 2. Xác nhận khởi động lại.
+
+### Giám sát cluster (Monitoring)
+
+Khi bạn tạo PostgreSQL Cluster, hệ thống tự động thu thập metric của cluster qua vMonitor Platform và hiển thị ở tab **Monitor** trong trang chi tiết. Một số metric được bật sẵn, bạn không cần cấu hình thêm.
+
+Để xem metric:
+
+1. Truy cập trang chi tiết PostgreSQL Cluster.
+2. Chọn tab **Monitor**.
+3. Chọn **Cluster metric** để xem metric của cả cluster, hoặc **Node metric** để xem metric của từng node.
+4. Chọn khoảng thời gian cần xem ở góc phải, từ 15 phút đến 1 ngày.
+
+<figure><img src="../../../../.gitbook/assets/vdb-postgresql-cluster-monitor-cluster-metric.png" alt="Tab Monitor của PostgreSQL Cluster, chế độ xem Cluster metric"><figcaption><p>Tab Monitor của PostgreSQL Cluster, chế độ xem Cluster metric</p></figcaption></figure>
+
+Các biểu đồ chính có sẵn ở tab Monitor:
+
+| Chế độ xem     | Nhóm            | Biểu đồ                                                |
+| -------------- | --------------- | ------------------------------------------------------ |
+| Cluster metric | Kết nối         | Max Connections, Connection Usage Per Node             |
+| Cluster metric | Bộ nhớ và cache | Shared Buffers, Cache Hit Rate                         |
+| Cluster metric | Replication     | Replication Lag                                        |
+| Node metric    | Trạng thái node | Online Nodes                                           |
+| Node metric    | Tài nguyên      | CPU Usage, Mem Usage (Percent), Volume Usage (Percent) |
+
+Để xem thêm metric ngoài tập bật sẵn, tự vẽ dashboard hoặc tạo cảnh báo (alarm), chọn **Monitored by vMonitor Platform** để chuyển sang vMonitor Platform và bật Detailed Monitoring. Tham khảo:
+
+* [Giám sát hoạt động vDB bằng vMonitor Platform](../../working-with-rds/giam-sat-hoat-dong-vdb-bang-vmonitor-platform.md)
+* [Danh sách metrics của vDB](../../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/metrics/danh-sach-metrics-ho-tro/danh-sach-metrics-cua-vdb.md#postgresql-cluster)
+
+### Xem log của cluster
+
+Log của PostgreSQL Cluster được lưu trong một **log project** trên vMonitor Platform. Log chưa được bật sẵn, bạn cần gắn cluster với một log project trước khi xem.
+
+Để bật log:
+
+1. Truy cập [vMonitor Platform](https://vmonitor.console.greennode.ai/infrastructure/vdb-log), chọn **Infrastructure list** > **vDB - Log**.
+2. Tìm cluster trong danh sách, bật nút ở cột **Detailed monitoring**.
+3. Trong hộp thoại **Enable vDB monitoring**, chọn log project để lưu log của cluster. Nếu chưa có, chọn **Create a log project** để tạo mới.
+4. Chọn **Enable**. Cột **Monitoring status** của cluster chuyển sang **ACTIVE**.
+
+Để xem nhanh log trên vDB:
+
+1. Truy cập trang chi tiết PostgreSQL Cluster, chọn tab **Monitor**.
+2. Chọn **Log** > **Access log**.
+3. Chọn khoảng thời gian cần xem ở góc phải. Để tìm log, nhập từ khóa vào ô **Filter by text**.
+
+Danh sách tải 500 dòng log mỗi lần, kéo xuống cuối danh sách để tải thêm.
+
+Để xem đầy đủ và tìm kiếm log trên vMonitor Platform:
+
+1. Trên vMonitor Platform, chọn **Log** > **Log search**.
+2. Chọn log project đã gắn với cluster ở ô **Project**, rồi chọn khoảng thời gian cần xem.
+3. Để lọc theo loại log, thêm điều kiện trên trường `log_type.keyword`:
+
+| Giá trị | Nội dung |
+| --- | --- |
+| `error` | Lỗi mức ERROR, FATAL hoặc PANIC, ví dụ vi phạm constraint, deadlock |
+| `security` | Đăng nhập thất bại hoặc bị từ chối quyền truy cập |
+
+Tham khảo thêm:
+
+* [Làm việc với Log Project](../../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/logs/lam-viec-voi-log-project/README.md)
+* [Search logs](../../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/logs/lam-viec-voi-log-search/search-logs.md)
 
 ***
 

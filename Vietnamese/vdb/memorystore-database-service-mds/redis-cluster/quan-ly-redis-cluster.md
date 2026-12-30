@@ -1,6 +1,6 @@
 # Quản lý Redis Cluster
 
-Sau khi tạo Redis Cluster, bạn có thể quản lý topology, thay đổi số replica, thay đổi instance type, thực hiện backup thủ công và xóa cluster trực tiếp từ trang chi tiết.
+Sau khi tạo Redis Cluster, bạn có thể quản lý topology, thay đổi số replica, thay đổi instance type, thực hiện backup thủ công, theo dõi metric và xóa cluster trực tiếp từ trang chi tiết.
 
 ---
 
@@ -208,6 +208,73 @@ Trong dialog **Preview changes and apply**: đối chiếu thay đổi ở bản
 
 Mỗi lần chỉnh sửa, bạn có thể thay đổi một hoặc nhiều parameter. Các parameter không được thay đổi trên portal sẽ giữ nguyên giá trị đang có.
 {% endhint %}
+
+---
+
+## Giám sát cluster (Monitoring)
+
+{% hint style="info" %}
+Metric của Redis Cluster hiện khả dụng tại region HCM.
+{% endhint %}
+
+Khi bạn tạo Redis Cluster, hệ thống tự động thu thập metric của cluster qua vMonitor Platform và hiển thị ở tab **Monitor** trong trang chi tiết. Một số metric được bật sẵn, bạn không cần cấu hình thêm.
+
+Để xem metric:
+
+1. Truy cập trang chi tiết Redis Cluster.
+2. Chọn tab **Monitor**.
+3. Chọn **Cluster metric** để xem metric của cả cluster, hoặc **Node metric** để xem metric của từng node.
+4. Chọn khoảng thời gian cần xem ở góc phải, từ 15 phút đến 1 ngày.
+
+<figure><img src="../../../.gitbook/assets/vdb-redis-cluster-monitor-cluster-metric.png" alt="Tab Monitor của Redis Cluster, chế độ xem Cluster metric"><figcaption><p>Tab Monitor của Redis Cluster, chế độ xem Cluster metric</p></figcaption></figure>
+
+Các biểu đồ chính có sẵn ở tab Monitor:
+
+| Chế độ xem | Nhóm | Biểu đồ |
+| --- | --- | --- |
+| Cluster metric | Kết nối và lệnh | Connection Usage, Executed Commands, Top Commands by Calls, Slow Commands |
+| Cluster metric | CPU và bộ nhớ | Redis CPU Saturation (Main Thread), Redis Max Memory, Redis Used Memory, Redis Memory Fragmentation Ratio |
+| Cluster metric | Replication và cache | Master/Replica Offset, Cache Hit Rate |
+| Node metric | Trạng thái node | Online Nodes, Master Node, Replica Nodes |
+| Node metric | Tài nguyên | Instance CPU Usage, Instance Memory Usage (Percent) |
+
+Để xem thêm metric ngoài tập bật sẵn, tự vẽ dashboard hoặc tạo cảnh báo (alarm), chọn **Monitored by vMonitor Platform** để chuyển sang vMonitor Platform và bật Detailed Monitoring. Tham khảo:
+
+* [Giám sát hoạt động vDB bằng vMonitor Platform](../../relational-database-service-rds/working-with-rds/giam-sat-hoat-dong-vdb-bang-vmonitor-platform.md)
+* [Danh sách metrics của vDB](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/metrics/danh-sach-metrics-ho-tro/danh-sach-metrics-cua-vdb.md#redis-cluster)
+
+---
+
+## Xem log của cluster
+
+Log của Redis Cluster được lưu trong một **log project** trên vMonitor Platform. Log chưa được bật sẵn, bạn cần gắn cluster với một log project trước khi xem.
+
+Để bật log:
+
+1. Truy cập [vMonitor Platform](https://vmonitor.console.greennode.ai/infrastructure/vdb-log), chọn **Infrastructure list** > **vDB - Log**.
+2. Tìm cluster trong danh sách, bật nút ở cột **Detailed monitoring**.
+3. Trong hộp thoại **Enable vDB monitoring**, chọn log project để lưu log của cluster. Nếu chưa có, chọn **Create a log project** để tạo mới.
+4. Chọn **Enable**. Cột **Monitoring status** của cluster chuyển sang **ACTIVE**.
+
+Để xem nhanh log trên vDB:
+
+1. Truy cập trang chi tiết Redis Cluster, chọn tab **Monitor**.
+2. Chọn **Log** > **Access log**.
+3. Chọn khoảng thời gian cần xem ở góc phải.
+
+Danh sách tải 500 dòng log mỗi lần, kéo xuống cuối danh sách để tải thêm.
+
+Để xem đầy đủ và tìm kiếm log trên vMonitor Platform:
+
+1. Trên vMonitor Platform, chọn **Log** > **Log search**.
+2. Chọn log project đã gắn với cluster ở ô **Project**, rồi chọn khoảng thời gian cần xem.
+
+Tham khảo thêm:
+
+* [Làm việc với Log Project](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/logs/lam-viec-voi-log-project/README.md)
+* [Search logs](../../../vmonitor-platform/cach-tinh-nang-cua-vmonitor-platform/logs/lam-viec-voi-log-search/search-logs.md)
+
+---
 
 ## Xóa Redis Cluster
 

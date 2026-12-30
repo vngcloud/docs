@@ -4,6 +4,28 @@ Summary of updates and new features across all engines in the vDB service.
 
 ***
 
+## December 2026 - vDB PostgreSQL Cluster (RDS) — PostgreSQL 18, metric and log monitoring
+
+GreenNode adds **PostgreSQL 18** to PostgreSQL Cluster (RDS) and lets you view cluster metrics and logs through vMonitor Platform. These features are available in both the **HCM** and **HAN** regions.
+
+* **PostgreSQL 18:** select PostgreSQL 18 in the **Engine Version** field when creating a cluster. Clusters already running an older version keep running as before.
+* **Metrics:** the **Monitor** tab of the cluster detail page includes charts for connections, memory, cache, replication, and the resources of each node. You can build your own dashboards and create alarms on vMonitor Platform.
+* **Logs:** assign the cluster to a log project on vMonitor Platform to view its logs, including error logs and failed logins. You can quickly view logs in the **Monitor** tab, or view and search all logs on vMonitor Platform.
+* **pg_cron in HAN:** the pg_cron extension is available in both the HCM and HAN regions.
+* Learn more at [Create and Manage PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/create-and-manage-postgresql-cluster.md) and [PostgreSQL Cluster Extensions](../relational-database-service-rds/postgresql/postgresql-cluster/vdb-postgresql-cluster-extensions.md).
+
+---
+
+## December 2026 - vDB Redis Cluster (MDS) — metric and log monitoring
+
+GreenNode lets you view the metrics and logs of Redis Cluster (MDS) through vMonitor Platform.
+
+* **Metrics in HCM:** the **Monitor** tab of the cluster detail page includes charts for connections, commands, CPU, memory, replication, and node status. You can build your own dashboards and create alarms on vMonitor Platform. Metrics are currently available in the HCM region only.
+* **Logs in HCM and HAN:** assign the cluster to a log project on vMonitor Platform to view its logs. You can quickly view logs in the **Monitor** tab, or view and search all logs on vMonitor Platform.
+* Learn more at [Manage a Redis Cluster](../memorystore-database-service-mds/redis-cluster/manage-redis-cluster.md).
+
+---
+
 ## November 2026 - vDB PostgreSQL Cluster (RDS) — Resize Instance Type and Multi-AZ in HAN
 
 GreenNode adds **Resize Instance Type** to PostgreSQL Cluster (RDS) and makes the **Multi-AZ** mode available in the HAN region.
