@@ -1,7 +1,7 @@
 # Sử dụng CNI Calico Overlay
 
 {% hint style="warning" %}
-Hạ tầng VKS mới (Kubernetes 1.35 trở lên) không hỗ trợ Calico Overlay. Với các cluster này, hãy dùng [Cilium Overlay](su-dung-cni-cilium-overlay.md) hoặc [Cilium VPC Native Routing](su-dung-cni-cilium-vpc-native-routing.md).
+VKS không còn hỗ trợ tạo cluster mới với Calico Overlay ở tất cả các region. Trang này chỉ dành cho các cluster đã tạo trước đây đang dùng Calico Overlay. Với cluster mới, hãy dùng [Cilium Overlay](su-dung-cni-cilium-overlay.md) hoặc [Cilium VPC Native Routing](su-dung-cni-cilium-vpc-native-routing.md).
 {% endhint %}
 
 ## Tổng quan
@@ -24,50 +24,11 @@ Trên VKS, **Calico Overlay** hoạt động theo mô hình sau:
 
 ***
 
-## Điều kiện cần
-
-Để có thể khởi tạo một **Cluster** và **Deploy** một **Workload**, bạn cần:
-
-* Có ít nhất 1 **VPC** và 1 **Subnet** đang ở trạng thái **ACTIVE**. Nếu bạn chưa có VPC, Subnet nào, vui lòng khởi tạo VPC, Subnet theo hướng dẫn tại [đây.](https://docs.vngcloud.vn/vng-cloud-document/v/vn/vserver/compute-hcm03-1a/network/virtual-private-cloud-vpc)&#x20;
-* Có ít nhất 1 **SSH** key đang ở trạng thái **ACTIVE**. Nếu bạn chưa có SSH key nào, vui lòng khởi tạo SSH key theo hướng dẫn tại [đây.](https://docs.vngcloud.vn/vng-cloud-document/v/vn/vserver/compute-hcm03-1a/security/ssh-key-bo-khoa)
-* Đã cài đặt và cấu hình **kubectl** trên thiết bị của bạn. vui lòng tham khảo tại [đây](https://kubernetes.io/vi/docs/tasks/tools/install-kubectl/) nếu bạn chưa rõ cách cài đặt và sử dụng kuberctl. Ngoài ra, bạn không nên sử dụng phiên bản kubectl quá cũ, chúng tôi khuyến cáo bạn nên sử dụng phiên bản kubectl sai lệch không quá một phiên bản với version của cluster.
-
-***
-
-## **Khởi tạo một Cluster sử dụng Calico Overlay**
-
-Để khởi tạo một Cluster, hãy làm theo các bước bên dưới:
-
-**Bước 1:** Truy cập vào [https://vks.console.greennode.ai/overview](https://vks.console.greennode.ai/overview)
-
-**Bước 2:** Tại màn hình **Overview**, chọn **Activate.**
-
-**Bước 3:** Chờ đợi tới khi chúng tôi khởi tạo thành công tài khoản VKS của bạn. Sau khi Activate thành công, bạn hãy chọn **Create a Cluster.**
-
-**Bước 4:** Tại màn hình khởi tạo Cluster, chúng tôi đã thiết lập thông tin cho Cluster và một **Default Node Group** cho bạn. Để sử dụng **Calico Overlay** cho **Cluster** của bạn, vui lòng chọn:&#x20;
-
-* **Network type**: **Calico Overlay**
-
-<table><thead><tr><th width="117">Field</th><th width="375">Ý nghĩa</th><th>Ví dụ minh họa</th></tr></thead><tbody><tr><td><strong>VPC</strong></td><td>Dải địa chỉ IP mà các node của Cluster sẽ sử dụng để giao tiếp.</td><td>Ví dụ, chúng tôi lựa chọn VPC có IP range là <strong>10.111.0.0/16</strong>, tương ứng với <strong>65536 IP</strong></td></tr><tr><td><strong>Subnet</strong></td><td>Dải địa chỉ IP nhỏ hơn thuộc VPC. Mỗi node trong Cluster sẽ được gán một IP từ Subnet này. Subnet phải nằm trong dải IP của VPC đã chọn.</td><td>Ví dụ, chúng tôi lựa chọn Subnet có <strong>Primary IP range</strong> là <strong>10.111.0.0/24</strong>, tương ứng với <strong>256 IP</strong></td></tr><tr><td><strong>IP-IP encapsulation mode</strong></td><td>Chế độ IP-IP encapsulation trong VKS là Always</td><td>Ví dụ, chúng tôi lựa chọn chế độ <strong>Always</strong> để luôn encapsulate các gói tin.</td></tr><tr><td><strong>CIDR</strong></td><td>Dải mạng ảo mà các pod sẽ sử dụng</td><td>Ví dụ, chúng tôi lựa chọn dải mạng ảo là <code>172.16.0.0/16</code>. Các pod sẽ lấy IP từ dải IP này.</td></tr></tbody></table>
-
-{% hint style="info" %}
-**Chú ý:**&#x20;
-
-* **Chỉ một loại networktype:** Trong một cluster, bạn chỉ có thể sử dụng một trong ba loại networktype: Calico Overlay, Cilium Overlay, hoặc Cilium VPC Native Routing
-* **Multiple subnet cho một cluster:** VKS hỗ trợ việc sử dụng nhiều subnet cho một cluster. Điều này cho phép bạn cấu hình mỗi node group trong cluster nằm ở các subnet khác nhau trong cùng một VPC, giúp tối ưu hóa việc phân bổ tài nguyên và quản lý mạng.
-{% endhint %}
-
-**Bước 5:** Chọn **Create Kubernetes cluster.** Hãy chờ vài phút để chúng tôi khởi tạo Cluster của bạn, trạng thái của Cluster lúc này là **Creating**.
-
-**Bước 6:** Khi trạng thái **Cluster** là **Active**, bạn có thể xem thông tin Cluster, thông tin Node Group bằng cách chọn vào Cluster Name tại cột **Name**.
-
-***
-
 ## Deploy một Workload
 
 Bên dưới là hướng dẫn triển khai một deployment nginx và kiểm tra việc phân chia IP cho các pod được triển khai trong cluster của bạn.
 
-**Bước 1:** Truy cập vào [https://vks.console.greennode.ai/k8s-cluster](https://vks.console-dev.vngcloud.tech/overview)
+**Bước 1:** Truy cập vào [https://vks.console.greennode.ai/k8s-cluster](https://vks.console.greennode.ai/k8s-cluster)
 
 **Bước 2:** Danh sách Cluster được hiển thị, chọn biểu tượng **Download** và chọn **Download Config File** để thực hiện tải xuống file kubeconfig. File này sẽ giúp bạn có toàn quyền truy cập vào Cluster của bạn.
 
@@ -81,7 +42,7 @@ Bên dưới là hướng dẫn triển khai một deployment nginx và kiểm t
 kubectl get nodes
 ```
 
-* Nếu kết quả trả về như bên dưới tức là bạn Cluster của bạn được khởi tạo thành công với 5 node:
+* Nếu kết quả trả về như bên dưới tức là Cluster của bạn đang hoạt động với 5 node:
 
 ```bash
 NAME                                  STATUS   ROLES    AGE   VERSION
@@ -133,7 +94,7 @@ kube-system   vngcloud-ingress-controller-0                  1/1     Running   0
 
 ```
 
-**Bước 2: Triển khai nginx trên cluster vừa khởi tạo:**&#x20;
+**Bước 2: Triển khai nginx trên cluster:**&#x20;
 
 * Thực hiện khởi tạo tệp tin **nginx-deployment.yaml** với nội dung tương tự bên dưới:&#x20;
 
@@ -173,7 +134,7 @@ kubectl apply -f nginx-deployment.yaml
 kubectl get pods -o wide
 ```
 
-* Bạn có thể quan sát bên dưới, các **pod nginx** được gán các IP 172.16.x.x thỏa mãn điều kiện **Calico CIDR 172.16.0.0/16** mà chúng tôi đã chỉ định bên trên:
+* Bạn có thể quan sát bên dưới, các **pod nginx** được gán các IP 172.16.x.x thỏa mãn điều kiện **Calico CIDR 172.16.0.0/16** của cluster trong ví dụ này:
 
 ```bash
 NAME                         READY   STATUS    RESTARTS   AGE   IP               NODE                                  NOMINATED NODE   READINESS GATES

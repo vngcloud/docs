@@ -50,7 +50,7 @@ Trên VKS, **Cilium Overlay** hoạt động theo mô hình sau:
 {% hint style="info" %}
 **Chú ý:**&#x20;
 
-* **Chỉ một loại networktype:** Trong một cluster, bạn chỉ có thể sử dụng một trong ba loại networktype: Calico Overlay, Cilium Overlay, hoặc Cilium VPC Native Routing
+* **Chỉ một loại networktype:** Trong một cluster, bạn chỉ có thể sử dụng một trong hai loại networktype: Cilium Overlay hoặc Cilium VPC Native Routing
 * **Multiple subnet cho một cluster:** VKS hỗ trợ việc sử dụng nhiều subnet cho một cluster. Điều này cho phép bạn cấu hình mỗi node group trong cluster nằm ở các subnet khác nhau trong cùng một VPC, giúp tối ưu hóa việc phân bổ tài nguyên và quản lý mạng.
 {% endhint %}
 
@@ -64,7 +64,7 @@ Trên VKS, **Cilium Overlay** hoạt động theo mô hình sau:
 
 Bên dưới là hướng dẫn triển khai một deployment nginx và kiểm tra việc phân chia IP cho các pod được triển khai trong cluster của bạn.
 
-**Bước 1:** Truy cập vào [https://vks.console.greennode.ai/k8s-cluster](https://vks.console-dev.vngcloud.tech/overview)
+**Bước 1:** Truy cập vào [https://vks.console.greennode.ai/k8s-cluster](https://vks.console.greennode.ai/k8s-cluster)
 
 **Bước 2:** Danh sách Cluster được hiển thị, chọn biểu tượng **Download** và chọn **Download Config File** để thực hiện tải xuống file kubeconfig. File này sẽ giúp bạn có toàn quyền truy cập vào Cluster của bạn.
 

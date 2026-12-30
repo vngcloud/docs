@@ -93,7 +93,7 @@ Suppose, when initializing the cluster, I choose:
 {% hint style="info" %}
 **Attention:**
 
-* **Only one networktype:** In a cluster, you can use only one of three networktypes: Calico Overlay, Cilium Overlay, or Cilium VPC Native Routing
+* **Only one networktype:** In a cluster, you can use only one of two networktypes: Cilium Overlay or Cilium VPC Native Routing
 * **Multiple subnets for a cluster:** VKS supports the use of multiple subnets for a cluster. This allows you to configure each node group in the cluster to be located on different subnets within the same VPC, helping to optimize resource allocation and network management.
 * **Cilium VPC Native Routing and Secondary IP Range** : When using Cilium VPC Native Routing for a cluster, you can use multiple Secondary IP Ranges. However, each Secondary IP Range can only be used by a single cluster. This helps avoid IP address conflicts and ensures consistency in network management.
 * When there are not enough IP addresses in **the Node CIDR range** or **Secondary IP range** to create more nodes, specifically:
@@ -110,7 +110,7 @@ Suppose, when initializing the cluster, I choose:
 
 Below are instructions for deploying an nginx deployment and testing IP assignment for the pods deployed in your cluster.
 
-**Step 1:** Access [https://vks.console.greennode.ai/k8s-cluster](https://vks.console-dev.vngcloud.tech/overview)
+**Step 1:** Access [https://vks.console.greennode.ai/k8s-cluster](https://vks.console.greennode.ai/k8s-cluster)
 
 **Step 2:** The Cluster list is displayed, select the icon **Download** and select **Download Config File** to download the kubeconfig file. This file will give you full access to your Cluster.
 

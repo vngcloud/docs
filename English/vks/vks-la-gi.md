@@ -8,7 +8,7 @@ VKS (GreenNode Kubernetes Service) is a managed service on GreenNode that simpli
 
 * **Fully Managed control plane**: VKS will free you from the burden of managing the Kubernetes Control Plane, allowing you to focus on developing applications.
 * **Support for the latest Kubernetes versions**: VKS is always updating to the latest Kubernetes versions (minor versions from 1.28, 1.29, 1.30) to ensure you can take advantage of the most advanced features.
-* **Kubernetes Networking**: VKS integrates Calico CNI, Cilium Overlay CNI and Cilium VPC Native Routing CNI, providing high efficiency and security.
+* **Kubernetes Networking**: VKS integrates Cilium Overlay CNI and Cilium VPC Native Routing CNI, providing high efficiency and security.
 * **Upgrade seamlessly**: VKS supports easy and fast upgrades between Kubernetes versions, helping you stay updated with the latest improvements.
 * **Scaling & Healing Automatically**: VKS automatically scales the Node group when needed and repairs issues when nodes encounter problems, saving you time and effort in management.
 * **Reduce costs and enhance reliability**: VKS deploys the Kubernetes Control Plane in a highly available mode and completely for free, helping you save costs and improve system reliability.

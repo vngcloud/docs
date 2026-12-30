@@ -1,7 +1,7 @@
 # Using CNI Calico Overlay
 
 {% hint style="warning" %}
-The new VKS infrastructure (Kubernetes 1.35 and later) does not support Calico Overlay. For these clusters, use [Cilium Overlay](using-cni-cilium-overlay.md) or [Cilium VPC Native Routing](using-cni-cilium-vpc-native-routing.md).
+VKS no longer supports creating new clusters with Calico Overlay in any region. This page is only for previously created clusters that use Calico Overlay. For new clusters, use [Cilium Overlay](using-cni-cilium-overlay.md) or [Cilium VPC Native Routing](using-cni-cilium-vpc-native-routing.md).
 {% endhint %}
 
 Overview
@@ -24,50 +24,11 @@ On VKS, **Calico Overlay** works according to the following model:
 
 ***
 
-## Necessary conditions <a href="#dieu-kien-can" id="dieu-kien-can"></a>
-
-To be able to initialize a **Cluster** and **Deploy** a **Workload** , you need:
-
-* There is at least 1 **VPC** and 1 **Subnet in ACTIVE** state . If you do not have any VPC, Subnet, please initialize VPC, Subnet according to the instructions here [.](https://docs.vngcloud.vn/vng-cloud-document/v/vn/vserver/compute-hcm03-1a/network/virtual-private-cloud-vpc)
-* There is at least 1 **SSH key in ACTIVE** state . If you do not have any SSH key, please initialize SSH key following the instructions here [.](https://docs.vngcloud.vn/vng-cloud-document/v/vn/vserver/compute-hcm03-1a/security/ssh-key-bo-khoa)
-* **kubectl** installed and configured on your device. please refer here [if](https://kubernetes.io/vi/docs/tasks/tools/install-kubectl/) you are not sure how to install and use kuberctl. In addition, you should not use an outdated version of kubectl, we recommend that you use a kubectl version that is no more than one version different from the cluster version.
-
-***
-
-## **Create a Cluster using Calico Overlay** <a href="#khoi-tao-mot-cluster-su-dung-calico-overlay" id="khoi-tao-mot-cluster-su-dung-calico-overlay"></a>
-
-To initialize a Cluster, follow the steps below:
-
-**Step 1:** Access [https://vks.console.greennode.ai/overview](https://vks.console.greennode.ai/overview)
-
-**Step 2: On the Overview** screen , select **Activate.**
-
-**Step 3:** Wait until we successfully initialize your VKS account. After successfully Activating, select **Create a Cluster.**
-
-**Step 4:** At the Cluster initialization screen, we have set up the information for the Cluster and a **Default Node Group** for you. To use **Calico Overlay** for your **Cluster , please select:**
-
-* **Network type** : **Calico Overlay**
-
-<table data-header-hidden><thead><tr><th width="205"></th><th></th><th></th></tr></thead><tbody><tr><td>Field</td><td>Meaning</td><td>Illustrative example</td></tr><tr><td><strong>VPC</strong></td><td>The IP address range that the Cluster nodes will use to communicate.</td><td>For example, we choose VPC with IP range <strong>10.111.0.0/16</strong> , corresponding to <strong>65536 IPs</strong></td></tr><tr><td><strong>Subnet</strong></td><td>A smaller IP address range belonging to the VPC. Each node in the Cluster will be assigned an IP from this Subnet. The Subnet must be within the IP range of the selected VPC.</td><td>For example, we choose Subnet with <strong>Primary IP range</strong> of <strong>10.111.0.0/24</strong> , corresponding to <strong>256 IPs</strong></td></tr><tr><td><strong>IP-IP encapsulation mode</strong></td><td>IP-IP encapsulation mode in VKS is Always</td><td>For example, we choose <strong>Always</strong> mode to always encapsulate packets.</td></tr><tr><td><strong>CIDR</strong></td><td>The virtual network range that the pods will use</td><td>For example, we choose the virtual network range as <code>172.16.0.0/16</code>. The pods will get IP from this IP range.</td></tr></tbody></table>
-
-{% hint style="info" %}
-**Attention:**
-
-* **Only one networktype:** In a cluster, you can use only one of three networktypes: Calico Overlay, Cilium Overlay, or Cilium VPC Native Routing
-* **Multiple subnets for a cluster:** VKS supports the use of multiple subnets for a cluster. This allows you to configure each node group in the cluster to be located on different subnets within the same VPC, helping to optimize resource allocation and network management.
-{% endhint %}
-
-**Step 5:** Select **Create Kubernetes cluster.** Please wait a few minutes for us to initialize your Cluster, the status of the Cluster is now **Creating** .
-
-**Step 6: When the Cluster** status is **Active** , you can view Cluster information and Node Group information by selecting Cluster Name in the **Name** column .
-
-***
-
 ## Deploy a Workload <a href="#deploy-mot-workload" id="deploy-mot-workload"></a>
 
 Below are instructions for deploying an nginx deployment and testing IP assignment for the pods deployed in your cluster.
 
-**Step 1:** Access [https://vks.console.greennode.ai/k8s-cluster](https://vks.console-dev.vngcloud.tech/overview)
+**Step 1:** Access [https://vks.console.greennode.ai/k8s-cluster](https://vks.console.greennode.ai/k8s-cluster)
 
 **Step 2:** The Cluster list is displayed, select the **Download** icon and select **Download Config File** to download the kubeconfig file. This file will give you full access to your Cluster.
 
@@ -81,7 +42,7 @@ Below are instructions for deploying an nginx deployment and testing IP assignme
 kubectl get nodes
 ```
 
-* If the result is as below, it means your Cluster is successfully initialized with 5 nodes:
+* If the result is as below, it means your Cluster is running with 5 nodes:
 
 ```bash
 NAME                                  STATUS   ROLES    AGE   VERSION
@@ -132,7 +93,7 @@ kube-system   vngcloud-csi-node-z2sk9                        3/3     Running   0
 kube-system   vngcloud-ingress-controller-0                  1/1     Running   0          19h
 ```
 
-**Step 2: Deploy nginx on the newly created cluster:**
+**Step 2: Deploy nginx on the cluster:**
 
 * Initialize the **nginx-deployment.yaml** file with the following content:
 
@@ -172,7 +133,7 @@ kubectl apply -f nginx-deployment.yaml
 kubectl get pods -o wide
 ```
 
-* You can observe below, the **nginx pods** are assigned IPs 172.16.xx which satisfy the **Calico CIDR condition 172.16.0.0/16** that we specified above:
+* You can observe below, the **nginx pods** are assigned IPs 172.16.xx which belong to the **Calico CIDR 172.16.0.0/16** of the cluster in this example:
 
 ```bash
 NAME                         READY   STATUS    RESTARTS   AGE   IP               NODE                                  NOMINATED NODE   READINESS GATES

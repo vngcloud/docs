@@ -36,7 +36,7 @@ Trong các bảng dưới, **`<Subnet CIDR>`** là CIDR của subnet mà node gr
 
 ### Inbound — bổ sung theo CNI
 
-**Calico Overlay**
+**Calico Overlay** (chỉ áp dụng cho cluster đã tạo trước đây)
 
 | Protocol | Ether type | Port range | Source | Ý nghĩa |
 |---|---|---|---|---|
