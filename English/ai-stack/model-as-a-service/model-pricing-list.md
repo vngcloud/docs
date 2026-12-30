@@ -14,70 +14,37 @@ Current pricing for models on GreenNode MaaS. Catalog and price changes are reco
 
 Unit: **credits / 1,000,000 tokens** (`1 credit = 1 VND`). See how the pricing formula is applied in [Pricing](pricing.md).
 
-| Model                    | Type   | Price (credits) |
-| ------------------------ | ------ | ----------: |
-| DeepSeek V4.1 Flash      | Input  |       8,507 |
-| DeepSeek V4.1 Flash      | Output |      34,026 |
-| DeepSeek V4.1 Flash      | Cache  |         170 |
-| DeepSeek V4.1 Flash 1017 | Input  |       7,950 |
-| DeepSeek V4.1 Flash 1017 | Output |      31,800 |
-| DeepSeek V4.1 Flash 1017 | Cache  |         159 |
-| Qwen 3.8 27B             | Input  |      13,250 |
-| Qwen 3.8 27B             | Output |      79,500 |
-| Qwen 3.8 27B             | Cache  |       2,650 |
-| Qwen 3.8 Max             | Input  |      56,710 |
-| Qwen 3.8 Max             | Output |     170,130 |
-| Qwen 3.8 Max             | Cache  |       7,089 |
-| Qwen 3.8 Flash           | Input  |       4,253 |
-| Qwen 3.8 Flash           | Output |      13,327 |
-| Qwen 3.8 Flash           | Cache  |         454 |
-| GLM-5.3                  | Input  |      37,100 |
-| GLM-5.3                  | Output |     116,600 |
-| GLM-5.3                  | Cache  |       6,890 |
-| GLM-5.3 Flash            | Input  |       4,253 |
-| GLM-5.3 Flash            | Output |      14,178 |
-| GLM-5.3 Flash            | Cache  |         851 |
-| GLM-5.3 Flash Third-party | Input  |       4,253 |
-| GLM-5.3 Flash Third-party | Output |      14,178 |
-| GLM-5.3 Flash Third-party | Cache  |         851 |
-| Kimi K2.7 Code           | Input  |      26,937 |
-| Kimi K2.7 Code           | Output |     113,420 |
-| Kimi K2.7 Code           | Cache  |       5,387 |
-| Kimi K2.6                | Input  |      26,937 |
-| Kimi K2.6                | Output |     113,420 |
-| Kimi K2.6                | Cache  |       4,537 |
-| MiniMax M3               | Input  |       8,506 |
-| MiniMax M3               | Output |      34,026 |
-| MiniMax M3               | Cache  |       1,701 |
-| Qwen 3.6 Plus            | Input  |      14,178 |
-| Qwen 3.6 Plus            | Output |      85,065 |
-| Qwen 3.6 Plus            | Cache  |      17,722 |
-| Qwen 3.6 Flash           | Input  |       7,089 |
-| Qwen 3.6 Flash           | Output |      42,533 |
-| Qwen 3.6 Flash           | Cache  |         532 |
-| GLM-5.2                  | Input  |      39,697 |
-| GLM-5.2                  | Output |     124,762 |
-| GLM-5.2                  | Cache  |       5,387 |
-| Gemma 4 31B-IT           | Input  |       5,671 |
-| Gemma 4 31B-IT           | Output |      14,178 |
-| Gemma 4 31B-IT           | Cache  |       2,552 |
-| Qwen 3.7 Plus            | Input  |      11,342 |
-| Qwen 3.7 Plus            | Output |      45,368 |
-| Qwen 3.7 Plus            | Cache  |       2,268 |
-| DeepSeek V4 Pro          | Input  |      54,442 |
-| DeepSeek V4 Pro          | Output |     108,883 |
-| DeepSeek V4 Pro          | Cache  |       5,387 |
+Self-host models run on GreenNode infrastructure; Third-party models are operated by the model provider. Some models are offered both ways, each with its own price. See [Self-hosted and third-party](portal/enable-models.md#self-hosted-and-third-party).
+
+| Model                    | Hosting     |  Input |  Output | Cache |
+| ------------------------ | ----------- | -----: | ------: | ----: |
+| GLM-5.3                  | Self-host   | 37,100 | 116,600 | 6,890 |
+| GLM-5.3 Flash            | Self-host   |  4,253 |  14,178 |   851 |
+| DeepSeek V4.1 Flash 1017 | Self-host   |  7,950 |  31,800 |   159 |
+| Qwen 3.8 27B             | Self-host   | 13,250 |  79,500 | 2,650 |
+| Gemma 4 31B-IT           | Self-host   |  5,671 |  14,178 | 2,552 |
+| GLM-5.3 Flash            | Third-party |  4,253 |  14,178 |   851 |
+| GLM-5.2                  | Third-party | 39,697 | 124,762 | 5,387 |
+| DeepSeek V4.1 Flash      | Third-party |  8,507 |  34,026 |   170 |
+| DeepSeek V4 Pro          | Third-party | 54,442 | 108,883 | 5,387 |
+| Qwen 3.8 Max             | Third-party | 56,710 | 170,130 | 7,089 |
+| Qwen 3.8 Flash           | Third-party |  4,253 |  13,327 |   454 |
+| Qwen 3.7 Plus            | Third-party | 11,342 |  45,368 | 2,268 |
+| Qwen 3.6 Plus            | Third-party | 14,178 |  85,065 | 1,722 |
+| Qwen 3.6 Flash           | Third-party |  7,089 |  42,533 |   532 |
+| Kimi K2.7 Code           | Third-party | 26,937 | 113,420 | 5,387 |
+| Kimi K2.6                | Third-party | 26,937 | 113,420 | 4,537 |
+| MiniMax M3               | Third-party |  8,506 |  34,026 | 1,701 |
 
 ### 2. Embedding, Rerank & OCR Models
 
-| Model               | Type   |       Price (credits) |
-| ------------------- | ------ | ----------------: |
-| BGE Reranker v2 m3  | Input  |               265 |
-| BGE-M3              | Input  |             2,836 |
-| GreenNode IDP       | Input  | Not yet announced |
-| GreenNode IDP       | Output | Not yet announced |
-| Qwen 3 Reranker 8B  | Input  |             2,650 |
-| Qwen 3 Embedding 8B | Input  |             2,650 |
+| Model               | Hosting   |             Input |            Output |
+| ------------------- | --------- | ----------------: | ----------------: |
+| BGE-M3              | Self-host |             2,836 |                 — |
+| BGE Reranker v2 m3  | Self-host |               265 |                 — |
+| Qwen 3 Embedding 8B | Self-host |             2,650 |                 — |
+| Qwen 3 Reranker 8B  | Self-host |             2,650 |                 — |
+| GreenNode IDP       | Self-host | Not yet announced | Not yet announced |
 
 {% hint style="info" %}
 **Not yet announced**: no official price yet; it will be updated once announced.
