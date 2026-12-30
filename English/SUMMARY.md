@@ -125,6 +125,7 @@
     * [Terraform](vserver/compute/terraform/README.md)
       * [Install Terraform](vserver/compute/terraform/install-terraform.md)
       * [Manage vServer with Terraform](vserver/compute/terraform/manage-vserver-with-terraform.md)
+      * [Tag vServer Resources with Terraform](vserver/compute/terraform/tag-vserver-resources-with-terraform.md)
       * [Manage vContainer with Terraform](vserver/compute/terraform/manage-vcontainer-with-terraform.md)
       * [Manage vLB with Terraform](vserver/compute/terraform/manage-vlb-with-terraform.md)
       * [Reference Document](vserver/compute/terraform/reference-document.md)

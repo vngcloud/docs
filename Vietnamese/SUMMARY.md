@@ -122,6 +122,7 @@
     * [Terraform](vserver/compute/terraform/README.md)
       * [Cài đặt Terraform](vserver/compute/terraform/cai-dat-terraform.md)
       * [Quản lý vServer với Terraform](vserver/compute/terraform/quan-ly-vserver-voi-terraform.md)
+      * [Gắn tag cho tài nguyên vServer với Terraform](vserver/compute/terraform/gan-tag-cho-tai-nguyen-vserver-voi-terraform.md)
       * [Quản lý vContainer với Terraform](vserver/compute/terraform/quan-ly-vcontainer-voi-terraform.md)
       * [Quản lý vLB với Terraform](vserver/compute/terraform/quan-ly-vlb-voi-terraform.md)
       * [Tài liệu tham chiếu](vserver/compute/terraform/tai-lieu-tham-chieu.md)
