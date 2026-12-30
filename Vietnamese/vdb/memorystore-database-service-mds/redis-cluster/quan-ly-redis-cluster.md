@@ -256,7 +256,15 @@ Log của Redis Cluster được lưu trong một **log project** trên vMonitor
 3. Trong hộp thoại **Enable vDB monitoring**, chọn log project để lưu log của cluster. Nếu chưa có, chọn **Create a log project** để tạo mới.
 4. Chọn **Enable**. Cột **Monitoring status** của cluster chuyển sang **ACTIVE**.
 
-Để xem log:
+Để xem nhanh log trên vDB:
+
+1. Truy cập trang chi tiết Redis Cluster, chọn tab **Monitor**.
+2. Chọn **Log** > **Access log**.
+3. Chọn khoảng thời gian cần xem ở góc phải.
+
+Danh sách tải 500 dòng log mỗi lần, kéo xuống cuối danh sách để tải thêm.
+
+Để xem đầy đủ và tìm kiếm log trên vMonitor Platform:
 
 1. Trên vMonitor Platform, chọn **Log** > **Log search**.
 2. Chọn log project đã gắn với cluster ở ô **Project**, rồi chọn khoảng thời gian cần xem.

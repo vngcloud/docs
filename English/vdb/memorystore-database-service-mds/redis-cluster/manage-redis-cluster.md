@@ -258,7 +258,15 @@ To enable logs:
 3. In the **Enable vDB monitoring** dialog, select the log project that stores the cluster's logs. If you don't have one, select **Create a log project**.
 4. Select **Enable**. The cluster's **Monitoring status** changes to **ACTIVE**.
 
-To view logs:
+To quickly view logs on vDB:
+
+1. Go to the Redis Cluster detail page and select the **Monitor** tab.
+2. Select **Log** > **Access log**.
+3. Select the time range in the upper-right corner.
+
+The list loads 500 log lines at a time. Scroll to the end of the list to load more.
+
+To view and search all logs on vMonitor Platform:
 
 1. On vMonitor Platform, select **Log** > **Log search**.
 2. In the **Project** field, select the log project assigned to the cluster, then select the time range.

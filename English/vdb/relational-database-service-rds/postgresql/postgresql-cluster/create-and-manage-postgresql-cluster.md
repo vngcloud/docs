@@ -152,7 +152,7 @@ When clicking on a cluster in the list, the detail page shows the following info
 | **Connectivity & Security** | Connection endpoints and security settings                                                         |
 | **Backup**                  | Backup history, create manual backup, view backup information                                      |
 | **History**                 | Activity logs                                                                                      |
-| **Monitor**                 | Metrics and monitoring charts, see the **Monitor a PostgreSQL Cluster (Monitoring)** section below |
+| **Monitor**                 | Metric charts and cluster logs, see the **Monitor a PostgreSQL Cluster (Monitoring)** and **View cluster logs** sections below |
 
 ***
 
@@ -279,7 +279,15 @@ To enable logs:
 3. In the **Enable vDB monitoring** dialog, select the log project that stores the cluster's logs. If you don't have one, select **Create a log project**.
 4. Select **Enable**. The cluster's **Monitoring status** changes to **ACTIVE**.
 
-To view logs:
+To quickly view logs on vDB:
+
+1. Go to the PostgreSQL Cluster detail page and select the **Monitor** tab.
+2. Select **Log** > **Access log**.
+3. Select the time range in the upper-right corner. To find specific logs, enter a keyword in the **Filter by text** field.
+
+The list loads 500 log lines at a time. Scroll to the end of the list to load more.
+
+To view and search all logs on vMonitor Platform:
 
 1. On vMonitor Platform, select **Log** > **Log search**.
 2. In the **Project** field, select the log project assigned to the cluster, then select the time range.

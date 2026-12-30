@@ -10,7 +10,7 @@ GreenNode bổ sung **PostgreSQL 18** cho PostgreSQL Cluster (RDS), đồng th�
 
 * **PostgreSQL 18:** chọn PostgreSQL 18 tại trường **Engine Version** khi khởi tạo cluster. Các cluster đang chạy version cũ vẫn hoạt động như trước.
 * **Metric:** tab **Monitor** trong trang chi tiết cluster có sẵn biểu đồ về kết nối, bộ nhớ, cache, replication và tài nguyên của từng node. Bạn có thể tự vẽ dashboard và tạo cảnh báo trên vMonitor Platform.
-* **Log:** gắn cluster với một log project trên vMonitor Platform để tìm kiếm log của cluster, gồm log lỗi và log đăng nhập thất bại.
+* **Log:** gắn cluster với một log project trên vMonitor Platform để xem log của cluster, gồm log lỗi và log đăng nhập thất bại. Bạn có thể xem nhanh log ở tab **Monitor**, hoặc xem đầy đủ và tìm kiếm trên vMonitor Platform.
 * **pg_cron tại HAN:** extension pg_cron khả dụng tại cả region HCM và HAN.
 * Tìm hiểu thêm tại [Khởi tạo và Quản lý PostgreSQL Cluster](../relational-database-service-rds/postgresql/postgresql-cluster/khoi-tao-va-quan-ly-postgresql-cluster.md) và [PostgreSQL Cluster Extensions](../relational-database-service-rds/postgresql/postgresql-cluster/cac-extension-duoc-ho-tro-cho-cluster.md).
 
@@ -21,7 +21,7 @@ GreenNode bổ sung **PostgreSQL 18** cho PostgreSQL Cluster (RDS), đồng th�
 GreenNode cho phép xem metric và log của Redis Cluster (MDS) qua vMonitor Platform.
 
 * **Metric tại HCM:** tab **Monitor** trong trang chi tiết cluster có sẵn biểu đồ về kết nối, lệnh, CPU, bộ nhớ, replication và trạng thái node. Bạn có thể tự vẽ dashboard và tạo cảnh báo trên vMonitor Platform. Metric hiện chỉ khả dụng tại region HCM.
-* **Log tại HCM và HAN:** gắn cluster với một log project trên vMonitor Platform để tìm kiếm log của cluster.
+* **Log tại HCM và HAN:** gắn cluster với một log project trên vMonitor Platform để xem log của cluster. Bạn có thể xem nhanh log ở tab **Monitor**, hoặc xem đầy đủ và tìm kiếm trên vMonitor Platform.
 * Tìm hiểu thêm tại [Quản lý Redis Cluster](../memorystore-database-service-mds/redis-cluster/quan-ly-redis-cluster.md).
 
 ---
