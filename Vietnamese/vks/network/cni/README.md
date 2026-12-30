@@ -23,14 +23,15 @@ Bên cạnh đó, các kết nối hoạt động như sau:
 
 ## So sánh giữa các plugin CNI
 
-VKS cung cấp 3 plugin CNI: Calico Overlay, Cilium Overlay, Cilium VPC Native Routing. Hạ tầng VKS mới (Kubernetes 1.35 trở lên) không hỗ trợ Calico Overlay. Trong đó:
+VKS cung cấp 2 plugin CNI: Cilium Overlay và Cilium VPC Native Routing. Trong đó:
 
-* **Calico Overlay**: Sử dụng mô hình overlay thông qua tunneling (**IP-in-IP**). Tương thích với nhiều hạ tầng nhưng hiệu suất có thể bị ảnh hưởng bởi **overhead** từ tunnel.
 * **Cilium Overlay**: Cũng sử dụng mô hình overlay nhưng có sự tích hợp mạnh mẽ với **eBPF**, giúp cải thiện hiệu suất, bảo mật, và khả năng mở rộng.&#x20;
 * **Cilium VPC Native Routing**: Sử dụng **eBPF** và **không cần overlay**, tận dụng khả năng routing của hạ tầng VPC, mang lại hiệu suất và khả năng mở rộng tốt nhất.
-
-**Khi nào nên sử dụng Calico Overlay**: đơn giản trong việc sử dụng, không yêu cầu hiệu suất quá cao.&#x20;
 
 **Khi nào nên sử dụng Cilium Overlay**: đơn giản trong việc sử dụng, không yêu cầu hiệu suất quá cao tuy nhiên có nhu cầu monitor chuyên sâu (Hubble).
 
 **Khi nào nên sử dụng Cilium VPC Native Routing**: yêu cầu hiệu năng cao, khả năng **kết nối với các hệ thống bên ngoài** dễ dàng và có nhu cầu monitor chuyên sâu (Hubble).
+
+{% hint style="info" %}
+Calico Overlay chỉ còn trên các cluster đã tạo trước đây, bạn không thể chọn loại này khi tạo cluster mới. Xem [CNI Calico Overlay](su-dung-cni-calico-overlay.md).
+{% endhint %}

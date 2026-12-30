@@ -36,7 +36,7 @@ In the tables below, **`<Subnet CIDR>`** is the CIDR of the subnet used by the n
 
 ### Inbound — additional rules per CNI
 
-**Calico Overlay**
+**Calico Overlay** (only for previously created clusters)
 
 | Protocol | Ether type | Port range | Source | Meaning |
 |---|---|---|---|---|

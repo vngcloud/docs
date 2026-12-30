@@ -16,7 +16,7 @@ To be able to initialize a **Cluster** and **Deploy** a **Workload** , you need:
 
 To initialize a Cluster, follow the steps below:
 
-**Step 1:** Visit [https://vks.console.greennode.ai/overview](https://vks.console-dev.vngcloud.tech/overview)
+**Step 1:** Visit [https://vks.console.greennode.ai/overview](https://vks.console.greennode.ai/overview)
 
 **Step 2: At the Overview** screen , select **Activate.**
 
@@ -30,8 +30,8 @@ To initialize a Cluster, follow the steps below:
     * **Kubernetes Version:** The version of Kubernetes that will be used for your Cluster. We recommend that you choose the latest version, unless you need an older version.
     * **Description:** Enter the information you want to note for the Cluster to create a separate mark for easier management in the future.
   * Network Setting:
-    * **Network type:** the network type for your Cluster. VKS provides 3 network types: Calico Overlay, Cilium Overlay, Cilium VPC Native Routing. The new VKS infrastructure supports only **Cilium Overlay** and **Cilium VPC Native Routing**.
-      * For Calico Overlay and Cilium Overlay, **Encapsulation Mode** is set by the system and cannot be changed. You can change the **CIDR**, the virtual network range used by pods (it must be a private range: 10.0.0.0 - 10.255.0.0 / 172.16.0.0 - 172.24.0.0 / 192.168.0.0).
+    * **Network type:** the network type for your Cluster. VKS supports **Cilium Overlay** and **Cilium VPC Native Routing**.
+      * For Cilium Overlay, **Encapsulation Mode** is set by the system and cannot be changed. You can change the **CIDR**, the virtual network range used by pods (it must be a private range: 10.0.0.0 - 10.255.0.0 / 172.16.0.0 - 172.24.0.0 / 192.168.0.0).
       * For Cilium VPC Native Routing, select the **Default Pod IP range** and **Node CIDR mask size**, see [Using CNI Cilium VPC Native Routing](../network/cni/using-cni-cilium-vpc-native-routing.md).
     * **VPC:** Select an existing VPC that meets K8S requirements to create your Cluster. Before choosing a VPC, we recommend that you familiarize yourself with all VPC requirements and considerations as well as Subnet requirements and considerations. You cannot change which VPC you want to use after creating the Cluster. If no VPC is listed, you need to create one first. For more information, see [**Create a VPC**](https://github.com/vngcloud/docs/blob/main/English/vserver/compute-hcm03-1a/network/virtual-private-cloud-vpc.md) **.**
     * **Subnet:** By default, all available subnets in the VPC specified in the previous field will be randomly selected in the first order, you can choose another Subnet. A Single-AZ cluster uses only 1 subnet; a Multi-AZ cluster needs at least 2 subnets in 2 different AZs, see [Create a Multi-AZ Cluster](../getting-started/create-a-multi-az-cluster.md).
@@ -66,7 +66,7 @@ To initialize a Cluster, follow the steps below:
 
 ## Download the Kube Config file <a href="#clusters-taixuongteptinkubeconfig" id="clusters-taixuongteptinkubeconfig"></a>
 
-**Step 1:** Visit [https://vks.console.greennode.ai/overview](https://vks.console-dev.vngcloud.tech/overview)
+**Step 1:** Visit [https://vks.console.greennode.ai/overview](https://vks.console.greennode.ai/overview)
 
 **Step 2: At the Overview** screen , select the **Kubernetes Cluster menu.**
 
@@ -96,7 +96,7 @@ To initialize a Cluster, follow the steps below:
 * Persistent Volume is integrated into the Cluster by you.
 {% endhint %}
 
-**Step 1:** Visit [https://vks.console.greennode.ai/overview](https://vks.console-dev.vngcloud.tech/overview)
+**Step 1:** Visit [https://vks.console.greennode.ai/overview](https://vks.console.greennode.ai/overview)
 
 **Step 2: At the Overview** screen , select the **Kubernetes Cluster menu.**
 
