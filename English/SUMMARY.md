@@ -867,6 +867,7 @@
       * [Usage accounting](ai-stack/model-as-a-service/features/usage-accounting.md)
       * [Reliability](ai-stack/model-as-a-service/features/reliability.md)
       * [Content safety](ai-stack/model-as-a-service/features/content-safety.md)
+      * [Private Endpoint](ai-stack/model-as-a-service/features/private-endpoint.md)
     * [Guides](ai-stack/model-as-a-service/guides/README.md)
       * [OpenAI & Anthropic compatibility](ai-stack/model-as-a-service/guides/compatibility.md)
       * [Migrate to GreenNode MaaS](ai-stack/model-as-a-service/guides/migrate.md)

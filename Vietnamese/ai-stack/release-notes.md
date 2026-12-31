@@ -6,6 +6,10 @@ Tổng hợp các bản cập nhật của toàn bộ sản phẩm trong GreenNo
 
 ## Tháng 12, 2026
 
+**GreenNode MaaS — Gọi model qua Private Endpoint (HCM)**
+
+Gọi MaaS từ VPC của bạn mà không đi qua internet công cộng: tạo Endpoint với dịch vụ `maas-hcm` trên vNetwork. Xem [Private Endpoint](model-as-a-service/features/private-endpoint.md).
+
 **GreenNode MaaS — Kiểm soát từng API key: chọn model và đặt limit riêng**
 
 Bạn ngăn được ứng dụng thử nghiệm chiếm hết hạn mức của ứng dụng production: bạn quyết định mỗi API key được gọi model nào và gọi bao nhiêu, bằng một **policy**.

@@ -11,3 +11,4 @@ Các trang trong mục này:
 * [Thống kê usage](usage-accounting.md)
 * [Độ tin cậy](reliability.md)
 * [An toàn nội dung](content-safety.md)
+* [Private Endpoint](private-endpoint.md)

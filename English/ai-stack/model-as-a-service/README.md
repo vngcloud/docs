@@ -40,6 +40,10 @@ After testing in the Playground, you can access models via AI Platform MaaS:
 
 * Supports both synchronous requests and streaming for real-time applications.
 
+### Call MaaS over a private network
+
+If requests must not go over the public internet, create a [Private Endpoint](features/private-endpoint.md) on vNetwork for your VPC.
+
 ### Data Security and Privacy
 
 * Data in transit is encrypted with **TLS 1.2 or later**.

@@ -25,7 +25,7 @@ description: >-
    * **Endpoint Name**: Provide a name for the new Endpoint.
    * **Select Region/Zone**: Choose the appropriate region and availability zone (e.g., HCM-1A, HCM-1B, etc.).
    * **Select Service**: Choose a GreenNode service to connect to from the supported list:\
-     **vServer, vStorage, vMonitor, vCR, IAM**.
+     **vServer, vStorage, vMonitor, vCR, IAM, MaaS** (`maas-hcm`). For MaaS, see also [Private Endpoint for MaaS](../../ai-stack/model-as-a-service/features/private-endpoint.md).
    * **Service Package**: The Endpoint is provisioned with the default **Standard** package.
      * No manual selection is required.
 5. **Select the VPC and Subnet** to connect to the GreenNode service via the service Endpoint.

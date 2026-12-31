@@ -22,6 +22,8 @@ https://maas-llm-aiplatform-hcm.api.vngcloud.vn
 | [`GET /v1/models`](models.md) | Model catalog (OpenAI/OpenRouter) | — |
 | [`GET /v1/models/{id}`](models.md) | One model | — |
 
+To call from your VPC without going over the public internet, create a [Private Endpoint](../features/private-endpoint.md).
+
 ## Authentication
 
 Send your API key in one of these two headers:

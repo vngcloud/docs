@@ -11,3 +11,4 @@ Pages in this section:
 * [Usage accounting](usage-accounting.md)
 * [Reliability](reliability.md)
 * [Content safety](content-safety.md)
+* [Private Endpoint](private-endpoint.md)

@@ -6,6 +6,10 @@ A single timeline of updates across all GreenNode AI Stack products — GreenNod
 
 ## December 2026
 
+**GreenNode MaaS — Call models through a Private Endpoint (HCM)**
+
+Call MaaS from your VPC without going over the public internet: create an Endpoint with the `maas-hcm` service on vNetwork. See [Private Endpoint](model-as-a-service/features/private-endpoint.md).
+
 **GreenNode MaaS — Control each API key: choose its models and set its limits**
 
 Keep a test application from using up the limit your production application needs: you decide which models each API key can call and how much, with a **policy**.

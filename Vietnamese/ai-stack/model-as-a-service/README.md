@@ -43,6 +43,10 @@ Sau khi thử nghiệm trong Playground, bạn có thể truy cập các mô hì
 
 * Hỗ trợ cả yêu cầu đồng bộ và truyền phát (streaming) cho các ứng dụng thời gian thực.
 
+### Gọi MaaS qua mạng riêng
+
+Nếu request không được đi qua internet công cộng, tạo [Private Endpoint](features/private-endpoint.md) trên vNetwork cho VPC của bạn.
+
 ### Bảo mật và quyền riêng tư dữ liệu
 
 * Dữ liệu được mã hóa trên kênh truyền bằng **TLS 1.2 trở lên**.
