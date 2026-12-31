@@ -24,7 +24,7 @@ description: GreenNode Endpoint là điểm kết nối giữa VPC với các d�
 
 &#x20;         \- **Chọn Region/Zone**: Chọn region và Zone tương ứng (vd: HCM-1A, HCM-1B, ...)
 
-&#x20;         \- **Chọn dịch vụ**: Chọn một dịch vụ của GreenNode mà Endpoint kết nối đến trong danh sách các dịch vụ vServer, vStorage, vMonitor, vCR, IAM.     &#x20;
+&#x20;         \- **Chọn dịch vụ**: Chọn một dịch vụ của GreenNode mà Endpoint kết nối đến trong danh sách các dịch vụ vServer, vStorage, vMonitor, vCR, IAM, MaaS (`maas-hcm`). Riêng MaaS, xem thêm [Private Endpoint cho MaaS](../../ai-stack/model-as-a-service/features/private-endpoint.md).     &#x20;
 
 &#x20;         \- **Service Package**: Gói dịch vụ Endpoint cung cấp mặc định cấu hình 1 gói Standard, người dùng không cần chọn gói dịch vụ
 

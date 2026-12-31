@@ -942,6 +942,7 @@
       * [Thống kê usage](ai-stack/model-as-a-service/features/usage-accounting.md)
       * [Độ tin cậy](ai-stack/model-as-a-service/features/reliability.md)
       * [An toàn nội dung](ai-stack/model-as-a-service/features/content-safety.md)
+      * [Private Endpoint](ai-stack/model-as-a-service/features/private-endpoint.md)
     * [Hướng dẫn](ai-stack/model-as-a-service/guides/README.md)
       * [Tương thích OpenAI & Anthropic](ai-stack/model-as-a-service/guides/compatibility.md)
       * [Chuyển sang GreenNode MaaS](ai-stack/model-as-a-service/guides/migrate.md)
